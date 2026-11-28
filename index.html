@@ -50,7 +50,8 @@ header.top{background:var(--red);color:#fff;padding-top:env(safe-area-inset-top)
 .lvtop button.on{background:#fff;color:var(--redd)}
 .lvtop>span{align-self:center;padding:0 6px 0 8px;font-size:14px;opacity:.9}
 .lvtop .mo{display:none}
-.lvpick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.lvpick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:22px}
+@media(max-width:900px){.lvpick{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .lvpick button{text-align:left;cursor:pointer;font:inherit;color:inherit}
 .lvpick button.on{border-color:var(--red);box-shadow:0 0 0 2px var(--red) inset}
 .lvpick b{font-size:24px;display:block}
@@ -265,7 +266,7 @@ footer{color:var(--mute);font-size:14px;padding:24px 0 40px;border-top:1px solid
   <div class="wrap">
     <div class="bar1">
       <div class="seal" aria-hidden="true">汉</div>
-      <div class="brand">HSK Prep Hub<small>HSK ১–৩ · চাইনিজ · পিনইন · বাংলা · English · সাউন্ড</small></div>
+      <div class="brand">HSK Prep Hub<small>HSK ১–৪ · চাইনিজ · পিনইন · বাংলা · English · সাউন্ড</small></div>
       <div class="sp"></div>
       <button class="hbtn" id="setBtn" type="button">সেটিংস</button>
       <div class="hdsel"><div class="lvtop" id="verTop" role="group" aria-label="HSK সংস্করণ"></div><div class="lvtop" id="lvTop" role="group" aria-label="লেভেল বাছাই"></div></div>
@@ -275,7 +276,7 @@ footer{color:var(--mute);font-size:14px;padding:24px 0 40px;border-top:1px solid
 </header>
 <div id="heroSlot"></div>
 <main><div class="wrap" id="app"><p class="muted">লোড হচ্ছে…</p></div></main>
-<footer><div class="wrap">শব্দতালিকা: পুরনো HSK 2.0 (লেভেল ১–৩, ৫৯৭টি শব্দ) আর নতুন HSK 3.0 (২০২৫ সালের সিলেবাস, লেভেল ১–৩, ৯৮৮টি শব্দ)। উপরের লাল বার থেকে সংস্করণ বদলাতে পারো। এটা স্বাধীন ওয়েবসাইট ভার্সন, তাই AI ফিডব্যাকের অংশগুলো এখানে নেই। উচ্চারণ আসে তোমার ব্রাউজারের চাইনিজ ভয়েস থেকে (Chrome বা Edge-এ সবচেয়ে ভালো)। তোমার অগ্রগতি এই ব্রাউজারেই সেভ থাকে।</div></footer>
+<footer><div class="wrap">শব্দতালিকা: পুরনো HSK 2.0 (লেভেল ১–৪, ১,১৯৫টি শব্দ) আর নতুন HSK 3.0 (২০২৫ সালের সিলেবাস, লেভেল ১–৪, ১,৯৭৮টি শব্দ)। উপরের লাল বার থেকে সংস্করণ বদলাতে পারো। এটা স্বাধীন ওয়েবসাইট ভার্সন, তাই AI ফিডব্যাকের অংশগুলো এখানে নেই। উচ্চারণ আসে তোমার ব্রাউজারের চাইনিজ ভয়েস থেকে (Chrome বা Edge-এ সবচেয়ে ভালো)। তোমার অগ্রগতি এই ব্রাউজারেই সেভ থাকে।</div></footer>
 
 <nav class="bnav" id="bnav" aria-label="প্রধান মেনু"></nav>
 <dialog id="dlg"><div class="dlgb" id="dlgBody"></div></dialog>
