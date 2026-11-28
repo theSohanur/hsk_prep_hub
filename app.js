@@ -211,7 +211,7 @@ function viewHome(app){
   $('#heroSlot').innerHTML=`<section class="hero"><div class="wrap herog">
    <div><h1>HSK ১–৩: প্রতিটা শব্দে চাইনিজ, পিনইন, বাংলা, English আর সাউন্ড</h1>
    <p class="lead herolead">এখন চলছে <b>${verName()}</b> (${V3()?'২০২৫ সালের নতুন সিলেবাস, ১৩ ডিসেম্বর ২০২৬ থেকে পরীক্ষা':'পুরনো সিলেবাস'})। শব্দ শেখা থেকে শুরু করে HSK-3-এর টাইমড মক টেস্ট পর্যন্ত সবকিছু এক জায়গায়। উপরের লাল বার থেকে HSK 2.0 আর 3.0-এর মধ্যে বদলাতে পারো।</p>
-   <div class="card nextcard" style="margin:4px 0 6px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;color:var(--ink)"><div><div class="small muted">আজ তোমার পরের কাজ</div><h3 style="font-size:19px;margin:2px 0 4px">${esc(ns.t)}</h3><p class="muted small" style="margin:0">${esc(ns.d)}</p></div><a class="btn pri" href="${ns.href}" data-next-go>${esc(ns.btn)} →</a></div>
+   <div class="card nextcard" style="margin:4px 0 6px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;color:var(--ink)"><div><div class="small muted">আজ তোমার পরের কাজ · ${ST.set.lv==='all'?'সব লেভেল':'HSK '+bnNum(ST.set.lv)} বাছাই করা</div><h3 style="font-size:19px;margin:2px 0 4px">${esc(ns.t)}</h3><p class="muted small" style="margin:0">${esc(ns.d)}</p></div><a class="btn pri" href="${ns.href}" data-next-go>${esc(ns.btn)} →</a></div>
    <div class="statrow">
     <div class="stat"><b>${bnNum(learned)}<small style="font-size:15px;font-weight:400">/${bnNum(WV().length)}</small></b><span>শব্দ শুরু করেছ</span></div>
     <div class="stat"><b>${bnNum(dueCount())}</b><span>আজ রিভিশন বাকি</span></div>
@@ -712,11 +712,24 @@ function howToHTML(v){const steps=HOWTO[v];if(!steps)return'';const fresh=!(ST.s
 
 /* what to do next, based on progress */
 function nextStep(){
-  const tn=(ST.stats.tones||{}).n||0;const lv1=WV().filter(w=>wl(w)===1),lv2=WV().filter(w=>wl(w)===2),lv3=WV().filter(w=>wl(w)===3);
-  const started=a=>a.filter(w=>ST.srs[wk(w)]).length;const due=dueCount();
-  if(tn<20)return{t:'পিনইন আর টোন দিয়ে শুরু করো',d:'চাইনিজ শেখার প্রথম ধাপ হলো ৪টা টোন চেনা। ১৫–২০ মিনিট টোন ল্যাবে কাটাও, তারপর শব্দ শেখা শুরু করো।',href:'#tones',btn:'টোন ল্যাব খোলো'};
-  if(due>0)return{t:`আজ ${bnNum(due)}টা শব্দের রিভিশন বাকি`,d:'আগে রিভিশন শেষ করো, তারপর নতুন শব্দ। রিভিশন বাদ দিলে শেখা শব্দ ভুলে যাবে।',href:'#vocab',btn:'রিভিশন শুরু করো',lv:null,mode:'flash'};
-  for(const[a,l]of[[lv1,1],[lv2,2],[lv3,3]]){if(started(a)<a.length)return{t:`HSK ${bnNum(l)}-এর নতুন শব্দ শেখো`,d:`এই লেভেলে ${bnNum(a.length)}টার মধ্যে ${bnNum(started(a))}টা শুরু করেছ। আজ ১০টা নতুন শব্দ শেখো, তারপর একই লেভেলের Listening আর গ্রামার অনুশীলন করো।`,href:'#vocab',btn:`HSK ${bnNum(l)} ফ্ল্যাশকার্ড`,lv:String(l),mode:'flash'}}
+  const tn=(ST.stats.tones||{}).n||0;const sel=ST.set.lv;const t=today();
+  const ofLv=l=>WV().filter(w=>wl(w)===l);const started=a=>a.filter(w=>ST.srs[wk(w)]).length;
+  const dueIn=a=>a.filter(w=>{const x=ST.srs[wk(w)];return x&&x[1]<=t}).length;
+  const L=l=>'HSK '+bnNum(l);
+  /* tones first, but only for real beginners (all levels or level 1) */
+  if(tn<20&&(sel==='all'||sel==='1'))return{t:'পিনইন আর টোন দিয়ে শুরু করো',d:'চাইনিজ শেখার প্রথম ধাপ হলো ৪টা টোন চেনা। ১৫–২০ মিনিট টোন ল্যাবে কাটাও, তারপর শব্দ শেখা শুরু করো।',href:'#tones',btn:'টোন ল্যাব খোলো'};
+  if(sel!=='all'){
+    const l=+sel,a=ofLv(l),due=dueIn(a),st=started(a);
+    if(due>0)return{t:`${L(l)}: আজ ${bnNum(due)}টা শব্দের রিভিশন বাকি`,d:'আগে রিভিশন শেষ করো, তারপর নতুন শব্দ। রিভিশন বাদ দিলে শেখা শব্দ ভুলে যাবে।',href:'#vocab',btn:'রিভিশন শুরু করো',lv:sel,mode:'flash'};
+    if(st<a.length)return{t:`${L(l)}-এর নতুন শব্দ শেখো`,d:`এই লেভেলে ${bnNum(a.length)}টার মধ্যে ${bnNum(st)}টা শুরু করেছ। আজ ১০টা নতুন শব্দ শেখো, তারপর ${L(l)}-এর Listening আর গ্রামার অনুশীলন করো।`,href:'#vocab',btn:`${L(l)} ফ্ল্যাশকার্ড`,lv:sel,mode:'flash'};
+    const m=a.filter(w=>(ST.srs[wk(w)]||[0])[0]>=4).length;
+    if(m<a.length*0.7)return{t:`${L(l)}-এর অনুশীলন চালিয়ে যাও`,d:`এই লেভেলের সব শব্দ শুরু করেছ, আয়ত্ত হয়েছে ${bnNum(m)}/${bnNum(a.length)}টা। প্রতিদিন রিভিশনের পাশাপাশি ${L(l)}-এর Listening, Reading আর Writing অনুশীলন করো।`,href:'#practice',btn:`${L(l)} অনুশীলন`,lv:sel};
+    if(l<3)return{t:`${L(l)} প্রায় শেষ! এবার ${L(l+1)}`,d:`এই লেভেলের ৭০%-এর বেশি শব্দ আয়ত্ত হয়েছে। উপরের লাল বার থেকে ${L(l+1)} বেছে নতুন শব্দ শুরু করো।`,href:'#vocab',btn:`${L(l+1)} শুরু করো`,lv:String(l+1),mode:'flash'};
+    return{t:'মক টেস্ট দাও',d:'HSK ৩-এর বেশিরভাগ শব্দ আয়ত্ত হয়েছে। এখন সপ্তাহে একটা মক টেস্ট দাও আর দুর্বল অংশে অনুশীলন করো।',href:'#mock',btn:'মক টেস্ট খোলো'};
+  }
+  const due=dueCount();
+  if(due>0)return{t:`আজ ${bnNum(due)}টা শব্দের রিভিশন বাকি`,d:'আগে রিভিশন শেষ করো, তারপর নতুন শব্দ। রিভিশন বাদ দিলে শেখা শব্দ ভুলে যাবে।',href:'#vocab',btn:'রিভিশন শুরু করো',mode:'flash'};
+  for(const l of[1,2,3]){const a=ofLv(l);if(started(a)<a.length)return{t:`${L(l)}-এর নতুন শব্দ শেখো`,d:`এই লেভেলে ${bnNum(a.length)}টার মধ্যে ${bnNum(started(a))}টা শুরু করেছ। আজ ১০টা নতুন শব্দ শেখো, তারপর একই লেভেলের Listening আর গ্রামার অনুশীলন করো। নির্দিষ্ট লেভেল ধরে পড়তে চাইলে উপরের লাল বার থেকে বেছে নাও।`,href:'#vocab',btn:`${L(l)} ফ্ল্যাশকার্ড`,lv:String(l),mode:'flash'}}
   return{t:'মক টেস্ট দাও',d:'সব শব্দ শুরু করে ফেলেছ! এখন সপ্তাহে একটা মক টেস্ট দাও আর দুর্বল অংশে অনুশীলন করো।',href:'#mock',btn:'মক টেস্ট খোলো'};
 }
 document.addEventListener('click',e=>{const a=e.target.closest('[data-next-go]');if(!a)return;const n=nextStep();if(n.lv)ST.set.lv=n.lv;if(n.mode)vMode=n.mode;save()});
