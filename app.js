@@ -91,7 +91,7 @@ async function askAI(prompt,outEl,btn){
   catch(e){outEl.textContent=e&&e.code==='rate_limited'?'একটু পরে আবার চেষ্টা করো।':e&&e.code==='not_granted'?'AI ব্যবহারের অনুমতি দেওয়া হয়নি।':'উত্তর আনা গেল না, আবার চেষ্টা করো।'}
   finally{if(btn)btn.disabled=false}
 }
-const AI_SYS='তুমি একজন ধৈর্যশীল চীনা ভাষার শিক্ষক। শিক্ষার্থী বাংলাভাষী, HSK ১–৪ লেভেলের প্রস্তুতি নিচ্ছে। উত্তর দেবে সহজ বাংলায়, সংক্ষেপে (১২০ শব্দের মধ্যে)। চাইনিজ লিখলে সাথে পিনইন (টোন চিহ্নসহ) দেবে। কোনো মার্কডাউন হেডিং ব্যবহার করবে না।\n\n';
+const AI_SYS='তুমি একজন ধৈর্যশীল চীনা ভাষার শিক্ষক। শিক্ষার্থী বাংলাভাষী, HSK ১–৫ লেভেলের প্রস্তুতি নিচ্ছে। উত্তর দেবে সহজ বাংলায়, সংক্ষেপে (১২০ শব্দের মধ্যে)। চাইনিজ লিখলে সাথে পিনইন (টোন চিহ্নসহ) দেবে। কোনো মার্কডাউন হেডিং ব্যবহার করবে না।\n\n';
 
 /* ---------- speech recognition ---------- */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
@@ -136,8 +136,8 @@ const WV=()=>W.filter(w=>wl(w));
 const verName=()=>V3()?'HSK 3.0':'HSK 2.0';
 let MOCK_MAX=0;
 function byLevel(arr){if(MOCK_MAX)arr=arr.filter(x=>cl(x)<=MOCK_MAX);const f=ST.set.lv;if(f==='all')return arr;let p=arr.filter(x=>cl(x)===+f);if(!p.length)p=arr.filter(x=>cl(x)<=+f);return p.length?p:arr}
-function lvFilter(){return `<div class="seg" data-lvseg>${[['all','সব লেভেল'],['1','HSK ১'],['2','HSK ২'],['3','HSK ৩'],['4','HSK ৪']].map(([v,t])=>`<button type="button" data-lv="${v}" class="${ST.set.lv===v?'on':''}">${t}</button>`).join('')}</div>`}
-document.addEventListener('click',e=>{const v=e.target.closest('[data-ver]');if(v){ST.set.ver=v.dataset.ver;save();route();toast((v.dataset.ver==='3'?'এখন নতুন HSK 3.0-এর শব্দতালিকা':'এখন পুরনো HSK 2.0-এর শব্দতালিকা')+` (লেভেল ১–৪-এ মোট ${bnNum(WV().length)}টি শব্দ)`);return}});
+function lvFilter(){return `<div class="seg" data-lvseg>${[['all','সব লেভেল'],['1','HSK ১'],['2','HSK ২'],['3','HSK ৩'],['4','HSK ৪'],['5','HSK ৫']].map(([v,t])=>`<button type="button" data-lv="${v}" class="${ST.set.lv===v?'on':''}">${t}</button>`).join('')}</div>`}
+document.addEventListener('click',e=>{const v=e.target.closest('[data-ver]');if(v){ST.set.ver=v.dataset.ver;save();route();toast((v.dataset.ver==='3'?'এখন নতুন HSK 3.0-এর শব্দতালিকা':'এখন পুরনো HSK 2.0-এর শব্দতালিকা')+` (লেভেল ১–৫-এ মোট ${bnNum(WV().length)}টি শব্দ)`);return}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lv]');if(!b)return;e.preventDefault();ST.set.lv=b.dataset.lv;save();const go=b.dataset.go;if(go&&location.hash!=='#'+go){location.hash=go}else route();toast(ST.set.lv==='all'?'এখন সব লেভেলের প্রশ্ন আসবে':'এখন শুধু HSK '+bnNum(ST.set.lv)+'-এর প্রশ্ন আসবে')});
 function examplesFor(z,n=2){return S.filter(s=>s.t.some(t=>t.z===z)).slice(0,n)}
 
@@ -155,7 +155,7 @@ const VIEWS=[
  ['home','হোম','家'],['guide','শুরু করো','始'],['vocab','শব্দভান্ডার','词'],['tones','পিনইন ও টোন','音'],['grammar','ব্যাকরণ','法'],
  ['listening','Listening','听'],['reading','Reading','读'],['writing','Writing','写'],['speaking','Speaking','说'],
  ['mock','মক টেস্ট','考'],['survival','চীনে দৈনন্দিন','生']];
-const DESC={guide:'নতুন? কোথা থেকে শুরু করবে, প্রতিদিন কী করবে, ধাপে ধাপে',vocab:'HSK ১–৪-এর সব শব্দ: ফ্ল্যাশকার্ড, কুইজ আর বারবার রিভিশন',tones:'৪টা টোন, initials/finals, টোন বদলের নিয়ম আর শোনার ড্রিল',grammar:'HSK ১–৪-এর ৪০টি গ্রামার পয়েন্ট, বাংলায় ব্যাখ্যা',listening:'শব্দ, বাক্য, সংলাপ আর সত্য/মিথ্যা শোনার অনুশীলন',reading:'শূন্যস্থান, উত্তর মেলানো আর অনুচ্ছেদ পড়া',writing:'শব্দ সাজিয়ে বাক্য, পিনইন দেখে অক্ষর, AI দিয়ে বাক্য যাচাই',speaking:'শুনে বলো, উচ্চারণ মিলিয়ে দেখো, AI ফিডব্যাক',mock:'HSK-3-এর আসল ফরম্যাটে টাইমড পরীক্ষা',survival:'ক্যাম্পাস, ব্যাংক, খাবার, যাতায়াতের দরকারি বাক্য'};
+const DESC={guide:'নতুন? কোথা থেকে শুরু করবে, প্রতিদিন কী করবে, ধাপে ধাপে',vocab:'HSK ১–৫-এর সব শব্দ: ফ্ল্যাশকার্ড, কুইজ আর বারবার রিভিশন',tones:'৪টা টোন, initials/finals, টোন বদলের নিয়ম আর শোনার ড্রিল',grammar:'HSK ১–৫-এর ৪০টি গ্রামার পয়েন্ট, বাংলায় ব্যাখ্যা',listening:'শব্দ, বাক্য, সংলাপ আর সত্য/মিথ্যা শোনার অনুশীলন',reading:'শূন্যস্থান, উত্তর মেলানো আর অনুচ্ছেদ পড়া',writing:'শব্দ সাজিয়ে বাক্য, পিনইন দেখে অক্ষর, AI দিয়ে বাক্য যাচাই',speaking:'শুনে বলো, উচ্চারণ মিলিয়ে দেখো, AI ফিডব্যাক',mock:'HSK-3-এর আসল ফরম্যাটে টাইমড পরীক্ষা',survival:'ক্যাম্পাস, ব্যাংক, খাবার, যাতায়াতের দরকারি বাক্য'};
 let cleanup=[];
 function route(){
   stopSay();cleanup.forEach(f=>{try{f()}catch(e){}});cleanup=[];SAYS.clear();
@@ -165,7 +165,7 @@ function route(){
   const on=$('#nav a.on');if(on)on.scrollIntoView({block:'nearest',inline:'nearest'});
   $('#heroSlot').innerHTML='';
   $('#verTop').innerHTML='<span class="mo">HSK</span>'+[['2','2.0'],['3','3.0']].map(([k,t])=>`<button type="button" data-ver="${k}" class="${ST.set.ver===k?'on':''}" aria-label="HSK ${t}"><span class="lg">HSK </span>${t}</button>`).join('');
-  $('#lvTop').innerHTML='<span>লেভেল:</span>'+[['all','সব'],['1','১'],['2','২'],['3','৩'],['4','৪']].map(([k,t])=>`<button type="button" data-lv="${k}" class="${ST.set.lv===k?'on':''}">${k==='all'?t:'<span class="lg">HSK </span>'+t}</button>`).join('');
+  $('#lvTop').innerHTML='<span>লেভেল:</span>'+[['all','সব'],['1','১'],['2','২'],['3','৩'],['4','৪'],['5','৫']].map(([k,t])=>`<button type="button" data-lv="${k}" class="${ST.set.lv===k?'on':''}">${k==='all'?t:'<span class="lg">HSK </span>'+t}</button>`).join('');
   const app=$('#app');app.innerHTML='';app.className='wrap fade';void app.offsetWidth;
   ({practice:viewPractice,home:viewHome,guide:viewGuide,vocab:viewVocab,tones:viewTones,grammar:viewGrammar,listening:viewListening,reading:viewReading,writing:viewWriting,speaking:viewSpeaking,mock:viewMock,survival:viewSurvival})[v](app);
   {const lead=$('#app .lead');if(lead&&HOWTO[v]){let anchor=lead;const nx=lead.nextElementSibling;if(nx&&nx.classList.contains('row')&&nx.querySelector('.seg'))anchor=nx;anchor.insertAdjacentHTML('afterend',howToHTML(v))}
@@ -210,7 +210,7 @@ function viewHome(app){
   const ms=ST.mocks.filter(m=>(m.v||'2')===ST.set.ver);const best=ms.length?Math.max(...ms.map(m=>m.total)):null;
   const learned=WV().filter(w=>ST.srs[wk(w)]).length;
   $('#heroSlot').innerHTML=`<section class="hero"><div class="wrap herog">
-   <div><h1>HSK ১–৪: প্রতিটা শব্দে চাইনিজ, পিনইন, বাংলা, English আর সাউন্ড</h1>
+   <div><h1>HSK ১–৫: প্রতিটা শব্দে চাইনিজ, পিনইন, বাংলা, English আর সাউন্ড</h1>
    <p class="lead herolead">এখন চলছে <b>${verName()}</b> (${V3()?'২০২৫ সালের নতুন সিলেবাস, ১৩ ডিসেম্বর ২০২৬ থেকে পরীক্ষা':'পুরনো সিলেবাস'})। শব্দ শেখা থেকে শুরু করে HSK-3-এর টাইমড মক টেস্ট পর্যন্ত সবকিছু এক জায়গায়। উপরের লাল বার থেকে HSK 2.0 আর 3.0-এর মধ্যে বদলাতে পারো।</p>
    <div class="card nextcard" style="margin:4px 0 6px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;color:var(--ink)"><div><div class="small muted">আজ তোমার পরের কাজ · ${ST.set.lv==='all'?'সব লেভেল':'HSK '+bnNum(ST.set.lv)} বাছাই করা</div><h3 style="font-size:19px;margin:2px 0 4px">${esc(ns.t)}</h3><p class="muted small" style="margin:0">${esc(ns.d)}</p></div><a class="btn pri" href="${ns.href}" data-next-go>${esc(ns.btn)} →</a></div>
    <div class="statrow">
@@ -225,12 +225,12 @@ function viewHome(app){
   </div></section>`;
   $('#wodMore').addEventListener('click',()=>wordDetail(w));
   const isNew=Object.keys(ST.srs).length<10&&!ST.mocks.length;
-  app.innerHTML=`${isNew?`<div class="card" style="border:2px solid var(--red);margin-bottom:18px"><h2>নতুন? এখান থেকে শুরু করো</h2><p>একদম শুরু থেকে HSK-3 পর্যন্ত কীভাবে পড়বে, প্রতিদিন কতক্ষণ কী করবে, সব ধাপে ধাপে লেখা আছে। প্রতিটা সেকশনের উপরেও "কীভাবে করবে?" অংশে ছোট নির্দেশনা পাবে।</p><a class="btn pri" href="#guide">শেখার গাইড দেখো</a></div>`:''}
+  app.innerHTML=`${isNew?`<div class="card" style="border:2px solid var(--red);margin-bottom:18px"><h2>নতুন? এখান থেকে শুরু করো</h2><p>একদম শুরু থেকে HSK-5 পর্যন্ত কীভাবে পড়বে, প্রতিদিন কতক্ষণ কী করবে, সব ধাপে ধাপে লেখা আছে। প্রতিটা সেকশনের উপরেও "কীভাবে করবে?" অংশে ছোট নির্দেশনা পাবে।</p><a class="btn pri" href="#guide">শেখার গাইড দেখো</a></div>`:''}
   <h2>কোন লেভেল অনুশীলন করবে? <span class="lv" style="font-size:15px;vertical-align:middle">${verName()}</span></h2><p class="lead">একটা বেছে নিলে শব্দভান্ডার, ব্যাকরণ, Listening, Reading, Writing আর Speaking-এ শুধু সেই লেভেলের জিনিস আসবে। উপরের লাল বার থেকেও যেকোনো সময় বদলাতে পারবে। প্রতিটা লেভেলে আগের লেভেলের শব্দগুলো বাদ দিয়ে শুধু নতুন শব্দ দেখানো হয়। পরীক্ষায় অবশ্য নিচের লেভেলের শব্দগুলোও জানা লাগবে।</p>
-  <div class="lvpick">${[1,2,3,4].map(l=>{const tot=WV().filter(x=>wl(x)===l).length;return `<button type="button" class="card ${ST.set.lv===String(l)?'on':''}" data-lv="${l}" data-go="vocab"><b>HSK ${bnNum(l)}</b><span class="small" style="display:block;margin-bottom:2px">${bnNum(tot)}টি নতুন শব্দ${l>1?` <span class="muted">(১${l>2?'–'+bnNum(l):'+২'} মিলিয়ে ${bnNum(WV().filter(x=>wl(x)<=l).length)}টি)</span>`:''}</span><span class="muted small">${bnNum(S.filter(x=>cl(x)===l).length)}টি বাক্য · ${bnNum(GR.filter(x=>x.l===l).length)}টি গ্রামার</span></button>`}).join('')}</div>
+  <div class="lvpick">${[1,2,3,4,5].map(l=>{const tot=WV().filter(x=>wl(x)===l).length;return `<button type="button" class="card ${ST.set.lv===String(l)?'on':''}" data-lv="${l}" data-go="vocab"><b>HSK ${bnNum(l)}</b><span class="small" style="display:block;margin-bottom:2px">${bnNum(tot)}টি নতুন শব্দ${l>1?` <span class="muted">(১${l>2?'–'+bnNum(l):'+২'} মিলিয়ে ${bnNum(WV().filter(x=>wl(x)<=l).length)}টি)</span>`:''}</span><span class="muted small">${bnNum(S.filter(x=>cl(x)===l).length)}টি বাক্য · ${bnNum(GR.filter(x=>x.l===l).length)}টি গ্রামার</span></button>`}).join('')}</div>
   <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));margin-bottom:22px">
    <div class="card"><h3>লেভেল অনুযায়ী আয়ত্ত করা শব্দ</h3><p class="small muted">প্রতিটা লেভেলে শুধু সেই লেভেলের নতুন শব্দ গোনা হয়েছে। ফ্ল্যাশকার্ডে চারবার ঠিক বললে শব্দটা "আয়ত্ত" ধরা হয়।</p>
-   ${[1,2,3,4].map(l=>{const tot=WV().filter(x=>wl(x)===l).length,m=mastered(l);return `<div class="mrow" style="margin-top:10px"><span>HSK ${bnNum(l)}</span><div class="meter"><i style="width:${tot?m/tot*100:0}%"></i></div><span>${bnNum(m)}/${bnNum(tot)}</span></div>`}).join('')}
+   ${[1,2,3,4,5].map(l=>{const tot=WV().filter(x=>wl(x)===l).length,m=mastered(l);return `<div class="mrow" style="margin-top:10px"><span>HSK ${bnNum(l)}</span><div class="meter"><i style="width:${tot?m/tot*100:0}%"></i></div><span>${bnNum(m)}/${bnNum(tot)}</span></div>`}).join('')}
    <div class="row" style="margin-top:16px"><a class="btn pri" href="#vocab">${dueCount()?'আজকের রিভিশন শুরু করো':'নতুন শব্দ শেখো'}</a><span class="pill">টানা ${bnNum(ST.streak.n||0)} দিন</span></div></div>
    <div class="card"><h3>মক টেস্টের ইতিহাস</h3>${ST.mocks.length?`<div class="scroll"><table><thead><tr><th>তারিখ</th><th>সংস্করণ</th><th class="num">শোনা</th><th class="num">পড়া</th><th class="num">লেখা</th><th class="num">মোট</th></tr></thead><tbody>${ST.mocks.slice(-5).reverse().map(m=>`<tr><td>${esc(new Date(m.d).toLocaleDateString('bn-BD'))}</td><td>${m.v==='3'?'3.0':'2.0'}</td><td class="num">${bnNum(m.l)}</td><td class="num">${bnNum(m.r)}</td><td class="num">${bnNum(m.w)}</td><td class="num"><b class="${m.v==='3'?'':m.total>=180?'pass':'fail'}">${bnNum(m.total)}</b></td></tr>`).join('')}</tbody></table></div>`:`<p class="muted">এখনো কোনো মক টেস্ট দাওনি। সপ্তাহে অন্তত একটা দিলে বোঝা যাবে কোথায় দুর্বলতা আছে।</p>`}<a class="btn" href="#mock" style="margin-top:12px">মক টেস্ট দাও</a></div>
   </div>
@@ -241,7 +241,7 @@ function viewHome(app){
 /* ---------- vocab ---------- */
 let vMode='list',vLim=60;
 function viewVocab(app){
-  app.innerHTML=`<h1>শব্দভান্ডার <span class="lv" style="font-size:16px;vertical-align:middle">${verName()}</span></h1><p class="lead">${verName()}-এর লেভেল ১–৪-এ মোট ${bnNum(WV().length)}টি শব্দ। ফ্ল্যাশকার্ডে ভুল করা শব্দ বেশি বেশি ফিরে আসবে, আর যেগুলো পারো সেগুলো কয়েক দিন পরপর আসবে।</p>
+  app.innerHTML=`<h1>শব্দভান্ডার <span class="lv" style="font-size:16px;vertical-align:middle">${verName()}</span></h1><p class="lead">${verName()}-এর লেভেল ১–৫-এ মোট ${bnNum(WV().length)}টি শব্দ। ফ্ল্যাশকার্ডে ভুল করা শব্দ বেশি বেশি ফিরে আসবে, আর যেগুলো পারো সেগুলো কয়েক দিন পরপর আসবে।</p>
   <div class="row" style="margin-bottom:16px">${lvFilter()}<div class="seg" id="vm">${[['list','তালিকা'],['flash','ফ্ল্যাশকার্ড'],['quiz','কুইজ']].map(([k,t])=>`<button type="button" data-m="${k}" class="${vMode===k?'on':''}">${t}</button>`).join('')}</div></div><div id="vbody"></div>`;
   $('#vm').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;vMode=b.dataset.m;route();reveal($('#vbody'))});
   const body=$('#vbody');const pool=WV().filter(w=>lvOK(wl(w)));
@@ -379,7 +379,7 @@ function toneDrill(tb){
 /* ---------- grammar ---------- */
 function viewGrammar(app){
   const list=GR.filter(g=>lvOK(g.l));
-  app.innerHTML=`<h1>ব্যাকরণ</h1><p class="lead">HSK ১–৪-এর মূল গ্রামার পয়েন্টগুলো বাংলায় ব্যাখ্যা করা হয়েছে। প্রতিটা উদাহরণ বাক্য শুনতে পাবে। বাক্যের যেকোনো শব্দে চাপ দিলে সেই শব্দের অর্থ দেখাবে।</p>
+  app.innerHTML=`<h1>ব্যাকরণ</h1><p class="lead">HSK ১–৫-এর মূল গ্রামার পয়েন্টগুলো বাংলায় ব্যাখ্যা করা হয়েছে। প্রতিটা উদাহরণ বাক্য শুনতে পাবে। বাক্যের যেকোনো শব্দে চাপ দিলে সেই শব্দের অর্থ দেখাবে।</p>
   <div class="row" style="margin-bottom:16px">${lvFilter()}</div>
   <div class="stack">${list.map((g,i)=>`<details class="g"${i===0?' open':''}><summary><span class="lv">HSK ${bnNum(g.l)}</span><b>${esc(g.title)}</b><span class="pat">${esc(g.pat)}</span></summary><div class="gb"><p>${esc(g.bn)}</p>${ST.set.en?`<p class="en small">${esc(g.en)}</p>`:''}${g.ex.map(s=>`<div class="ex">${spk(s.z,'sm')}<div>${pyWrap(tokHTML(s,{click:true}))}${trHTML(s)}</div></div>`).join('')}</div></details>`).join('')}</div>
   <div class="card needs-ai" style="margin-top:22px" hidden><h2>শিক্ষককে প্রশ্ন করো</h2><p class="muted">যেকোনো গ্রামার নিয়ে প্রশ্ন বাংলায় লেখো। যেমন: "了 আর 过-এর পার্থক্য কী?" অথবা "把 বাক্য কখন ব্যবহার করব?"</p>
@@ -573,7 +573,7 @@ function writeAI(wb){
     <div class="row" style="margin-top:10px"><button class="btn pri needs-ai" type="button" id="wchk" ${sampleCap?'':'hidden'}>AI দিয়ে যাচাই করো</button>${model?'<button class="btn" type="button" id="wmod">মডেল বাক্য দেখো</button>':''}<button class="btn" type="button" id="wsay">আমার বাক্য শোনো</button><button class="btn sm" type="button" id="wnx">অন্য শব্দ</button></div>
     <div class="ai" id="wout"></div><div id="wmodel" hidden>${model?`<div class="ex" style="margin-top:12px">${spk(model.z,'sm')}<div>${pyWrap(tokHTML(model))}${trHTML(model)}</div></div>`:''}</div></div>`;
     const chk=$('#wchk');if(chk)chk.addEventListener('click',()=>{const t=$('#wtx').value.trim();if(!t){toast('আগে একটা বাক্য লেখো');return}bump('writing',true);
-      askAI(AI_SYS+`শিক্ষার্থীকে "${w.z}" (${w.p}, অর্থ: ${w.b}) শব্দটা দিয়ে একটা বাক্য লিখতে বলা হয়েছিল। সে লিখেছে: "${t}"\nএভাবে উত্তর দাও:\n১) স্কোর: x/১০\n২) সঠিক রূপ (চাইনিজ) + পিনইন + বাংলা অর্থ\n৩) কী কী ভুল ছিল আর কেন, সংক্ষেপে বাংলায়\n৪) একই শব্দ দিয়ে আরেকটা HSK-3 লেভেলের উদাহরণ বাক্য\nবাক্য একদম ঠিক হলে প্রশংসা করো।`,$('#wout'),chk)});
+      askAI(AI_SYS+`শিক্ষার্থীকে "${w.z}" (${w.p}, অর্থ: ${w.b}) শব্দটা দিয়ে একটা বাক্য লিখতে বলা হয়েছিল। সে লিখেছে: "${t}"\nএভাবে উত্তর দাও:\n১) স্কোর: x/১০\n২) সঠিক রূপ (চাইনিজ) + পিনইন + বাংলা অর্থ\n৩) কী কী ভুল ছিল আর কেন, সংক্ষেপে বাংলায়\n৪) একই শব্দ দিয়ে শিক্ষার্থীর লেভেলের আরেকটা সহজ উদাহরণ বাক্য\nবাক্য একদম ঠিক হলে প্রশংসা করো।`,$('#wout'),chk)});
     const md=$('#wmod');if(md)md.addEventListener('click',()=>{$('#wmodel').hidden=false;md.hidden=true});
     $('#wsay').addEventListener('click',()=>{const t=$('#wtx').value.trim();if(t)say(t)});
     $('#wnx').addEventListener('click',next);
@@ -725,22 +725,22 @@ function nextStep(){
     if(st<a.length)return{t:`${L(l)}-এর নতুন শব্দ শেখো`,d:`এই লেভেলে ${bnNum(a.length)}টার মধ্যে ${bnNum(st)}টা শুরু করেছ। আজ ১০টা নতুন শব্দ শেখো, তারপর ${L(l)}-এর Listening আর গ্রামার অনুশীলন করো।`,href:'#vocab',btn:`${L(l)} ফ্ল্যাশকার্ড`,lv:sel,mode:'flash'};
     const m=a.filter(w=>(ST.srs[wk(w)]||[0])[0]>=4).length;
     if(m<a.length*0.7)return{t:`${L(l)}-এর অনুশীলন চালিয়ে যাও`,d:`এই লেভেলের সব শব্দ শুরু করেছ, আয়ত্ত হয়েছে ${bnNum(m)}/${bnNum(a.length)}টা। প্রতিদিন রিভিশনের পাশাপাশি ${L(l)}-এর Listening, Reading আর Writing অনুশীলন করো।`,href:'#practice',btn:`${L(l)} অনুশীলন`,lv:sel};
-    if(l<4)return{t:`${L(l)} প্রায় শেষ! এবার ${L(l+1)}`,d:`এই লেভেলের ৭০%-এর বেশি শব্দ আয়ত্ত হয়েছে। উপরের লাল বার থেকে ${L(l+1)} বেছে নতুন শব্দ শুরু করো।`,href:'#vocab',btn:`${L(l+1)} শুরু করো`,lv:String(l+1),mode:'flash'};
-    return{t:'মক টেস্ট দাও',d:'HSK ৪-এর বেশিরভাগ শব্দ আয়ত্ত হয়েছে, দারুণ! HSK-3-এর মক টেস্ট দিয়ে নিজেকে যাচাই করো, আর নিয়মিত রিভিশন চালিয়ে যাও।',href:'#mock',btn:'মক টেস্ট খোলো'};
+    if(l<5)return{t:`${L(l)} প্রায় শেষ! এবার ${L(l+1)}`,d:`এই লেভেলের ৭০%-এর বেশি শব্দ আয়ত্ত হয়েছে। উপরের লাল বার থেকে ${L(l+1)} বেছে নতুন শব্দ শুরু করো।`,href:'#vocab',btn:`${L(l+1)} শুরু করো`,lv:String(l+1),mode:'flash'};
+    return{t:'মক টেস্ট দাও',d:'HSK ৫-এর বেশিরভাগ শব্দ আয়ত্ত হয়েছে, দারুণ! HSK-3-এর মক টেস্ট দিয়ে নিজেকে যাচাই করো, আর নিয়মিত রিভিশন চালিয়ে যাও।',href:'#mock',btn:'মক টেস্ট খোলো'};
   }
   const due=dueCount();
   if(due>0)return{t:`আজ ${bnNum(due)}টা শব্দের রিভিশন বাকি`,d:'আগে রিভিশন শেষ করো, তারপর নতুন শব্দ। রিভিশন বাদ দিলে শেখা শব্দ ভুলে যাবে।',href:'#vocab',btn:'রিভিশন শুরু করো',mode:'flash'};
-  for(const l of[1,2,3,4]){const a=ofLv(l);if(started(a)<a.length)return{t:`${L(l)}-এর নতুন শব্দ শেখো`,d:`এই লেভেলে ${bnNum(a.length)}টার মধ্যে ${bnNum(started(a))}টা শুরু করেছ। আজ ১০টা নতুন শব্দ শেখো, তারপর একই লেভেলের Listening আর গ্রামার অনুশীলন করো। নির্দিষ্ট লেভেল ধরে পড়তে চাইলে উপরের লাল বার থেকে বেছে নাও।`,href:'#vocab',btn:`${L(l)} ফ্ল্যাশকার্ড`,lv:String(l),mode:'flash'}}
+  for(const l of[1,2,3,4,5]){const a=ofLv(l);if(started(a)<a.length)return{t:`${L(l)}-এর নতুন শব্দ শেখো`,d:`এই লেভেলে ${bnNum(a.length)}টার মধ্যে ${bnNum(started(a))}টা শুরু করেছ। আজ ১০টা নতুন শব্দ শেখো, তারপর একই লেভেলের Listening আর গ্রামার অনুশীলন করো। নির্দিষ্ট লেভেল ধরে পড়তে চাইলে উপরের লাল বার থেকে বেছে নাও।`,href:'#vocab',btn:`${L(l)} ফ্ল্যাশকার্ড`,lv:String(l),mode:'flash'}}
   return{t:'মক টেস্ট দাও',d:'সব শব্দ শুরু করে ফেলেছ! এখন সপ্তাহে একটা মক টেস্ট দাও আর দুর্বল অংশে অনুশীলন করো।',href:'#mock',btn:'মক টেস্ট খোলো'};
 }
 document.addEventListener('click',e=>{const a=e.target.closest('[data-next-go]');if(!a)return;const n=nextStep();if(n.lv)ST.set.lv=n.lv;if(n.mode)vMode=n.mode;save()});
 
 function viewGuide(app){
   const v3=V3();const total=WV().length;
-  app.innerHTML=`<h1>কীভাবে শুরু করবে</h1><p class="lead">একদম নতুন হলেও চিন্তা নেই। নিচের ধাপগুলো ক্রমানুসারে মানলেই HSK-3-এর জন্য প্রস্তুত হয়ে যাবে। প্রতিদিন ৩০–৪৫ মিনিট সময় দিলেই যথেষ্ট, তবে প্রতিদিন দেওয়াটা জরুরি।</p>
+  app.innerHTML=`<h1>কীভাবে শুরু করবে</h1><p class="lead">একদম নতুন হলেও চিন্তা নেই। নিচের ধাপগুলো ক্রমানুসারে মানলেই ধাপে ধাপে HSK ১ থেকে ৫ পর্যন্ত প্রস্তুত হয়ে যাবে (মক টেস্ট এখন HSK-3 ফরম্যাটে)। প্রতিদিন ৩০–৪৫ মিনিট সময় দিলেই যথেষ্ট, তবে প্রতিদিন দেওয়াটা জরুরি।</p>
   <div class="card"><h2>প্রথমে একটা জিনিস ঠিক করো: কোন সংস্করণ?</h2>
   <p>উপরের লাল বারে <b>HSK 2.0</b> আর <b>HSK 3.0</b> বাটন আছে। ১৩ ডিসেম্বর ২০২৬ থেকে নতুন HSK 3.0 পরীক্ষা চালু হচ্ছে, তাই এর পরে পরীক্ষা দিলে <b>HSK 3.0</b> বেছে নাও (এখন এটাই বাছাই করা আছে)। ইউনিভার্সিটি কোনটা চায়, একবার জেনে নিও।</p>
-  <p class="muted small">এখন চলছে: <b>${verName()}</b> · লেভেল ১–৪-এ মোট ${bnNum(total)}টি শব্দ</p></div>
+  <p class="muted small">এখন চলছে: <b>${verName()}</b> · লেভেল ১–৫-এ মোট ${bnNum(total)}টি শব্দ</p></div>
 
   <h2 style="margin-top:24px">শেখার ধাপ</h2>
   <div class="stack">${[

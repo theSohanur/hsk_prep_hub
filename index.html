@@ -50,8 +50,8 @@ header.top{background:var(--red);color:#fff;padding-top:env(safe-area-inset-top)
 .lvtop button.on{background:#fff;color:var(--redd)}
 .lvtop>span{align-self:center;padding:0 6px 0 8px;font-size:14px;opacity:.9}
 .lvtop .mo{display:none}
-.lvpick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:22px}
-@media(max-width:900px){.lvpick{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lvpick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:22px}
+@media(max-width:1100px){.lvpick{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:900px){.lvpick{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .lvpick button{text-align:left;cursor:pointer;font:inherit;color:inherit}
 .lvpick button.on{border-color:var(--red);box-shadow:0 0 0 2px var(--red) inset}
 .lvpick b{font-size:24px;display:block}
@@ -192,13 +192,13 @@ dialog::backdrop{background:rgba(20,10,10,.45)}
 footer{color:var(--mute);font-size:14px;padding:24px 0 40px;border-top:1px solid var(--line)}
 .scroll{overflow-x:auto}
 .hdsel{display:flex;gap:10px;flex-wrap:wrap;order:3}
-#setBtn{order:4}
+#setBtn{order:4;width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center;flex:none}#setBtn svg{transition:transform .4s}#setBtn:hover svg{transform:rotate(60deg)}
 @media(max-width:600px){
  .bar1{gap:10px;padding:10px 0 8px}
  .seal{width:38px;height:38px;font-size:22px}
  .brand{font-size:19px}.brand small{display:none}
  .bar1 .sp{display:none}
- #setBtn{order:2;margin-left:auto;min-height:38px;padding:6px 12px}
+ #setBtn{order:2;margin-left:auto;width:42px;height:42px;min-height:42px;padding:0}
  .hdsel{order:5;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:8px}
  .lvtop{flex:none;flex-wrap:nowrap}
  .lvtop .lg{display:none}
@@ -220,7 +220,7 @@ footer{color:var(--mute);font-size:14px;padding:24px 0 40px;border-top:1px solid
  .nextcard{grid-template-columns:minmax(0,1fr)!important}
 }
 @media(min-width:601px){.bar1 .sp{flex:1}}
-@media(max-width:360px){.lvtop>span{display:none!important}.lvtop button{padding:6px 8px;min-width:34px}.hdsel{gap:6px}}
+@media(max-width:420px){.lvtop button{padding:6px 7px;min-width:36px}.lvtop{gap:1px}}@media(max-width:400px){.lvtop>span{display:none!important}}@media(max-width:360px){.lvtop>span{display:none!important}.lvtop button{padding:6px 4px;min-width:31px;font-size:14px}.hdsel{gap:5px}}
 .bnav{display:none}
 .spnav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
 .spnav .btn{padding:9px 8px}
@@ -266,9 +266,9 @@ footer{color:var(--mute);font-size:14px;padding:24px 0 40px;border-top:1px solid
   <div class="wrap">
     <div class="bar1">
       <div class="seal" aria-hidden="true">汉</div>
-      <div class="brand">HSK Prep Hub<small>HSK ১–৪ · চাইনিজ · পিনইন · বাংলা · English · সাউন্ড</small></div>
+      <div class="brand">HSK Prep Hub<small>HSK ১–৫ · চাইনিজ · পিনইন · বাংলা · English · সাউন্ড</small></div>
       <div class="sp"></div>
-      <button class="hbtn" id="setBtn" type="button">সেটিংস</button>
+      <button class="hbtn" id="setBtn" type="button" aria-label="সেটিংস" title="সেটিংস"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1.08-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1.08 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
       <div class="hdsel"><div class="lvtop" id="verTop" role="group" aria-label="HSK সংস্করণ"></div><div class="lvtop" id="lvTop" role="group" aria-label="লেভেল বাছাই"></div></div>
     </div>
     <nav class="tabs" id="nav" aria-label="সেকশন"></nav>
@@ -276,7 +276,7 @@ footer{color:var(--mute);font-size:14px;padding:24px 0 40px;border-top:1px solid
 </header>
 <div id="heroSlot"></div>
 <main><div class="wrap" id="app"><p class="muted">লোড হচ্ছে…</p></div></main>
-<footer><div class="wrap">শব্দতালিকা: পুরনো HSK 2.0 (লেভেল ১–৪, ১,১৯৫টি শব্দ) আর নতুন HSK 3.0 (২০২৫ সালের সিলেবাস, লেভেল ১–৪, ১,৯৭৮টি শব্দ)। উপরের লাল বার থেকে সংস্করণ বদলাতে পারো। এটা স্বাধীন ওয়েবসাইট ভার্সন, তাই AI ফিডব্যাকের অংশগুলো এখানে নেই। উচ্চারণ আসে তোমার ব্রাউজারের চাইনিজ ভয়েস থেকে (Chrome বা Edge-এ সবচেয়ে ভালো)। তোমার অগ্রগতি এই ব্রাউজারেই সেভ থাকে।</div></footer>
+<footer><div class="wrap">শব্দতালিকা: পুরনো HSK 2.0 (লেভেল ১–৫, ২,৪৯৫টি শব্দ) আর নতুন HSK 3.0 (২০২৫ সালের সিলেবাস, লেভেল ১–৫, ৩,৫৫৭টি শব্দ)। উপরের লাল বার থেকে সংস্করণ বদলাতে পারো। এটা স্বাধীন ওয়েবসাইট ভার্সন, তাই AI ফিডব্যাকের অংশগুলো এখানে নেই। উচ্চারণ আসে তোমার ব্রাউজারের চাইনিজ ভয়েস থেকে (Chrome বা Edge-এ সবচেয়ে ভালো)। তোমার অগ্রগতি এই ব্রাউজারেই সেভ থাকে।</div></footer>
 
 <nav class="bnav" id="bnav" aria-label="প্রধান মেনু"></nav>
 <dialog id="dlg"><div class="dlgb" id="dlgBody"></div></dialog>
