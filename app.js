@@ -144,10 +144,10 @@ function wordDetail(w){
 }
 /* ---------- router ---------- */
 const VIEWS=[
- ['home','হোম','家'],['vocab','শব্দভান্ডার','词'],['tones','পিনইন ও টোন','音'],['grammar','ব্যাকরণ','法'],
+ ['home','হোম','家'],['guide','শুরু করো','始'],['vocab','শব্দভান্ডার','词'],['tones','পিনইন ও টোন','音'],['grammar','ব্যাকরণ','法'],
  ['listening','Listening','听'],['reading','Reading','读'],['writing','Writing','写'],['speaking','Speaking','说'],
  ['mock','মক টেস্ট','考'],['survival','চীনে দৈনন্দিন','生']];
-const DESC={vocab:'HSK ১–৩-এর সব শব্দ: ফ্ল্যাশকার্ড, কুইজ আর বারবার রিভিশন',tones:'৪টা টোন, initials/finals, টোন বদলের নিয়ম আর শোনার ড্রিল',grammar:'HSK ১–৩-এর ৩০টি গ্রামার পয়েন্ট, বাংলায় ব্যাখ্যা',listening:'শব্দ, বাক্য, সংলাপ আর সত্য/মিথ্যা শোনার অনুশীলন',reading:'শূন্যস্থান, উত্তর মেলানো আর অনুচ্ছেদ পড়া',writing:'শব্দ সাজিয়ে বাক্য, পিনইন দেখে অক্ষর, AI দিয়ে বাক্য যাচাই',speaking:'শুনে বলো, উচ্চারণ মিলিয়ে দেখো, AI ফিডব্যাক',mock:'HSK-3-এর আসল ফরম্যাটে টাইমড পরীক্ষা (৮০ প্রশ্ন)',survival:'ক্যাম্পাস, ব্যাংক, খাবার, যাতায়াতের দরকারি বাক্য'};
+const DESC={guide:'নতুন? কোথা থেকে শুরু করবে, প্রতিদিন কী করবে, ধাপে ধাপে',vocab:'HSK ১–৩-এর সব শব্দ: ফ্ল্যাশকার্ড, কুইজ আর বারবার রিভিশন',tones:'৪টা টোন, initials/finals, টোন বদলের নিয়ম আর শোনার ড্রিল',grammar:'HSK ১–৩-এর ৩০টি গ্রামার পয়েন্ট, বাংলায় ব্যাখ্যা',listening:'শব্দ, বাক্য, সংলাপ আর সত্য/মিথ্যা শোনার অনুশীলন',reading:'শূন্যস্থান, উত্তর মেলানো আর অনুচ্ছেদ পড়া',writing:'শব্দ সাজিয়ে বাক্য, পিনইন দেখে অক্ষর, AI দিয়ে বাক্য যাচাই',speaking:'শুনে বলো, উচ্চারণ মিলিয়ে দেখো, AI ফিডব্যাক',mock:'HSK-3-এর আসল ফরম্যাটে টাইমড পরীক্ষা (৮০ প্রশ্ন)',survival:'ক্যাম্পাস, ব্যাংক, খাবার, যাতায়াতের দরকারি বাক্য'};
 let cleanup=[];
 function route(){
   stopSay();cleanup.forEach(f=>{try{f()}catch(e){}});cleanup=[];SAYS.clear();
@@ -158,7 +158,8 @@ function route(){
   $('#verTop').innerHTML='<span class="mo">HSK</span>'+[['2','2.0'],['3','3.0']].map(([k,t])=>`<button type="button" data-ver="${k}" class="${ST.set.ver===k?'on':''}" aria-label="HSK ${t}"><span class="lg">HSK </span>${t}</button>`).join('');
   $('#lvTop').innerHTML='<span>লেভেল:</span>'+[['all','সব'],['1','১'],['2','২'],['3','৩']].map(([k,t])=>`<button type="button" data-lv="${k}" class="${ST.set.lv===k?'on':''}">${k==='all'?t:'<span class="lg">HSK </span>'+t}</button>`).join('');
   const app=$('#app');app.innerHTML='';app.className='wrap fade';void app.offsetWidth;
-  ({home:viewHome,vocab:viewVocab,tones:viewTones,grammar:viewGrammar,listening:viewListening,reading:viewReading,writing:viewWriting,speaking:viewSpeaking,mock:viewMock,survival:viewSurvival})[v](app);
+  ({home:viewHome,guide:viewGuide,vocab:viewVocab,tones:viewTones,grammar:viewGrammar,listening:viewListening,reading:viewReading,writing:viewWriting,speaking:viewSpeaking,mock:viewMock,survival:viewSurvival})[v](app);
+  {const lead=$('#app .lead');if(lead&&HOWTO[v])lead.insertAdjacentHTML('afterend',howToHTML(v))}
   $$('.needs-ai').forEach(el=>el.hidden=!sampleCap);
   if(h!==v||!location.hash)window.scrollTo(0,0);
 }
@@ -212,7 +213,10 @@ function viewHome(app){
     <div class="row" style="margin-top:10px">${spk(w.z.replace(/…/g,''))}<button class="btn sm" type="button" id="wodMore">উদাহরণ দেখো</button></div></div></div>
   </div></section>`;
   $('#wodMore').addEventListener('click',()=>wordDetail(w));
-  app.innerHTML=`<h2>কোন লেভেল অনুশীলন করবে? <span class="lv" style="font-size:15px;vertical-align:middle">${verName()}</span></h2><p class="lead">একটা বেছে নিলে শব্দভান্ডার, ব্যাকরণ, Listening, Reading, Writing আর Speaking-এ শুধু সেই লেভেলের জিনিস আসবে। উপরের লাল বার থেকেও যেকোনো সময় বদলাতে পারবে।</p>
+  const ns=nextStep();const isNew=Object.keys(ST.srs).length<10&&!ST.mocks.length;
+  app.innerHTML=`${isNew?`<div class="card" style="border:2px solid var(--red);margin-bottom:18px"><h2>নতুন? এখান থেকে শুরু করো</h2><p>একদম শুরু থেকে HSK-3 পর্যন্ত কীভাবে পড়বে, প্রতিদিন কতক্ষণ কী করবে, সব ধাপে ধাপে লেখা আছে। প্রতিটা সেকশনের উপরেও "কীভাবে করবে?" অংশে ছোট নির্দেশনা পাবে।</p><a class="btn pri" href="#guide">শেখার গাইড দেখো</a></div>`:''}
+  <div class="card nextcard" style="margin-bottom:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center"><div><div class="small muted">আজ তোমার পরের কাজ</div><h3 style="font-size:20px;margin:2px 0 4px">${esc(ns.t)}</h3><p class="muted" style="margin:0">${esc(ns.d)}</p></div><a class="btn pri" href="${ns.href}" data-next-go>${esc(ns.btn)} →</a></div>
+  <h2>কোন লেভেল অনুশীলন করবে? <span class="lv" style="font-size:15px;vertical-align:middle">${verName()}</span></h2><p class="lead">একটা বেছে নিলে শব্দভান্ডার, ব্যাকরণ, Listening, Reading, Writing আর Speaking-এ শুধু সেই লেভেলের জিনিস আসবে। উপরের লাল বার থেকেও যেকোনো সময় বদলাতে পারবে।</p>
   <div class="lvpick">${[1,2,3].map(l=>{const tot=WV().filter(x=>wl(x)===l).length;return `<button type="button" class="card ${ST.set.lv===String(l)?'on':''}" data-lv="${l}" data-go="vocab"><b>HSK ${bnNum(l)}</b><span class="muted small">${bnNum(tot)}টি শব্দ · ${bnNum(S.filter(x=>cl(x)===l).length)}টি বাক্য · ${bnNum(GR.filter(x=>x.l===l).length)}টি গ্রামার</span></button>`}).join('')}</div>
   <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));margin-bottom:22px">
    <div class="card"><h3>লেভেল অনুযায়ী আয়ত্ত করা শব্দ</h3><p class="small muted">ফ্ল্যাশকার্ডে চারবার ঠিক বললে শব্দটা "আয়ত্ত" ধরা হয়।</p>
@@ -667,4 +671,67 @@ function mockResult(app){
     route();
   }catch(e){$('#app').innerHTML='<div class="card"><h2>ডেটা লোড করা যায়নি</h2><p class="muted">পেজটা আবার রিফ্রেশ করে দেখো।</p></div>';console.error(e)}
 })();
+/* ---------- beginner guide ---------- */
+const HOWTO={
+ vocab:['ডান দিকের বাটন থেকে <b>ফ্ল্যাশকার্ড</b> বাছো। প্রতিদিন ১০টা নতুন শব্দ আসবে, সাথে আগের শেখা শব্দের রিভিশন।','অক্ষরটা দেখে আগে নিজে মনে করার চেষ্টা করো: এর উচ্চারণ কী, অর্থ কী? তারপর <b>উত্তর দেখো</b> চাপো।','সত্যি মনে থাকলে <b>পারি</b>, কষ্ট হলে <b>কষ্ট করে মনে পড়ল</b>, ভুলে গেলে <b>ভুলে গেছি</b> চাপো। ভুলে যাওয়া শব্দ আজই আবার আসবে, যেগুলো পারো সেগুলো কয়েক দিন পরপর আসবে।','স্পিকার বাটনে চাপ দিয়ে প্রতিটা শব্দ জোরে জোরে বলো। সপ্তাহে একবার <b>কুইজ</b> দিয়ে নিজেকে যাচাই করো।'],
+ tones:['প্রথমে <b>শেখো</b> ট্যাবে ৪টা টোনের ছবি দেখো, আর mā má mǎ mà শুনে নকল করো।','<b>Initials ও Finals</b> ট্যাবে প্রতিটা ঘরে চাপ দিয়ে শোনো। বিশেষ করে zh/z, ch/c, sh/s, q, x আর ü-তে বেশি সময় দাও।','<b>শোনার ড্রিল</b>-এ প্রতিদিন ৫ মিনিট টোন চেনার অনুশীলন করো। ৮০%-এর বেশি ঠিক হলে দুই সিলেবলের শব্দে যাও।'],
+ grammar:['লেভেল অনুযায়ী একটা একটা করে পয়েন্ট খোলো। প্রথমে বাংলা ব্যাখ্যা পড়ো, তারপর উদাহরণগুলো শোনো।','প্রতিটা উদাহরণ জোরে বলো, তারপর একই ছাঁচে নিজে একটা বাক্য বানাও।','বাক্যের যেকোনো শব্দে চাপ দিলে তার অর্থ দেখাবে।'],
+ listening:['শুরু করো <b>শব্দ</b> দিয়ে, তারপর <b>বাক্য চেনা</b>, <b>সত্য/মিথ্যা</b> আর শেষে <b>সংলাপ</b>।','প্রথমবার স্বাভাবিক গতিতে শোনো। না বুঝলে <b>ধীরে</b> বাটনে চাপ দাও।','উত্তর দেওয়ার পর লেখাটা পড়ো, আর না বোঝা শব্দগুলো খেয়াল করো। এরপর আরেকবার শুনে মিলিয়ে নাও।'],
+ reading:['<b>শূন্যস্থান</b> দিয়ে শুরু করো, এটা সবচেয়ে সহজ।','প্রথমে পিনইন দেখে পড়ো। অভ্যাস হয়ে গেলে সেটিংস থেকে পিনইন বন্ধ করে দাও, কারণ আসল পরীক্ষায় পিনইন থাকে না।','<b>অনুচ্ছেদে</b> অচেনা শব্দে চাপ দিলে অর্থ দেখাবে। পুরোটা বুঝতে চাইলে <b>অনুবাদ দেখো</b> চাপো।'],
+ writing:['<b>বাক্য সাজাও</b>-এ টুকরোগুলোতে চাপ দিয়ে ঠিক ক্রমে বসাও। মনে রাখবে: কে → কখন → কোথায় → কী করে।','<b>পিনইন দেখে অক্ষর</b>-এর জন্য কম্পিউটার বা ফোনে চাইনিজ (পিনইন) কিবোর্ড চালু করে নাও। প্রথমদিকে অপশন দেখে উত্তর দিলেও চলবে।','নিয়মিত হাতে খাতায় অক্ষর লেখো। নতুন HSK 3.0-তে হাতে অক্ষর লেখার গুরুত্ব বেড়েছে।'],
+ speaking:['স্পিকারে চাপ দিয়ে বাক্যটা শোনো, তারপর <b>এবার তুমি বলো</b> চাপো আর জোরে বলো।','লাল দাগ দেওয়া অক্ষরগুলো ঠিকমতো শোনা যায়নি। সেগুলো আবার শুনে বলো।','মাইক কাজ না করলে ফোনের ভয়েস টাইপিং দিয়ে চাইনিজে বলে নিচের বক্সে পেস্ট করো।'],
+ mock:['শব্দ আর অনুশীলন কিছুটা হয়ে গেলে প্রথম মক টেস্ট দাও। প্রথমবার স্কোর কম এলে চিন্তা কোরো না।','মক দেওয়ার সময় শান্ত জায়গায় বসো আর হেডফোন লাগাও। মাঝপথে থামবে না।','ফলাফলের নিচে প্রতিটা ভুল উত্তর দেখো, আর যে অংশে নম্বর কম সেই সেকশনে বেশি অনুশীলন করো। সপ্তাহে একটা মক যথেষ্ট।'],
+ survival:['প্রতিদিন একটা বিভাগ থেকে ৩–৪টা বাক্য শোনো আর জোরে বলো।','চীনে যাওয়ার আগে নিজের পরিচয়, খাবার (হালাল, ঝাল না), যাতায়াত আর ব্যাংকের বাক্যগুলো মুখস্থ করে রাখো।']};
+function howToHTML(v){const steps=HOWTO[v];if(!steps)return'';const fresh=!(ST.stats[v]&&ST.stats[v].n>0)&&!(v==='vocab'&&Object.keys(ST.srs).length);
+  return `<details class="g howto" ${fresh?'open':''} style="margin-bottom:16px"><summary><b>কীভাবে করবে?</b><span class="small muted">${fresh?'প্রথমবার এসেছ, তাই খোলা আছে':'চাপ দিলে খুলবে'}</span></summary><div class="gb"><ol style="margin:0;padding-left:1.3em">${steps.map(s=>`<li style="margin-bottom:6px">${s}</li>`).join('')}</ol></div></details>`}
+
+/* what to do next, based on progress */
+function nextStep(){
+  const tn=(ST.stats.tones||{}).n||0;const lv1=WV().filter(w=>wl(w)===1),lv2=WV().filter(w=>wl(w)===2),lv3=WV().filter(w=>wl(w)===3);
+  const started=a=>a.filter(w=>ST.srs[wk(w)]).length;const due=dueCount();
+  if(tn<20)return{t:'পিনইন আর টোন দিয়ে শুরু করো',d:'চাইনিজ শেখার প্রথম ধাপ হলো ৪টা টোন চেনা। ১৫–২০ মিনিট টোন ল্যাবে কাটাও, তারপর শব্দ শেখা শুরু করো।',href:'#tones',btn:'টোন ল্যাব খোলো'};
+  if(due>0)return{t:`আজ ${bnNum(due)}টা শব্দের রিভিশন বাকি`,d:'আগে রিভিশন শেষ করো, তারপর নতুন শব্দ। রিভিশন বাদ দিলে শেখা শব্দ ভুলে যাবে।',href:'#vocab',btn:'রিভিশন শুরু করো',lv:null,mode:'flash'};
+  for(const[a,l]of[[lv1,1],[lv2,2],[lv3,3]]){if(started(a)<a.length)return{t:`HSK ${bnNum(l)}-এর নতুন শব্দ শেখো`,d:`এই লেভেলে ${bnNum(a.length)}টার মধ্যে ${bnNum(started(a))}টা শুরু করেছ। আজ ১০টা নতুন শব্দ শেখো, তারপর একই লেভেলের Listening আর গ্রামার অনুশীলন করো।`,href:'#vocab',btn:`HSK ${bnNum(l)} ফ্ল্যাশকার্ড`,lv:String(l),mode:'flash'}}
+  return{t:'মক টেস্ট দাও',d:'সব শব্দ শুরু করে ফেলেছ! এখন সপ্তাহে একটা মক টেস্ট দাও আর দুর্বল অংশে অনুশীলন করো।',href:'#mock',btn:'মক টেস্ট খোলো'};
+}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-next-go]');if(!a)return;const n=nextStep();if(n.lv)ST.set.lv=n.lv;if(n.mode)vMode=n.mode;save()});
+
+function viewGuide(app){
+  const v3=V3();const total=WV().length;
+  app.innerHTML=`<h1>কীভাবে শুরু করবে</h1><p class="lead">একদম নতুন হলেও চিন্তা নেই। নিচের ধাপগুলো ক্রমানুসারে মানলেই HSK-3-এর জন্য প্রস্তুত হয়ে যাবে। প্রতিদিন ৩০–৪৫ মিনিট সময় দিলেই যথেষ্ট, তবে প্রতিদিন দেওয়াটা জরুরি।</p>
+  <div class="card"><h2>প্রথমে একটা জিনিস ঠিক করো: কোন সংস্করণ?</h2>
+  <p>উপরের লাল বারে <b>HSK 2.0</b> আর <b>HSK 3.0</b> বাটন আছে। ১৩ ডিসেম্বর ২০২৬ থেকে নতুন HSK 3.0 পরীক্ষা চালু হচ্ছে, তাই এর পরে পরীক্ষা দিলে <b>HSK 3.0</b> বেছে নাও (এখন এটাই বাছাই করা আছে)। ইউনিভার্সিটি কোনটা চায়, একবার জেনে নিও।</p>
+  <p class="muted small">এখন চলছে: <b>${verName()}</b> · লেভেল ১–৩-এ মোট ${bnNum(total)}টি শব্দ</p></div>
+
+  <h2 style="margin-top:24px">শেখার ধাপ</h2>
+  <div class="stack">${[
+   ['১','পিনইন আর টোন শেখো','প্রথম ৫–৭ দিন','#tones','টোন ল্যাব','চাইনিজে একই শব্দ টোন বদলালে অর্থ বদলে যায়। তাই শব্দ শেখার আগে ৪টা টোন আর পিনইনের ধ্বনিগুলো চিনে নাও। প্রতিদিন ১৫ মিনিট "শোনার ড্রিল" করো।'],
+   ['২','HSK ১-এর শব্দ শেখো','প্রতিদিন ১০টা নতুন শব্দ','#vocab','শব্দভান্ডার',`উপরের লাল বারে <b>লেভেল ১</b> বেছে শব্দভান্ডার → ফ্ল্যাশকার্ড খোলো। প্রতিদিন আগে রিভিশন, তারপর ১০টা নতুন শব্দ। HSK ১ শেষ করতে প্রায় ${bnNum(v3?30:15)} দিন লাগবে।`],
+   ['৩','একই লেভেলের গ্রামার পড়ো','সপ্তাহে ২–৩টা পয়েন্ট','#grammar','ব্যাকরণ','শব্দ শেখার পাশাপাশি সেই লেভেলের গ্রামার পয়েন্টগুলো পড়ো। প্রতিটা উদাহরণ শুনে জোরে বলো।'],
+   ['৪','Listening আর Reading অনুশীলন','প্রতিদিন ১০–১৫ মিনিট','#listening','Listening','যত শব্দ শিখছ, সেই লেভেলেই Listening (শব্দ → বাক্য → সংলাপ) আর Reading (শূন্যস্থান → অনুচ্ছেদ) করো।'],
+   ['৫','Writing আর Speaking','প্রতিদিন ৫–১০ মিনিট','#writing','Writing','বাক্য সাজানো আর পিনইন থেকে অক্ষর লেখা অনুশীলন করো। Speaking-এ বাক্য শুনে জোরে বলো। নতুন HSK 3.0-তে লেভেল ৩ থেকে Speaking পরীক্ষাও আছে।'],
+   ['৬','পরের লেভেলে যাও','লেভেলের ৭০%+ শব্দ আয়ত্ত হলে','#home','অগ্রগতি দেখো','হোম পেজে লেভেল অনুযায়ী অগ্রগতি দেখায়। কোনো লেভেলের বেশিরভাগ শব্দ আয়ত্ত হলে উপরের বার থেকে পরের লেভেল বাছো আর ২–৫ নম্বর ধাপ আবার করো।'],
+   ['৭','মক টেস্ট দাও','HSK ২ শেষ হলে, তারপর সপ্তাহে একবার','#mock','মক টেস্ট','পুরো পরীক্ষার মতো করে টাইমার ধরে মক দাও। ফলাফল দেখে কোন অংশে দুর্বলতা আছে বুঝে নাও।']
+  ].map(([n,t,when,href,btn,d])=>`<div class="card" style="display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:start"><div class="ico hz" style="width:52px;height:52px;border:1.5px solid var(--grid);border-radius:12px;display:grid;place-items:center;font-size:24px;color:var(--red);font-weight:700">${n}</div><div><h3 style="margin-bottom:2px">${t}</h3><div class="small muted" style="margin-bottom:6px">${when}</div><p>${d}</p><a class="btn sm" href="${href}">${btn} →</a></div></div>`).join('')}</div>
+
+  <h2 style="margin-top:24px">প্রতিদিনের রুটিন (৩০–৪৫ মিনিট)</h2>
+  <div class="card"><div class="scroll"><table><thead><tr><th>সময়</th><th>কী করবে</th><th>কোথায়</th></tr></thead><tbody>
+   <tr><td class="num">৫ মিনিট</td><td>টোন ড্রিল (প্রথম মাসে)</td><td><a href="#tones">পিনইন ও টোন</a></td></tr>
+   <tr><td class="num">১৫ মিনিট</td><td>রিভিশন + ১০টা নতুন শব্দ</td><td><a href="#vocab">শব্দভান্ডার</a></td></tr>
+   <tr><td class="num">১০ মিনিট</td><td>Listening</td><td><a href="#listening">Listening</a></td></tr>
+   <tr><td class="num">৫–১০ মিনিট</td><td>Reading বা Writing (একদিন পরপর)</td><td><a href="#reading">Reading</a> / <a href="#writing">Writing</a></td></tr>
+   <tr><td class="num">৫ মিনিট</td><td>জোরে বলা</td><td><a href="#speaking">Speaking</a></td></tr>
+  </tbody></table></div>
+  <p class="small muted" style="margin-top:10px">এই গতিতে চললে ${v3?'HSK 3.0-এর লেভেল ৩ পর্যন্ত ১,০০০ শব্দ শিখতে প্রায় ৪–৫ মাস':'HSK 2.0-এর লেভেল ৩ পর্যন্ত ৬০০ শব্দ শিখতে প্রায় ২–৩ মাস'} লাগবে, রিভিশনসহ।</p></div>
+
+  <h2 style="margin-top:24px">কিছু দরকারি টিপস</h2>
+  <div class="stack">${[
+   ['শব্দের পাশে রঙিন লেখাটা কী?','ওটা পিনইন, মানে চাইনিজ উচ্চারণ ইংরেজি অক্ষরে লেখা। রং দেখে টোন বোঝা যায়: <span class="t1">লাল = ১ম</span>, <span class="t2">কমলা = ২য়</span>, <span class="t3">সবুজ = ৩য়</span>, <span class="t4">নীল = ৪র্থ</span>, <span class="t5">ধূসর = হালকা টোন</span>।'],
+   ['উচ্চারণ শোনা যাচ্ছে না','Chrome বা Edge ব্রাউজার ব্যবহার করো। সেটিংসে গিয়ে "ভয়েস পরীক্ষা" চাপো। ফোনে না শোনা গেলে ফোনের সেটিংসে Text-to-Speech-এ চাইনিজ ভাষা ডাউনলোড করে নাও।'],
+   ['পিনইন বা অনুবাদ লুকাতে চাই','উপরের <b>সেটিংস</b> থেকে পিনইন, বাংলা আর English আলাদাভাবে চালু বা বন্ধ করা যায়। প্রথমদিকে সব চালু রাখো, পরে ধীরে ধীরে বন্ধ করো।'],
+   ['আমার অগ্রগতি কোথায় সেভ হয়?','যে ব্রাউজারে খুলছ সেখানেই সেভ থাকে। তাই সবসময় একই ফোন বা একই ব্রাউজার থেকে পড়লে সুবিধা হবে।'],
+   ['একদিন বাদ গেলে কী হবে?','কোনো সমস্যা নেই। পরের দিন আগে জমে থাকা রিভিশনগুলো শেষ করো, তারপর নতুন শব্দ।']
+  ].map(([q,a])=>`<details class="g"><summary><b>${q}</b></summary><div class="gb">${a}</div></details>`).join('')}</div>
+  <div class="row" style="margin-top:22px"><a class="btn pri" href="#tones">প্রথম ধাপ শুরু করো: টোন ল্যাব</a><a class="btn" href="#home">হোমে ফেরো</a></div>`;
+}
 })();
