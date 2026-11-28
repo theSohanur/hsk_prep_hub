@@ -25,8 +25,8 @@ function pyHTML(p){return String(p||'').split(/\s+/).filter(Boolean).map(s=>`<sp
 const plain=p=>String(p||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ü/g,'v').replace(/\s+/g,'').toLowerCase();
 function sentPy(t){return t.filter(x=>x.p).map(x=>x.p).join(' ')}
 /* render a tokenised sentence with pinyin over each word */
-function tokHTML(item,{click=false,hide=null}={}){
-  return `<span class="sent zh">${item.t.map((x,i)=>x.p?`<span class="tok${click?' click':''}" data-ti="${i}"><span class="tp">${pyHTML(x.p)}</span><span>${esc(x.z)}</span></span>`:`<span class="tok"><span class="tp">&nbsp;</span><span>${esc(x.z)}</span></span>`).join('')}</span>`;
+function tokHTML(item,{click=false,hide=null,hl=''}={}){
+  return `<span class="sent zh">${item.t.map((x,i)=>x.p?`<span class="tok${click?' click':''}${hl&&x.z.includes(hl)?' hl':''}" data-ti="${i}"><span class="tp">${pyHTML(x.p)}</span><span>${esc(x.z)}</span></span>`:`<span class="tok"><span class="tp">&nbsp;</span><span>${esc(x.z)}</span></span>`).join('')}</span>`;
 }
 function trHTML(item){return `<div class="tr">${ST.set.bn?`<div class="bn">${esc(item.b)}</div>`:''}${ST.set.en?`<div class="en">${esc(item.e)}</div>`:''}</div>`}
 function pyWrap(html){return `<div class="${ST.set.py?'':'hidepy'}">${html}</div>`}
@@ -127,7 +127,7 @@ function diffChars(target,said){
 }
 
 /* ---------- data ---------- */
-let W=[],S=[],DLG=[],PAS=[],GR=[],SV=[],WMAP=new Map(),KMAP=new Map();
+let W=[],S=[],DLG=[],PAS=[],GR=[],SV=[],EX={},WMAP=new Map(),KMAP=new Map();
 function lvOK(l){const f=ST.set.lv;return f==='all'||l===+f}
 const V3=()=>ST.set.ver==='3';
 const wl=w=>V3()?w.n:w.l;
@@ -139,7 +139,7 @@ function byLevel(arr){if(MOCK_MAX)arr=arr.filter(x=>cl(x)<=MOCK_MAX);const f=ST.
 function lvFilter(){return `<div class="seg" data-lvseg>${[['all','সব লেভেল'],['1','HSK ১'],['2','HSK ২'],['3','HSK ৩'],['4','HSK ৪'],['5','HSK ৫']].map(([v,t])=>`<button type="button" data-lv="${v}" class="${ST.set.lv===v?'on':''}">${t}</button>`).join('')}</div>`}
 document.addEventListener('click',e=>{const v=e.target.closest('[data-ver]');if(v){ST.set.ver=v.dataset.ver;save();route();toast((v.dataset.ver==='3'?'এখন নতুন HSK 3.0-এর শব্দতালিকা':'এখন পুরনো HSK 2.0-এর শব্দতালিকা')+` (লেভেল ১–৫-এ মোট ${bnNum(WV().length)}টি শব্দ)`);return}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lv]');if(!b)return;e.preventDefault();ST.set.lv=b.dataset.lv;save();const go=b.dataset.go;if(go&&location.hash!=='#'+go){location.hash=go}else route();toast(ST.set.lv==='all'?'এখন সব লেভেলের প্রশ্ন আসবে':'এখন শুধু HSK '+bnNum(ST.set.lv)+'-এর প্রশ্ন আসবে')});
-function examplesFor(z,n=2){return S.filter(s=>s.t.some(t=>t.z===z)).slice(0,n)}
+function examplesFor(z,n=2){const own=EX[z]?[EX[z]]:[];return own.concat(S.filter(s=>s.t.some(t=>t.z===z)&&s.z!==(own[0]&&own[0].z))).slice(0,n)}
 
 /* ---------- dialog (modal) ---------- */
 function openDlg(html){const d=$('#dlg');$('#dlgBody').innerHTML=html+`<div class="row" style="justify-content:flex-end;margin-top:16px"><button class="btn" type="button" data-close>বন্ধ করো</button></div>`;try{d.showModal()}catch(e){d.setAttribute('open','')}}
@@ -148,7 +148,7 @@ function wordDetail(w){
   const ex=examplesFor(w.z,3);
   openDlg(`<div class="row" style="align-items:flex-start;gap:16px"><div class="tzrow" style="--s:96px">${[...w.z.replace(/…/g,'')].map(c=>`<div class="tz"><span class="hz">${esc(c)}</span></div>`).join('')}</div>
   <div><div class="big-py py">${pyHTML(w.p)}</div><div class="bn" style="font-size:19px">${esc(w.b)}</div><div class="en">${esc(w.e)}</div><div class="row" style="margin-top:8px">${spk(w.z.replace(/…/g,''))}<span class="lv">${wl(w)?verName()+' · লেভেল '+bnNum(wl(w)):'HSK 2.0 · লেভেল '+bnNum(w.l)}</span></div></div></div>
-  ${ex.length?`<h3 style="margin-top:18px">উদাহরণ বাক্য</h3>${ex.map(s=>`<div class="ex">${spk(s.z,'sm')}<div>${pyWrap(tokHTML(s))}${trHTML(s)}</div></div>`).join('')}`:''}`);
+  ${ex.length?`<h3 style="margin-top:18px">উদাহরণ বাক্য</h3>${ex.map(s=>`<div class="ex">${spk(s.z,'sm')}<div>${pyWrap(tokHTML(s,{hl:w.z}))}${trHTML(s)}</div></div>`).join('')}`:''}`);
 }
 /* ---------- router ---------- */
 const VIEWS=[
@@ -272,7 +272,7 @@ function vocabFlash(body,pool){
     <div class="back" id="back" hidden><div class="big-py py">${pyHTML(w.p)}</div><div class="bn" style="font-size:21px">${esc(w.b)}</div><div class="en">${esc(w.e)}</div>
     <p class="small muted" style="margin-top:12px">নিজেকে জিজ্ঞেস করো: অর্থ আর উচ্চারণ দুটোই কি মনে ছিল?</p>
     <div class="row" id="gradeRow" style="justify-content:center"><button class="btn" type="button" data-g="0">ভুলে গেছি</button><button class="btn" type="button" data-g="1">কষ্ট করে মনে পড়ল</button><button class="btn pri" type="button" data-g="2">পারি</button></div>
-    ${ex?`<div class="ex" style="text-align:left;margin-top:12px">${spk(ex.z,'sm')}<div>${pyWrap(tokHTML(ex))}${trHTML(ex)}</div></div>`:''}</div></div>`;
+    ${ex?`<div class="ex" style="text-align:left;margin-top:12px">${spk(ex.z,'sm')}<div>${pyWrap(tokHTML(ex,{hl:w.z}))}${trHTML(ex)}</div></div>`:''}</div></div>`;
     $('#flip').addEventListener('click',()=>{$('#back').hidden=false;$('#flip').hidden=true;say(w.z.replace(/…/g,''));reveal($('#gradeRow'))});
     $$('[data-g]',body).forEach(b=>b.addEventListener('click',()=>{const g=+b.dataset.g;grade(wk(w),g);q.shift();if(g===0)q.push(w);else done++;show()}));
   };show();
@@ -691,8 +691,8 @@ function mockResult(app){
 (async()=>{
   try{
     const get=f=>fetch(f).then(r=>{if(!r.ok)throw new Error(f);return r.json()});
-    if(window.HSK_DATA){const D=window.HSK_DATA;[W,S,DLG,PAS,GR,SV]=[D.words,D.sent,D.dlg,D.pas,D.gram,D.surv]}
-    else{const B=window.HSK_DATA_BASE||'';[W,S,DLG,PAS,GR,SV]=await Promise.all(['words.json','sent.json','dlg.json','pas.json','gram.json','surv.json'].map(f=>get(B+f)))}
+    if(window.HSK_DATA){const D=window.HSK_DATA;[W,S,DLG,PAS,GR,SV]=[D.words,D.sent,D.dlg,D.pas,D.gram,D.surv];EX=D.ex||{}}
+    else{const B=window.HSK_DATA_BASE||'';[W,S,DLG,PAS,GR,SV]=await Promise.all(['words.json','sent.json','dlg.json','pas.json','gram.json','surv.json'].map(f=>get(B+f)));get(B+'ex.json').then(x=>{EX=x||{}}).catch(()=>{})}
     W.forEach(w=>{KMAP.set(w.k||w.z,w);if(!w.k)WMAP.set(w.z,w);if(w.z.includes('…'))w.z.split(/…+/).filter(Boolean).forEach(p=>{if(!WMAP.has(p))WMAP.set(p,w)})});
     route();
   }catch(e){$('#app').innerHTML='<div class="card"><h2>ডেটা লোড করা যায়নি</h2><p class="muted">পেজটা আবার রিফ্রেশ করে দেখো।</p></div>';console.error(e)}
