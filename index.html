@@ -2,7 +2,7 @@
 <html lang="bn">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#c8302a">
 <meta name="description" content="HSK 1–3 প্রস্তুতি: চাইনিজ, পিনইন, বাংলা, English আর সাউন্ড">
 <link rel="manifest" href="manifest.json">
@@ -37,7 +37,7 @@ a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
 .zh{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
 .hz{font-family:"Noto Serif SC","Songti SC",serif;font-weight:600}
-header.top{background:var(--red);color:#fff}
+header.top{background:var(--red);color:#fff;padding-top:env(safe-area-inset-top)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
 .bar1{display:flex;align-items:center;gap:14px;padding:14px 0 10px;flex-wrap:wrap}
 .seal{width:44px;height:44px;border:2px solid #fff;border-radius:8px;display:grid;place-items:center;font:900 26px/1 "Noto Serif SC",serif;flex:none}
@@ -144,7 +144,7 @@ textarea{min-height:96px;resize:vertical}
 .fb.ok{background:var(--jadesoft)}.fb.bad{background:var(--badsoft)}
 .sent{font-size:clamp(20px,2.6vw,26px);line-height:1.9}
 .tok{display:inline-flex;flex-direction:column;align-items:center;vertical-align:bottom;margin:0 1px}
-.tok rt,.tok .tp{font-size:.5em;line-height:1.2;font-family:"Hind Siliguri",sans-serif;white-space:nowrap}
+.tok rt,.tok .tp{font-size:max(12px,.55em);line-height:1.2;font-family:"Hind Siliguri",sans-serif;white-space:nowrap}
 .tok.click{cursor:pointer;border-radius:6px}
 .tok.click:hover{background:var(--redsoft)}
 .hidepy .tp{visibility:hidden}
@@ -220,6 +220,33 @@ footer{color:var(--mute);font-size:14px;padding:24px 0 40px;border-top:1px solid
 }
 @media(min-width:601px){.bar1 .sp{flex:1}}
 @media(max-width:360px){.lvtop>span{display:none!important}.lvtop button{padding:6px 8px;min-width:34px}.hdsel{gap:6px}}
+.bnav{display:none}
+.spnav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.spnav .btn{padding:9px 8px}
+.prow{display:grid;grid-template-columns:52px minmax(0,1fr) 20px;gap:14px;align-items:center}
+.prow .ico{margin:0}.chev{font-size:28px;color:var(--mute);line-height:1}
+.morebtn{background:none;border:0;color:var(--red);font-weight:600;padding:2px 0 12px;min-height:36px;cursor:pointer}
+@media(max-width:600px){
+ nav.tabs{display:none}
+ .bar1{padding-bottom:12px}
+ .bnav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--paper);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px rgba(0,0,0,.07)}
+ .bnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;color:var(--mute);font-size:12.5px;min-height:54px;border-radius:12px;-webkit-tap-highlight-color:transparent}
+ .bnav .bi{font:600 21px/1.1 "Noto Serif SC",serif}
+ .bnav a.on{color:var(--red);background:var(--redsoft)}
+ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+ #toast{bottom:calc(78px + env(safe-area-inset-bottom))!important}
+ .lead.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:2px}
+ .herolead{display:none}
+ .hero h1{font-size:25px;margin-bottom:12px}
+ .btn.sm{min-height:42px}
+ .say.sm{width:40px;height:40px}
+ .lvtop button{min-height:40px}
+ .lvtop>span:not(.mo){display:none}
+ .seg button{min-height:44px}
+ .opt{min-height:56px}
+ footer{padding-bottom:12px}
+ td a{display:inline-block;padding:8px 0}
+}
 @media(hover:hover) and (pointer:fine){
  nav.tabs{flex-wrap:wrap;overflow-x:visible}
  .hdsel{flex-wrap:wrap!important;overflow-x:visible!important}
@@ -250,6 +277,7 @@ footer{color:var(--mute);font-size:14px;padding:24px 0 40px;border-top:1px solid
 <main><div class="wrap" id="app"><p class="muted">লোড হচ্ছে…</p></div></main>
 <footer><div class="wrap">শব্দতালিকা: পুরনো HSK 2.0 (লেভেল ১–৩, ৫৯৭টি শব্দ) আর নতুন HSK 3.0 (২০২৫ সালের সিলেবাস, লেভেল ১–৩, ৯৮৮টি শব্দ)। উপরের লাল বার থেকে সংস্করণ বদলাতে পারো। এটা স্বাধীন ওয়েবসাইট ভার্সন, তাই AI ফিডব্যাকের অংশগুলো এখানে নেই। উচ্চারণ আসে তোমার ব্রাউজারের চাইনিজ ভয়েস থেকে (Chrome বা Edge-এ সবচেয়ে ভালো)। তোমার অগ্রগতি এই ব্রাউজারেই সেভ থাকে।</div></footer>
 
+<nav class="bnav" id="bnav" aria-label="প্রধান মেনু"></nav>
 <dialog id="dlg"><div class="dlgb" id="dlgBody"></div></dialog>
 <script>window.HSK_DATA_BASE='data/';</script>
 <script src="app.js"></script>

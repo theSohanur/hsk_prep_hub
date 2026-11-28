@@ -67,6 +67,13 @@ function spk(text,cls=''){const id='s'+(++sayId);SAYS.set(id,text);return `<butt
 document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(!b)return;const t=SAYS.get(b.dataset.say);if(t==null)return;e.stopPropagation();b.classList.add('playing');say(t).then(()=>b.classList.remove('playing'))});
 
 /* ---------- toast ---------- */
+const isPhone=()=>matchMedia('(max-width:600px)').matches;
+/* bring an element (feedback, next button) into view on small screens */
+function reveal(el){if(!el)return;const r=el.getBoundingClientRect();const bn=document.getElementById('bnav');const bottom=innerHeight-(bn&&bn.offsetParent?bn.offsetHeight:0)-10;let d=0;if(r.top<0)d=r.top-12;else if(r.bottom>bottom)d=r.height>bottom-24?r.top-12:r.bottom-bottom;if(d)scrollBy({top:d,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+function buzz(ok){try{if(isPhone()&&navigator.vibrate)navigator.vibrate(ok?12:[30,40,30])}catch(e){}}
+/* iOS/Android: unlock speech on the first touch so later auto-play works */
+addEventListener('pointerdown',function unlock(){try{if('speechSynthesis' in window){const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}}catch(e){}removeEventListener('pointerdown',unlock,true)},true);
+document.addEventListener('click',e=>{const m=e.target.closest('[data-more]');if(!m)return;const l=m.previousElementSibling;if(l)l.classList.remove('clamp');m.remove()});
 let installEvt=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e});
 let toastT;
 function toast(msg){let t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';t.setAttribute('role','status');t.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;max-width:min(520px,92vw);z-index:50;font-size:15px;box-shadow:0 10px 30px rgba(0,0,0,.3)';document.body.appendChild(t)}t.textContent=msg;t.style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>t.style.display='none',4200)}
@@ -151,15 +158,17 @@ const DESC={guide:'নতুন? কোথা থেকে শুরু কর�
 let cleanup=[];
 function route(){
   stopSay();cleanup.forEach(f=>{try{f()}catch(e){}});cleanup=[];SAYS.clear();
-  const h=(location.hash||'#home').slice(1);const v=VIEWS.find(x=>x[0]===h)?h:'home';
+  const h=(location.hash||'#home').slice(1);const v=(VIEWS.find(x=>x[0]===h)||h==='practice')?h:'home';
+  renderBnav(v);
   $('#nav').innerHTML=VIEWS.map(([k,t])=>`<a href="#${k}" class="${k===v?'on':''}">${t}</a>`).join('');
   const on=$('#nav a.on');if(on)on.scrollIntoView({block:'nearest',inline:'nearest'});
   $('#heroSlot').innerHTML='';
   $('#verTop').innerHTML='<span class="mo">HSK</span>'+[['2','2.0'],['3','3.0']].map(([k,t])=>`<button type="button" data-ver="${k}" class="${ST.set.ver===k?'on':''}" aria-label="HSK ${t}"><span class="lg">HSK </span>${t}</button>`).join('');
   $('#lvTop').innerHTML='<span>লেভেল:</span>'+[['all','সব'],['1','১'],['2','২'],['3','৩']].map(([k,t])=>`<button type="button" data-lv="${k}" class="${ST.set.lv===k?'on':''}">${k==='all'?t:'<span class="lg">HSK </span>'+t}</button>`).join('');
   const app=$('#app');app.innerHTML='';app.className='wrap fade';void app.offsetWidth;
-  ({home:viewHome,guide:viewGuide,vocab:viewVocab,tones:viewTones,grammar:viewGrammar,listening:viewListening,reading:viewReading,writing:viewWriting,speaking:viewSpeaking,mock:viewMock,survival:viewSurvival})[v](app);
-  {const lead=$('#app .lead');if(lead&&HOWTO[v])lead.insertAdjacentHTML('afterend',howToHTML(v))}
+  ({practice:viewPractice,home:viewHome,guide:viewGuide,vocab:viewVocab,tones:viewTones,grammar:viewGrammar,listening:viewListening,reading:viewReading,writing:viewWriting,speaking:viewSpeaking,mock:viewMock,survival:viewSurvival})[v](app);
+  {const lead=$('#app .lead');if(lead&&HOWTO[v]){let anchor=lead;const nx=lead.nextElementSibling;if(nx&&nx.classList.contains('row')&&nx.querySelector('.seg'))anchor=nx;anchor.insertAdjacentHTML('afterend',howToHTML(v))}
+   if(isPhone()&&lead){lead.classList.add('clamp');if(lead.scrollHeight>lead.clientHeight+4){lead.insertAdjacentHTML('afterend','<button type="button" class="morebtn" data-more>আরও পড়ো</button>')}}}
   $$('.needs-ai').forEach(el=>el.hidden=!sampleCap);
   if(h!==v||!location.hash)window.scrollTo(0,0);
 }
@@ -195,13 +204,14 @@ const dueCount=()=>WV().filter(w=>{const s=srsOf(wk(w));return s&&s[1]<=today()}
 
 /* ---------- home ---------- */
 function viewHome(app){
-  const WW=WV();const di=Math.floor(Date.now()/DAY)%WW.length;const w=WW[(di*37)%WW.length];
+  const ns=nextStep();const WW=WV();const di=Math.floor(Date.now()/DAY)%WW.length;const w=WW[(di*37)%WW.length];
   const days=Math.max(0,Math.ceil((new Date(ST.set.target).getTime()-today())/DAY));
   const ms=ST.mocks.filter(m=>(m.v||'2')===ST.set.ver);const best=ms.length?Math.max(...ms.map(m=>m.total)):null;
   const learned=WV().filter(w=>ST.srs[wk(w)]).length;
   $('#heroSlot').innerHTML=`<section class="hero"><div class="wrap herog">
    <div><h1>HSK ১–৩: প্রতিটা শব্দে চাইনিজ, পিনইন, বাংলা, English আর সাউন্ড</h1>
-   <p class="lead">এখন চলছে <b>${verName()}</b> (${V3()?'২০২৫ সালের নতুন সিলেবাস, ১৩ ডিসেম্বর ২০২৬ থেকে পরীক্ষা':'পুরনো সিলেবাস'})। শব্দ শেখা থেকে শুরু করে HSK-3-এর টাইমড মক টেস্ট পর্যন্ত সবকিছু এক জায়গায়। উপরের লাল বার থেকে HSK 2.0 আর 3.0-এর মধ্যে বদলাতে পারো।</p>
+   <p class="lead herolead">এখন চলছে <b>${verName()}</b> (${V3()?'২০২৫ সালের নতুন সিলেবাস, ১৩ ডিসেম্বর ২০২৬ থেকে পরীক্ষা':'পুরনো সিলেবাস'})। শব্দ শেখা থেকে শুরু করে HSK-3-এর টাইমড মক টেস্ট পর্যন্ত সবকিছু এক জায়গায়। উপরের লাল বার থেকে HSK 2.0 আর 3.0-এর মধ্যে বদলাতে পারো।</p>
+   <div class="card nextcard" style="margin:4px 0 6px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;color:var(--ink)"><div><div class="small muted">আজ তোমার পরের কাজ</div><h3 style="font-size:19px;margin:2px 0 4px">${esc(ns.t)}</h3><p class="muted small" style="margin:0">${esc(ns.d)}</p></div><a class="btn pri" href="${ns.href}" data-next-go>${esc(ns.btn)} →</a></div>
    <div class="statrow">
     <div class="stat"><b>${bnNum(learned)}<small style="font-size:15px;font-weight:400">/${bnNum(WV().length)}</small></b><span>শব্দ শুরু করেছ</span></div>
     <div class="stat"><b>${bnNum(dueCount())}</b><span>আজ রিভিশন বাকি</span></div>
@@ -213,9 +223,8 @@ function viewHome(app){
     <div class="row" style="margin-top:10px">${spk(w.z.replace(/…/g,''))}<button class="btn sm" type="button" id="wodMore">উদাহরণ দেখো</button></div></div></div>
   </div></section>`;
   $('#wodMore').addEventListener('click',()=>wordDetail(w));
-  const ns=nextStep();const isNew=Object.keys(ST.srs).length<10&&!ST.mocks.length;
+  const isNew=Object.keys(ST.srs).length<10&&!ST.mocks.length;
   app.innerHTML=`${isNew?`<div class="card" style="border:2px solid var(--red);margin-bottom:18px"><h2>নতুন? এখান থেকে শুরু করো</h2><p>একদম শুরু থেকে HSK-3 পর্যন্ত কীভাবে পড়বে, প্রতিদিন কতক্ষণ কী করবে, সব ধাপে ধাপে লেখা আছে। প্রতিটা সেকশনের উপরেও "কীভাবে করবে?" অংশে ছোট নির্দেশনা পাবে।</p><a class="btn pri" href="#guide">শেখার গাইড দেখো</a></div>`:''}
-  <div class="card nextcard" style="margin-bottom:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center"><div><div class="small muted">আজ তোমার পরের কাজ</div><h3 style="font-size:20px;margin:2px 0 4px">${esc(ns.t)}</h3><p class="muted" style="margin:0">${esc(ns.d)}</p></div><a class="btn pri" href="${ns.href}" data-next-go>${esc(ns.btn)} →</a></div>
   <h2>কোন লেভেল অনুশীলন করবে? <span class="lv" style="font-size:15px;vertical-align:middle">${verName()}</span></h2><p class="lead">একটা বেছে নিলে শব্দভান্ডার, ব্যাকরণ, Listening, Reading, Writing আর Speaking-এ শুধু সেই লেভেলের জিনিস আসবে। উপরের লাল বার থেকেও যেকোনো সময় বদলাতে পারবে।</p>
   <div class="lvpick">${[1,2,3].map(l=>{const tot=WV().filter(x=>wl(x)===l).length;return `<button type="button" class="card ${ST.set.lv===String(l)?'on':''}" data-lv="${l}" data-go="vocab"><b>HSK ${bnNum(l)}</b><span class="muted small">${bnNum(tot)}টি শব্দ · ${bnNum(S.filter(x=>cl(x)===l).length)}টি বাক্য · ${bnNum(GR.filter(x=>x.l===l).length)}টি গ্রামার</span></button>`}).join('')}</div>
   <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));margin-bottom:22px">
@@ -229,11 +238,11 @@ function viewHome(app){
 }
 
 /* ---------- vocab ---------- */
-let vMode='list';
+let vMode='list',vLim=60;
 function viewVocab(app){
   app.innerHTML=`<h1>শব্দভান্ডার <span class="lv" style="font-size:16px;vertical-align:middle">${verName()}</span></h1><p class="lead">${verName()}-এর লেভেল ১–৩-এ মোট ${bnNum(WV().length)}টি শব্দ। ফ্ল্যাশকার্ডে ভুল করা শব্দ বেশি বেশি ফিরে আসবে, আর যেগুলো পারো সেগুলো কয়েক দিন পরপর আসবে।</p>
   <div class="row" style="margin-bottom:16px">${lvFilter()}<div class="seg" id="vm">${[['list','তালিকা'],['flash','ফ্ল্যাশকার্ড'],['quiz','কুইজ']].map(([k,t])=>`<button type="button" data-m="${k}" class="${vMode===k?'on':''}">${t}</button>`).join('')}</div></div><div id="vbody"></div>`;
-  $('#vm').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;vMode=b.dataset.m;route()});
+  $('#vm').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;vMode=b.dataset.m;route();reveal($('#vbody'))});
   const body=$('#vbody');const pool=WV().filter(w=>lvOK(wl(w)));
   if(vMode==='list')vocabList(body,pool);else if(vMode==='flash')vocabFlash(body,pool);else vocabQuiz(body,pool);
 }
@@ -242,8 +251,8 @@ function vocabList(body,pool){
   const draw=()=>{const q=$('#vq').value.trim().toLowerCase();const qp=plain(q);
     const list=pool.filter(w=>!q||w.z.includes(q)||plain(w.p).includes(qp)||w.e.toLowerCase().includes(q)||w.b.includes(q));
     $('#vc').textContent=`${bnNum(list.length)}টি শব্দ`;
-    $('#wl').innerHTML=list.slice(0,240).map(w=>{const s=srsOf(wk(w));return `<div class="wi" role="button" tabindex="0" data-w="${esc(wk(w))}"><span class="hz">${esc(w.z.replace(/……/g,'…'))}</span><span class="m"><span class="py">${pyHTML(w.p)}</span><br><span class="bn">${esc(w.b)}</span><br><span class="en">${esc(w.e)}</span></span><span style="display:grid;gap:8px;justify-items:center">${spk(w.z.replace(/…/g,''),'sm')}<span class="dot ${s?'b'+s[0]:''}" title="অগ্রগতি"></span></span></div>`}).join('')+(list.length>240?`<p class="muted">আরও ${bnNum(list.length-240)}টি আছে, খোঁজ দিয়ে ছোট করো।</p>`:'');};
-  $('#vq').addEventListener('input',draw);draw();
+    const lim=vLim;$('#wl').innerHTML=list.slice(0,lim).map(w=>{const s=srsOf(wk(w));return `<div class="wi" role="button" tabindex="0" data-w="${esc(wk(w))}"><span class="hz">${esc(w.z.replace(/……/g,'…'))}</span><span class="m"><span class="py">${pyHTML(w.p)}</span><br><span class="bn">${esc(w.b)}</span><br><span class="en">${esc(w.e)}</span></span><span style="display:grid;gap:8px;justify-items:center">${spk(w.z.replace(/…/g,''),'sm')}<span class="dot ${s?'b'+s[0]:''}" title="অগ্রগতি"></span></span></div>`}).join('')+(list.length>lim?`<button type="button" class="btn" id="vMore" style="grid-column:1/-1">আরও দেখাও (বাকি ${bnNum(list.length-lim)}টি)</button>`:'');const vm=$('#vMore');if(vm)vm.addEventListener('click',()=>{vLim+=120;draw()})};
+  $('#vq').addEventListener('input',()=>{vLim=60;draw()});vLim=60;draw();
   $('#wl').addEventListener('click',e=>{if(e.target.closest('[data-say]'))return;const c=e.target.closest('[data-w]');if(c)wordDetail(KMAP.get(c.dataset.w))});
   $('#wl').addEventListener('keydown',e=>{if(e.key==='Enter'){const c=e.target.closest('[data-w]');if(c)wordDetail(KMAP.get(c.dataset.w))}});
 }
@@ -260,10 +269,10 @@ function vocabFlash(body,pool){
     <div class="tzrow">${[...w.z.replace(/…/g,'')].slice(0,4).map(c=>`<div class="tz"><span class="hz">${esc(c)}</span></div>`).join('')}</div>
     <div class="row" style="justify-content:center">${spk(w.z.replace(/…/g,''))}<button class="btn pri" type="button" id="flip">উত্তর দেখো</button></div>
     <div class="back" id="back" hidden><div class="big-py py">${pyHTML(w.p)}</div><div class="bn" style="font-size:21px">${esc(w.b)}</div><div class="en">${esc(w.e)}</div>
-    ${ex?`<div class="ex" style="text-align:left;margin-top:12px">${spk(ex.z,'sm')}<div>${pyWrap(tokHTML(ex))}${trHTML(ex)}</div></div>`:''}
     <p class="small muted" style="margin-top:12px">নিজেকে জিজ্ঞেস করো: অর্থ আর উচ্চারণ দুটোই কি মনে ছিল?</p>
-    <div class="row" style="justify-content:center"><button class="btn" type="button" data-g="0">ভুলে গেছি</button><button class="btn" type="button" data-g="1">কষ্ট করে মনে পড়ল</button><button class="btn pri" type="button" data-g="2">পারি</button></div></div></div>`;
-    $('#flip').addEventListener('click',()=>{$('#back').hidden=false;$('#flip').hidden=true;say(w.z.replace(/…/g,''))});
+    <div class="row" id="gradeRow" style="justify-content:center"><button class="btn" type="button" data-g="0">ভুলে গেছি</button><button class="btn" type="button" data-g="1">কষ্ট করে মনে পড়ল</button><button class="btn pri" type="button" data-g="2">পারি</button></div>
+    ${ex?`<div class="ex" style="text-align:left;margin-top:12px">${spk(ex.z,'sm')}<div>${pyWrap(tokHTML(ex))}${trHTML(ex)}</div></div>`:''}</div></div>`;
+    $('#flip').addEventListener('click',()=>{$('#back').hidden=false;$('#flip').hidden=true;say(w.z.replace(/…/g,''));reveal($('#gradeRow'))});
     $$('[data-g]',body).forEach(b=>b.addEventListener('click',()=>{const g=+b.dataset.g;grade(wk(w),g);q.shift();if(g===0)q.push(w);else done++;show()}));
   };show();
 }
@@ -284,7 +293,7 @@ function vocabQuiz(body,pool){
         $$('.opt',body).forEach((x,k)=>{x.disabled=true;if(opts[k]===w)x.classList.add('ok')});if(!ok)b.classList.add('bad');
         const fb=$('#fb');fb.className='fb show '+(ok?'ok':'bad');fb.innerHTML=`<div class="row">${spk(w.z.replace(/…/g,''),'sm')}<span class="hz" style="font-size:24px">${esc(w.z)}</span><span class="py">${pyHTML(w.p)}</span><span class="bn">${esc(w.b)}</span></div><button class="btn pri" type="button" id="nx" style="margin-top:10px">পরের প্রশ্ন</button>`;
         if(!ok){const s=srsOf(wk(w));if(s){s[0]=1;s[1]=today();save()}}
-        $('#nx').addEventListener('click',()=>{i++;ask()});$('#nx').focus()}));
+        $('#nx').addEventListener('click',()=>{i++;ask();reveal($('#vbody'))});buzz(ok);reveal($('#fb'));$('#nx').focus({preventScroll:true})}));
     };ask();
   };
   body.innerHTML=`<div class="row" style="margin-bottom:14px"><div class="seg" id="qm">${[['zh2m','চাইনিজ → অর্থ'],['m2zh','অর্থ → চাইনিজ'],['au2m','শুনে → অর্থ']].map(([k,t])=>`<button type="button" data-q="${k}" class="${k===mode?'on':''}">${t}</button>`).join('')}</div></div><div id="qz"></div>`;
@@ -308,7 +317,7 @@ let tMode='learn',tIdx=0;
 function viewTones(app){
   app.innerHTML=`<h1>পিনইন ও টোন ল্যাব</h1><p class="lead">চীনা ভাষায় একই সিলেবল টোন বদলালে অর্থও বদলে যায়: mā (মা), má (শণ), mǎ (ঘোড়া), mà (বকা দেওয়া)। পিনইনের রং দেখে টোন চেনা যাবে: <span class="t1">১ম</span>, <span class="t2">২য়</span>, <span class="t3">৩য়</span>, <span class="t4">৪র্থ</span>, <span class="t5">নিউট্রাল</span>।</p>
   <div class="seg" id="tm" style="margin-bottom:16px">${[['learn','শেখো'],['chart','Initials ও Finals'],['drill','শোনার ড্রিল']].map(([k,t])=>`<button type="button" data-t="${k}" class="${tMode===k?'on':''}">${t}</button>`).join('')}</div><div id="tb"></div>`;
-  $('#tm').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tMode=b.dataset.t;route()});
+  $('#tm').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tMode=b.dataset.t;route();reveal($('#tb'))});
   const tb=$('#tb');
   if(tMode==='learn'){
     const TDESC=[['১ম টোন','উঁচু, সমান (৫-৫)। গান টানার মতো'],['২য় টোন','নিচ থেকে উপরে ওঠে (৩-৫)। "কী?" প্রশ্নের মতো'],['৩য় টোন','নিচে নেমে আবার উঠে (২-১-৪)'],['৪র্থ টোন','উঁচু থেকে জোরে নিচে (৫-১)। ধমকের মতো']];
@@ -351,9 +360,9 @@ function toneDrill(tb){
   const pats=()=>{const m=new Map();W.forEach(w=>{const s=w.p.split(' ');if(s.length===2&&!w.z.includes('…')){const k=s.map(toneOf).join('-');if(!m.has(k))m.set(k,[]);m.get(k).push(w)}});return m};
   const PM=pats();const bnT=t=>t===5?'হালকা':bnNum(t);
   const ask=()=>{
-    let html,correct,opts,audio,reveal;
-    if(kind==='single'){const[s,cs]=pick(TSET);const t=1+(Math.random()*4|0);audio=cs[t-1];correct=String(t);opts=['1','2','3','4'];reveal=`<span class="hz" style="font-size:28px">${cs[t-1]}</span> <b class="t${t} py" style="font-size:22px">${addTone(s,t)}</b>`}
-    else{const keys=[...PM.keys()];const k=pick(keys);const w=pick(PM.get(k));audio=w.z;correct=k;opts=shuffle([k,...sampleN(keys.filter(x=>x!==k),3)]);reveal=`<span class="hz" style="font-size:28px">${esc(w.z)}</span> <span class="py" style="font-size:20px">${pyHTML(w.p)}</span> <span class="bn">${esc(w.b)}</span>`}
+    let html,correct,opts,audio,ansHTML;
+    if(kind==='single'){const[s,cs]=pick(TSET);const t=1+(Math.random()*4|0);audio=cs[t-1];correct=String(t);opts=['1','2','3','4'];ansHTML=`<span class="hz" style="font-size:28px">${cs[t-1]}</span> <b class="t${t} py" style="font-size:22px">${addTone(s,t)}</b>`}
+    else{const keys=[...PM.keys()];const k=pick(keys);const w=pick(PM.get(k));audio=w.z;correct=k;opts=shuffle([k,...sampleN(keys.filter(x=>x!==k),3)]);ansHTML=`<span class="hz" style="font-size:28px">${esc(w.z)}</span> <span class="py" style="font-size:20px">${pyHTML(w.p)}</span> <span class="bn">${esc(w.b)}</span>`}
     tb.innerHTML=`<div class="row" style="margin-bottom:14px"><div class="seg" id="dk"><button type="button" data-k="single" class="${kind==='single'?'on':''}">একটা অক্ষরের টোন</button><button type="button" data-k="word" class="${kind==='word'?'on':''}">দুই সিলেবলের শব্দ</button></div></div>
     <div class="card fc"><div class="prog"><span>স্কোর ${bnNum(score)}/${bnNum(n)}</span><span>${kind==='single'?'কোন টোন শুনলে?':'টোনের ধরনটা কী?'}</span></div>
     <div class="row" style="justify-content:center;margin:10px 0">${spk(audio)}<button class="btn sm" type="button" id="slow">ধীরে শোনো</button></div>
@@ -362,7 +371,7 @@ function toneDrill(tb){
     $('#slow').addEventListener('click',()=>say(audio,{rate:0.55}));
     setTimeout(()=>say(audio),200);
     $$('.opt',tb).forEach(b=>b.addEventListener('click',()=>{const ok=b.dataset.o===correct;n++;if(ok)score++;bump('tones',ok);$$('.opt',tb).forEach(x=>{x.disabled=true;if(x.dataset.o===correct)x.classList.add('ok')});if(!ok)b.classList.add('bad');
-      const fb=$('#fb');fb.className='fb show '+(ok?'ok':'bad');fb.innerHTML=`<div class="row">${ok?'ঠিক!':'উত্তর:'} ${reveal}</div><button class="btn pri" type="button" id="nx" style="margin-top:10px">পরেরটা</button>`;$('#nx').addEventListener('click',ask);$('#nx').focus()}));
+      const fb=$('#fb');fb.className='fb show '+(ok?'ok':'bad');fb.innerHTML=`<div class="row">${ok?'ঠিক!':'উত্তর:'} ${ansHTML}</div><button class="btn pri" type="button" id="nx" style="margin-top:10px">পরেরটা</button>`;$('#nx').addEventListener('click',()=>{ask();reveal($('#tb .card'))});buzz(ok);reveal(fb);$('#nx').focus({preventScroll:true})}));
   };ask();
 }
 
@@ -475,8 +484,8 @@ function renderQ(box,q,{mode='practice',onDone,saved,plays}={}){
     return '';
   };
   const finish=(ok,ans)=>{answered=true;if(exam){onDone&&onDone(ok,ans);return}
-    fbEl.className='fb show '+(ok?'ok':'bad');fbEl.innerHTML=`<b>${ok?'ঠিক উত্তর!':'ভুল হয়েছে।'}</b>${transcript()}<div class="row" style="margin-top:10px"><button class="btn pri" type="button" data-next>পরের প্রশ্ন</button></div>`;
-    $('[data-next]',box).addEventListener('click',()=>onDone&&onDone(ok,ans,true));$('[data-next]',box).focus({preventScroll:true});onDone&&onDone(ok,ans,false)};
+    fbEl.className='fb show '+(ok?'ok':'bad');fbEl.innerHTML=`<div class="row" style="justify-content:space-between"><b>${ok?'ঠিক উত্তর!':'ভুল হয়েছে।'}</b><button class="btn pri" type="button" data-next>পরের প্রশ্ন →</button></div>${transcript()}`;
+    $('[data-next]',box).addEventListener('click',()=>{onDone&&onDone(ok,ans,true);reveal(box.closest('.card'))});$('[data-next]',box).focus({preventScroll:true});buzz(ok);reveal($('[data-next]',box));onDone&&onDone(ok,ans,false)};
   const markOpts=(btn,correctIdx,chosen)=>{const os=$$('.opt[data-a]',box);if(exam){os.forEach(x=>x.classList.remove('ok'));btn.classList.add('ok');return}os.forEach((x,k)=>{x.disabled=true;if(k===correctIdx)x.classList.add('ok')});if(chosen!==correctIdx)btn.classList.add('bad')};
   $$('.opt[data-a]',box).forEach(b=>b.addEventListener('click',()=>{if(answered&&!exam)return;const a=+b.dataset.a;let ok,ci;
     if(q.type==='tf'){ci=q.ok?0:1;ok=(a===1)===q.ok;markOpts(b,ci,a===1?0:1)}else{ci=q.opts.findIndex(o=>o.ok);ok=a===ci;markOpts(b,ci,a)}
@@ -488,7 +497,7 @@ function renderQ(box,q,{mode='practice',onDone,saved,plays}={}){
     $$('[data-pa]',box).forEach(b=>b.addEventListener('click',()=>{const[qi,k]=b.dataset.pa.split(':').map(Number);const qq=q.p.qs[qi];const ci=qq.opts.findIndex(o=>o.ok);
       if(exam){$$(`[data-pa^="${qi}:"]`,box).forEach(x=>x.classList.remove('ok'));b.classList.add('ok');res[qi]=k;onDone&&onDone(null,{...res});return}
       if(res[qi]!=null)return;res[qi]=k;$$(`[data-pa^="${qi}:"]`,box).forEach((x,j)=>{x.disabled=true;if(j===ci)x.classList.add('ok')});if(k!==ci)b.classList.add('bad');bump('reading',k===ci);
-      if(Object.keys(res).length===q.p.qs.length){const n=q.p.qs.filter((qq,i)=>qq.opts.findIndex(o=>o.ok)===res[i]).length;fbEl.className='fb show '+(n===q.p.qs.length?'ok':'bad');fbEl.innerHTML=`<b>${bnNum(n)}/${bnNum(q.p.qs.length)} ঠিক</b>${q.p.qs.map(qq=>`<div class="small" style="margin-top:6px">${esc(qq.q.b)} → <b>${esc(qq.opts.find(o=>o.ok).b)}</b></div>`).join('')}<div style="margin-top:8px">${trHTML(q.p.t)}</div><div class="row" style="margin-top:10px"><button class="btn pri" type="button" data-next>পরের অনুচ্ছেদ</button></div>`;$('[data-next]',box).addEventListener('click',()=>onDone&&onDone(true,null,true))}}));
+      if(Object.keys(res).length===q.p.qs.length){const n=q.p.qs.filter((qq,i)=>qq.opts.findIndex(o=>o.ok)===res[i]).length;fbEl.className='fb show '+(n===q.p.qs.length?'ok':'bad');fbEl.innerHTML=`<b>${bnNum(n)}/${bnNum(q.p.qs.length)} ঠিক</b>${q.p.qs.map(qq=>`<div class="small" style="margin-top:6px">${esc(qq.q.b)} → <b>${esc(qq.opts.find(o=>o.ok).b)}</b></div>`).join('')}<div style="margin-top:8px">${trHTML(q.p.t)}</div><div class="row" style="margin-top:10px"><button class="btn pri" type="button" data-next>পরের অনুচ্ছেদ</button></div>`;reveal(fbEl);$('[data-next]',box).addEventListener('click',()=>{onDone&&onDone(true,null,true);reveal(box.closest('.card'))})}}));
     wireTokClicks(box)}
   if(q.type==='arr'){let order=Array.isArray(saved)?[...saved]:[];const tgt=$('[data-tgt]',box),src=$('[data-src]',box);
     const draw=()=>{tgt.innerHTML=order.map((i,k)=>`<button class="chip zh" type="button" data-rm="${k}">${esc(q.shuffled[i].z)}</button>`).join('')+(order.length===q.shuffled.length?`<span class="zh" style="font-size:20px;align-self:center">${esc(q.end)}</span>`:'');
@@ -527,7 +536,7 @@ let lMode='word';
 function viewListening(app){
   app.innerHTML=`<h1>Listening</h1><p class="lead">HSK-3-এর Listening অংশে ৪০টা প্রশ্ন, সময় প্রায় ৩৫ মিনিট। প্রতিটা অডিও দুইবার করে বাজানো হয়। এখানে ইচ্ছেমতো বারবার, এমনকি ধীরেও শুনতে পারবে।</p>
   <div class="row" style="margin-bottom:16px">${lvFilter()}<div class="seg" id="lm">${[['word','শব্দ'],['hear','বাক্য চেনা'],['tf','সত্য/মিথ্যা'],['dlg','সংলাপ']].map(([k,t])=>`<button type="button" data-l="${k}" class="${k===lMode?'on':''}">${t}</button>`).join('')}</div></div><div id="lb"></div>`;
-  $('#lm').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;lMode=b.dataset.l;route()});
+  $('#lm').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;lMode=b.dataset.l;route();reveal($('#lb'))});
   const lb=$('#lb');
   if(lMode==='word'){const pool=WV().filter(w=>lvOK(wl(w))&&!w.z.includes('…'));
     practice(lb,()=>{const w=pick(pool);const opts=shuffle([w,...sampleN(pool.filter(x=>x.z!==w.z&&[...x.z].length===[...w.z].length),3)]);return{type:'hear',audio:w.z,opts:opts.map(o=>({z:o.z,p:o.p,b:o.b,ok:o===w})),src:{z:w.z,t:[{z:w.z,p:w.p}],e:w.e,b:w.b}}},'listening')}
@@ -541,7 +550,7 @@ let rMode='fill';
 function viewReading(app){
   app.innerHTML=`<h1>Reading</h1><p class="lead">HSK-3-এর Reading অংশে ৩০টা প্রশ্ন, সময় ৩০ মিনিট। আসল পরীক্ষায় পিনইন থাকে না। তাই চাইলে সেটিংস থেকে পিনইন বন্ধ করে অনুশীলন করো।</p>
   <div class="row" style="margin-bottom:16px">${lvFilter()}<div class="seg" id="rm">${[['fill','শূন্যস্থান'],['reply','উত্তর মেলাও'],['pas','অনুচ্ছেদ']].map(([k,t])=>`<button type="button" data-r="${k}" class="${k===rMode?'on':''}">${t}</button>`).join('')}</div></div><div id="rb"></div>`;
-  $('#rm').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;rMode=b.dataset.r;route()});
+  $('#rm').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;rMode=b.dataset.r;route();reveal($('#rb'))});
   const rb=$('#rb');
   if(rMode==='fill')practice(rb,genFill,'reading');else if(rMode==='reply')practice(rb,()=>genReply(),'reading');else{let i=0;const ps=shuffle(byLevel(PAS));practice(rb,()=>genPas(ps[i++%ps.length]),'reading')}
 }
@@ -550,7 +559,7 @@ let wMode='arr';
 function viewWriting(app){
   app.innerHTML=`<h1>Writing</h1><p class="lead">HSK-3-এর Writing অংশে ১০টা প্রশ্ন, সময় ১৫ মিনিট। প্রথম ৫টায় শব্দ সাজিয়ে বাক্য বানাতে হয়, পরের ৫টায় পিনইন দেখে চাইনিজ অক্ষর লিখতে হয়। পরীক্ষার আগে কম্পিউটারে চাইনিজ পিনইন কিবোর্ড চালু করে অভ্যাস করে নিও।</p>
   <div class="row" style="margin-bottom:16px">${lvFilter()}<div class="seg" id="wm">${[['arr','বাক্য সাজাও'],['py','পিনইন দেখে অক্ষর'],['ai','নিজে বাক্য লেখো']].map(([k,t])=>`<button type="button" data-w="${k}" class="${k===wMode?'on':''}">${t}</button>`).join('')}</div></div><div id="wb"></div>`;
-  $('#wm').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;wMode=b.dataset.w;route()});
+  $('#wm').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;wMode=b.dataset.w;route();reveal($('#wb'))});
   const wb=$('#wb');
   if(wMode==='arr')practice(wb,genArr,'writing');else if(wMode==='py')practice(wb,genPy,'writing');else writeAI(wb);
 }
@@ -576,17 +585,18 @@ function viewSpeaking(app){
   const pool=poolSent();if(spIdx==null||!pool[spIdx])spIdx=Math.random()*pool.length|0;const s=pool[spIdx];
   app.innerHTML=`<h1>Speaking</h1><p class="lead">প্রথমে বাক্যটা শোনো, তারপর নিজে জোরে বলো। তুমি যা বললে সেটা লেখায় রূপান্তর হবে, আর কোন অক্ষরগুলো মেলেনি সেগুলো লাল দাগে দেখাবে। মুখে বলার আলাদা পরীক্ষা HSKK-এর প্রস্তুতিতেও এটা কাজে লাগবে।</p>
   <div class="row" style="margin-bottom:16px">${lvFilter()}</div>
-  <div class="card"><div class="prog"><span>লেভেল ${bnNum(cl(s))} · বাক্য ${bnNum(spIdx+1)}/${bnNum(pool.length)}</span><span class="row"><button class="btn sm" type="button" id="spPrev">আগেরটা</button><button class="btn sm" type="button" id="spRnd">যেকোনো একটা</button><button class="btn sm" type="button" id="spNext">পরেরটা</button></span></div>
+  <div class="card"><div class="prog"><span>লেভেল ${bnNum(cl(s))} · বাক্য ${bnNum(spIdx+1)}/${bnNum(pool.length)}</span></div>
   ${pyWrap(tokHTML(s,{click:true}))}${trHTML(s)}
   <div class="row" style="margin-top:14px">${spk(s.z)}<button class="btn sm" type="button" id="spSlow">ধীরে শোনো</button><button class="btn pri" type="button" id="spRec">🎙 এবার তুমি বলো</button></div>
   <p class="small muted" id="spState" style="margin-top:8px"></p>
   <div style="margin-top:8px"><label for="spTxt" class="small muted">মাইক কাজ না করলে চাইনিজে টাইপ করো, বা ফোনের ভয়েস টাইপিং (চাইনিজ) দিয়ে বলে এখানে পেস্ট করো:</label><div class="row" style="margin-top:6px"><input type="text" id="spTxt" lang="zh-CN" style="flex:1;font-size:19px"><button class="btn" type="button" id="spCmp">মিলিয়ে দেখো</button></div></div>
-  <div id="spRes" style="margin-top:14px"></div></div>`;
+  <div id="spRes" style="margin-top:14px"></div>
+  <div class="spnav"><button class="btn" type="button" id="spPrev">← আগেরটা</button><button class="btn" type="button" id="spRnd">যেকোনো একটা</button><button class="btn pri" type="button" id="spNext">পরেরটা →</button></div></div>`;
   wireTokClicks(app);
-  const go=d=>{spIdx=(spIdx+d+pool.length)%pool.length;route()};
-  $('#spPrev').addEventListener('click',()=>go(-1));$('#spNext').addEventListener('click',()=>go(1));$('#spRnd').addEventListener('click',()=>{spIdx=Math.random()*pool.length|0;route()});
+  const go=d=>{spIdx=(spIdx+d+pool.length)%pool.length;route();reveal($('#app .card'))};
+  $('#spPrev').addEventListener('click',()=>go(-1));$('#spNext').addEventListener('click',()=>go(1));$('#spRnd').addEventListener('click',()=>{spIdx=Math.random()*pool.length|0;route();reveal($('#app .card'))});
   $('#spSlow').addEventListener('click',()=>say(s.z,{rate:0.55}));
-  const showRes=said=>{if(!said.trim())return;const d=diffChars(s.z,said);bump('speaking',d.score>=80);
+  const showRes=said=>{if(!said.trim())return;setTimeout(()=>reveal($('#spRes')),50);const d=diffChars(s.z,said);bump('speaking',d.score>=80);
     $('#spRes').innerHTML=`<div class="row" style="align-items:baseline;gap:14px"><span class="big-score ${d.score>=80?'pass':d.score>=50?'':'fail'}" style="font-size:44px">${bnNum(d.score)}%</span><span class="muted">${d.score>=90?'চমৎকার উচ্চারণ!':d.score>=70?'ভালো হয়েছে, লাল অক্ষরগুলো আরেকবার শুনে বলো।':'আরেকবার ধীরে শুনে চেষ্টা করো।'}</span></div>
     <div class="diff zh sent" style="margin-top:6px">${d.html}</div><p class="small muted">যা শোনা গেছে: <span class="zh">${esc(said)}</span></p>
     <div class="row needs-ai" ${sampleCap?'':'hidden'}><button class="btn" type="button" id="spAI">উচ্চারণ নিয়ে AI-এর পরামর্শ</button></div><div class="ai" id="spOut"></div>`;
@@ -698,7 +708,7 @@ const HOWTO={
  mock:['শব্দ আর অনুশীলন কিছুটা হয়ে গেলে প্রথম মক টেস্ট দাও। প্রথমবার স্কোর কম এলে চিন্তা কোরো না।','মক দেওয়ার সময় শান্ত জায়গায় বসো আর হেডফোন লাগাও। মাঝপথে থামবে না।','ফলাফলের নিচে প্রতিটা ভুল উত্তর দেখো, আর যে অংশে নম্বর কম সেই সেকশনে বেশি অনুশীলন করো। সপ্তাহে একটা মক যথেষ্ট।'],
  survival:['প্রতিদিন একটা বিভাগ থেকে ৩–৪টা বাক্য শোনো আর জোরে বলো।','চীনে যাওয়ার আগে নিজের পরিচয়, খাবার (হালাল, ঝাল না), যাতায়াত আর ব্যাংকের বাক্যগুলো মুখস্থ করে রাখো।']};
 function howToHTML(v){const steps=HOWTO[v];if(!steps)return'';const fresh=!(ST.stats[v]&&ST.stats[v].n>0)&&!(v==='vocab'&&Object.keys(ST.srs).length);
-  return `<details class="g howto" ${fresh?'open':''} style="margin-bottom:16px"><summary><b>কীভাবে করবে?</b><span class="small muted">${fresh?'প্রথমবার এসেছ, তাই খোলা আছে':'চাপ দিলে খুলবে'}</span></summary><div class="gb"><ol style="margin:0;padding-left:1.3em">${steps.map(s=>`<li style="margin-bottom:6px">${s}</li>`).join('')}</ol></div></details>`}
+  const op=fresh&&!isPhone();return `<details class="g howto" ${op?'open':''} style="margin-bottom:16px"><summary><b>কীভাবে করবে?</b><span class="small muted">${op?'প্রথমবার এসেছ, তাই খোলা আছে':fresh?'প্রথমবার? চাপ দিয়ে দেখে নাও':'চাপ দিলে খুলবে'}</span></summary><div class="gb"><ol style="margin:0;padding-left:1.3em">${steps.map(s=>`<li style="margin-bottom:6px">${s}</li>`).join('')}</ol></div></details>`}
 
 /* what to do next, based on progress */
 function nextStep(){
@@ -748,5 +758,13 @@ function viewGuide(app){
    ['একদিন বাদ গেলে কী হবে?','কোনো সমস্যা নেই। পরের দিন আগে জমে থাকা রিভিশনগুলো শেষ করো, তারপর নতুন শব্দ।']
   ].map(([q,a])=>`<details class="g"><summary><b>${q}</b></summary><div class="gb">${a}</div></details>`).join('')}</div>
   <div class="row" style="margin-top:22px"><a class="btn pri" href="#tones">প্রথম ধাপ শুরু করো: টোন ল্যাব</a><a class="btn" href="#home">হোমে ফেরো</a></div>`;
+}
+/* ---------- phone navigation ---------- */
+const BNAV=[['home','হোম','家',['home']],['vocab','শব্দ','词',['vocab']],['tones','টোন','音',['tones']],['practice','অনুশীলন','练',['practice','guide','grammar','listening','reading','writing','speaking','survival']],['mock','মক টেস্ট','考',['mock']]];
+function renderBnav(v){const n=$('#bnav');if(!n)return;n.innerHTML=BNAV.map(([k,t,i,grp])=>`<a href="#${k}" class="${grp.includes(v)?'on':''}" ${grp.includes(v)?'aria-current="page"':''}><span class="bi" aria-hidden="true">${i}</span><span>${t}</span></a>`).join('')}
+function viewPractice(app){
+  const items=[['guide','শুরু করো','始','নতুন? কোথা থেকে শুরু করবে, প্রতিদিন কী করবে'],['listening','Listening','听',DESC.listening],['reading','Reading','读',DESC.reading],['writing','Writing','写',DESC.writing],['speaking','Speaking','说',DESC.speaking],['grammar','ব্যাকরণ','法',DESC.grammar],['survival','চীনে দৈনন্দিন','生',DESC.survival]];
+  app.innerHTML=`<h1>অনুশীলন</h1><p class="muted" style="margin-bottom:14px">কোন দক্ষতা অনুশীলন করবে বেছে নাও। এখন চলছে <b>${verName()}</b>, লেভেল: <b>${ST.set.lv==='all'?'সব':'HSK '+bnNum(ST.set.lv)}</b>।</p>
+  <div class="stack">${items.map(([k,t,i,d])=>`<a class="card sec prow" href="#${k}"><span class="ico">${i}</span><span><b style="font-size:18px">${t}</b><br><span class="muted small">${d}</span></span><span class="chev" aria-hidden="true">›</span></a>`).join('')}</div>`;
 }
 })();

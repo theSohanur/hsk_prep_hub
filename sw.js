@@ -1,7 +1,7 @@
 /* HSK Prep Hub service worker: keeps the app usable offline.
    Online, it always fetches the newest files from the site, so a git push shows up on the next open.
    Offline, it serves the last saved copy. */
-const VERSION = 'hsk-hub-v4';
+const VERSION = 'hsk-hub-v5';
 const ASSETS = [
   './', './index.html', './app.js', './manifest.json',
   './data/words.json', './data/sent.json', './data/dlg.json', './data/pas.json', './data/gram.json', './data/surv.json',
