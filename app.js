@@ -304,25 +304,40 @@ const SANDHI=[
  {t:'一 (yī) → ৪র্থ টোনের আগে yí, অন্যগুলোর আগে yì',d:'একা বললে, গুনতে গেলে বা ক্রমবাচক হলে (第一, 十一) yī থাকে।',ex:[['一个','yí ge'],['一起','yì qǐ'],['第一','dì yī']]},
  {t:'হাফ ৩য় টোন',d:'৩য় টোনের পরে ১ম, ২য় বা ৪র্থ টোন এলে ৩য় টোনটা শুধু নিচে নামে, আর উপরে ওঠে না। আসলে ৩য় টোন বেশিরভাগ সময় এভাবেই উচ্চারিত হয়।',ex:[['好吃','hǎo chī'],['老师','lǎo shī'],['晚饭','wǎn fàn']]},
  {t:'নিউট্রাল টোন (হালকা টোন)',d:'কিছু সিলেবল খুব হালকা আর ছোট করে বলা হয়, সেগুলোর কোনো টোন চিহ্ন থাকে না। যেমন 吗, 呢, 吧, 的, 了 আর শব্দের দ্বিতীয় অংশ (妈妈, 谢谢)।',ex:[['妈妈','mā ma'],['谢谢','xiè xie'],['朋友','péng you']]}];
-let tMode='learn';
+let tMode='learn',tIdx=0;
 function viewTones(app){
   app.innerHTML=`<h1>পিনইন ও টোন ল্যাব</h1><p class="lead">চীনা ভাষায় একই সিলেবল টোন বদলালে অর্থও বদলে যায়: mā (মা), má (শণ), mǎ (ঘোড়া), mà (বকা দেওয়া)। পিনইনের রং দেখে টোন চেনা যাবে: <span class="t1">১ম</span>, <span class="t2">২য়</span>, <span class="t3">৩য়</span>, <span class="t4">৪র্থ</span>, <span class="t5">নিউট্রাল</span>।</p>
   <div class="seg" id="tm" style="margin-bottom:16px">${[['learn','শেখো'],['chart','Initials ও Finals'],['drill','শোনার ড্রিল']].map(([k,t])=>`<button type="button" data-t="${k}" class="${tMode===k?'on':''}">${t}</button>`).join('')}</div><div id="tb"></div>`;
   $('#tm').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tMode=b.dataset.t;route()});
   const tb=$('#tb');
   if(tMode==='learn'){
-    tb.innerHTML=`<div class="card"><h2>৪টা টোনের আকার</h2><p class="muted small">১ থেকে ৫ হলো গলার স্বরের উচ্চতা (৫ = সবচেয়ে উঁচু)।</p><div class="fig" id="tfig" style="min-height:240px"><svg id="tsvg" role="img" aria-label="চারটি টোনের রেখাচিত্র"></svg></div>
-    <div class="toneg" style="margin-top:12px">${[['১ম টোন','উঁচু, সমান (৫-৫)। গান টানার মতো','妈','mā'],['২য় টোন','নিচ থেকে উপরে ওঠে (৩-৫)। "কী?" প্রশ্নের মতো','麻','má'],['৩য় টোন','নিচে নেমে আবার উঠে (২-১-৪)','马','mǎ'],['৪র্থ টোন','উঁচু থেকে জোরে নিচে (৫-১)। ধমকের মতো','骂','mà']].map(([a,b,c,d],k)=>`<button type="button" class="tcell" data-sayz="${c}"><b class="t${k+1}">${d}</b><span><span class="bn">${a}</span><br><span class="small muted">${b}</span></span></button>`).join('')}</div></div>
-    <div class="card" style="margin-top:16px"><h2>একই সিলেবল, চার টোন</h2><p class="muted small">প্রতিটা ঘরে চাপ দিয়ে শোনো। শুধু টোন বদলালে অক্ষর আর অর্থ কীভাবে বদলায়, খেয়াল করো।</p>
-    <div class="scroll"><table><tbody>${TSET.map(([s,cs])=>`<tr><th class="py">${s}</th>${[...cs].map((c,k)=>`<td><button type="button" class="tcell" data-sayz="${c}" style="width:100%"><span class="hz">${c}</span><b class="t${k+1}" style="font-size:17px">${addTone(s,k+1)}</b></button></td>`).join('')}</tr>`).join('')}</tbody></table></div></div>
+    const TDESC=[['১ম টোন','উঁচু, সমান (৫-৫)। গান টানার মতো'],['২য় টোন','নিচ থেকে উপরে ওঠে (৩-৫)। "কী?" প্রশ্নের মতো'],['৩য় টোন','নিচে নেমে আবার উঠে (২-১-৪)'],['৪র্থ টোন','উঁচু থেকে জোরে নিচে (৫-১)। ধমকের মতো']];
+    tb.innerHTML=`<div class="card" id="tTop"><div class="row" style="justify-content:space-between;align-items:center"><h2 style="margin:0">৪টা টোনের আকার: <span class="py" id="tSyl"></span></h2>
+      <div class="row"><button class="btn sm" type="button" id="tPrev" aria-label="আগের সিলেবল">← আগের</button><span class="pill" id="tCnt"></span><button class="btn sm pri" type="button" id="tNext" aria-label="পরের সিলেবল">পরের →</button></div></div>
+    <p class="muted small" style="margin-top:6px">১ থেকে ৫ হলো গলার স্বরের উচ্চতা (৫ = সবচেয়ে উঁচু)। প্রতিটা ঘরে চাপ দিয়ে শোনো আর নকল করো। তারপর "পরের" চাপো, বা নিচের তালিকা থেকে যেকোনো সিলেবল বেছে নাও।</p>
+    <div class="fig" id="tfig" style="min-height:240px"><svg id="tsvg" role="img" aria-label="চারটি টোনের রেখাচিত্র"></svg></div>
+    <div class="toneg" id="tCells" style="margin-top:12px"></div>
+    <div class="row" style="margin-top:12px;justify-content:space-between"><button class="btn" type="button" id="tAll">▶ চারটা পরপর শোনো</button><button class="btn pri" type="button" id="tNext2">পরের সিলেবল →</button></div></div>
+    <div class="card" style="margin-top:16px"><h2>একই সিলেবল, চার টোন</h2><p class="muted small">যেকোনো ঘরে চাপ দিলে শুনতে পাবে, আর সেই সিলেবলটা উপরের চার্টেও চলে আসবে। শুধু টোন বদলালে অক্ষর আর অর্থ কীভাবে বদলায়, খেয়াল করো।</p>
+    <div class="scroll"><table><tbody id="tRows">${TSET.map(([s,cs],r)=>`<tr data-row="${r}"><th><button type="button" class="btn sm py" data-pickrow="${r}" title="উপরে দেখাও">${s}</button></th>${[...cs].map((c,k)=>`<td><button type="button" class="tcell" data-sayz="${c}" data-pickrow="${r}" style="width:100%"><span class="hz">${c}</span><b class="t${k+1}" style="font-size:17px">${addTone(s,k+1)}</b></button></td>`).join('')}</tr>`).join('')}</tbody></table></div></div>
     <div class="card" style="margin-top:16px"><h2>টোন বদলের নিয়ম</h2>${SANDHI.map(r=>`<div class="ex" style="grid-template-columns:minmax(0,1fr)"><div><h3>${esc(r.t)}</h3><p class="muted">${esc(r.d)}</p><div class="row">${r.ex.map(([z,p])=>`<button type="button" class="tcell" data-sayz="${z}"><span class="hz">${z}</span><span class="py">${esc(p)}</span></button>`).join('')}</div></div></div>`).join('')}</div>`;
-    const svg=$('#tsvg');const draw=()=>{const Wd=svg.clientWidth,H=svg.clientHeight;if(!Wd)return;const pad=34,cw=(Wd-pad-10)/4;const y=v=>14+(5-v)/4*(H-44);
+    const svg=$('#tsvg');
+    const cur=()=>TSET[tIdx];
+    const draw=()=>{const Wd=svg.clientWidth,H=svg.clientHeight;if(!Wd)return;const pad=34,cw=(Wd-pad-10)/4;const y=v=>14+(5-v)/4*(H-44);const s0=cur()[0];
       const shapes=[[5,5,5],[3,4,5],[2,1,4],[5,3,1]];let s='';
       for(let v=1;v<=5;v++)s+=`<line x1="${pad}" x2="${Wd-6}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${pad-10}" y="${y(v)+5}" text-anchor="end" font-size="13" fill="var(--mute)">${bnNum(v)}</text>`;
       shapes.forEach((sh,k)=>{const x0=pad+cw*k+cw*.18,x1=pad+cw*(k+1)-cw*.18;const xm=(x0+x1)/2;const d=k===2?`M${x0},${y(sh[0])} Q${xm},${y(sh[1])+28} ${x1},${y(sh[2])}`:`M${x0},${y(sh[0])} Q${xm},${y(sh[1])} ${x1},${y(sh[2])}`;
-        s+=`<path d="${d}" fill="none" stroke="var(--t${k+1})" stroke-width="5" stroke-linecap="round"/><text x="${xm}" y="${H-6}" text-anchor="middle" font-size="${Wd<520?13:15}" fill="var(--t${k+1})" font-weight="700">${['mā','má','mǎ','mà'][k]}</text>`});
+        s+=`<path d="${d}" fill="none" stroke="var(--t${k+1})" stroke-width="5" stroke-linecap="round"/><text x="${xm}" y="${H-6}" text-anchor="middle" font-size="${Wd<520?13:15}" fill="var(--t${k+1})" font-weight="700">${addTone(s0,k+1)}</text>`});
       svg.innerHTML=s};
-    const ro=new ResizeObserver(draw);ro.observe(svg);cleanup.push(()=>ro.disconnect());draw();
+    const drawTop=()=>{const[s,cs]=cur();$('#tSyl').textContent=s;$('#tCnt').textContent=`${bnNum(tIdx+1)}/${bnNum(TSET.length)}`;
+      $('#tCells').innerHTML=[...cs].map((c,k)=>`<button type="button" class="tcell" data-sayz="${c}"><span class="hz" style="font-size:30px">${c}</span><span><b class="t${k+1} py" style="font-size:20px">${addTone(s,k+1)}</b><br><span class="bn small">${TDESC[k][0]}</span><br><span class="small muted">${TDESC[k][1]}</span></span></button>`).join('');
+      $$('#tRows tr').forEach(tr=>tr.style.background=+tr.dataset.row===tIdx?'var(--redsoft)':'');draw()};
+    const go=d=>{tIdx=(tIdx+d+TSET.length)%TSET.length;drawTop()};
+    $('#tPrev').addEventListener('click',()=>go(-1));$('#tNext').addEventListener('click',()=>go(1));$('#tNext2').addEventListener('click',()=>{go(1);$('#tTop').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
+    $('#tAll').addEventListener('click',async()=>{const cs=[...cur()[1]];for(const c of cs){const ok=await say(c,{rate:0.75});if(!ok)break;await new Promise(r=>setTimeout(r,350))}});
+    $('#tRows').addEventListener('click',e=>{const b=e.target.closest('[data-pickrow]');if(!b)return;tIdx=+b.dataset.pickrow;drawTop();if(!b.dataset.sayz)$('#tTop').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
+    const kh=e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1)};document.addEventListener('keydown',kh);cleanup.push(()=>document.removeEventListener('keydown',kh));
+    const ro=new ResizeObserver(draw);ro.observe(svg);cleanup.push(()=>ro.disconnect());drawTop();
   } else if(tMode==='chart'){
     tb.innerHTML=`<div class="note" style="margin-bottom:14px">বাংলায় দেওয়া উচ্চারণগুলো শুধু কাছাকাছি ধারণা দেওয়ার জন্য। আসল উচ্চারণ শুনে নকল করাটাই সবচেয়ে ভালো উপায়। প্রতিটা ঘরে চাপ দিলে উদাহরণ অক্ষরটা শুনতে পাবে।</div>
     <div class="card"><h2>Initials (শুরুর ধ্বনি)</h2><p class="muted small">j, q, x-এর পরে u লেখা থাকলে সেটা আসলে ü (যেমন 去 qù)। আর zh/ch/sh বনাম z/c/s-এ জিভ উল্টানো আর না উল্টানোর পার্থক্যটা খুব গুরুত্বপূর্ণ।</p>
