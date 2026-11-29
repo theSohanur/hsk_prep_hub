@@ -13,7 +13,7 @@ const PART=new Set(['的','了','吗','吧','呢','得','过','着','地','啊']
 
 /* ---------- storage ---------- */
 const KEY='hskhub.v1';
-let ST={srs:{},mocks:[],seen:{},stats:{},set:{py:true,pb:true,en:true,bn:true,rate:0.85,target:'2027-03-01',lv:'all',ver:'3'},streak:{last:0,n:0}};
+let ST={sv:{},srs:{},mocks:[],seen:{},stats:{},set:{py:true,pb:true,en:true,bn:true,rate:0.85,target:'2027-03-01',lv:'all',ver:'3'},streak:{last:0,n:0}};
 try{const raw=localStorage.getItem(KEY);if(raw){const o=JSON.parse(raw);ST={...ST,...o,set:{...ST.set,...(o.set||{})}}}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}}
 function bump(sec,ok){const s=ST.stats[sec]||(ST.stats[sec]={n:0,ok:0});s.n++;if(ok)s.ok++;const t=today();if(ST.streak.last!==t){ST.streak.n=(ST.streak.last===t-DAY)?ST.streak.n+1:1;ST.streak.last=t}save()}
@@ -414,17 +414,26 @@ function viewGrammar(app){
 /* tap a token to see its gloss */
 function wireTokClicks(root){
   root.addEventListener('click',e=>{const t=e.target.closest('.tok.click');if(!t)return;const sentEl=t.closest('.sent');const z=t.lastElementChild.textContent;const w=WMAP.get(z);
-    const p=t.querySelector('.tp').textContent.trim();
+    const p=[...t.querySelectorAll('.tp>span:not(.pb)')].map(x=>x.textContent).join(' ').trim();
     if(w){wordDetail(w);return}
     toast(`${z} · ${p}${''}`);say(z)});
 }
 
 /* ---------- survival ---------- */
-let svCat=0;
+let svCat=-1;
+const SVT=[[1,'সবচেয়ে জরুরি','১০০'],[2,'আরও কাজের','২০০'],[3,'সব','৪০০+']];
+document.addEventListener('click',e=>{const b=e.target.closest('.svtick');if(!b)return;ST.sv=ST.sv||{};const z=b.dataset.z;if(ST.sv[z])delete ST.sv[z];else ST.sv[z]=1;bump('survival',!!ST.sv[z]);save();const y=scrollY;route();scrollTo(0,y)});
 function viewSurvival(app){
-  app.innerHTML=`<h1>চীনে দৈনন্দিন চাইনিজ</h1><p class="lead">চীনে পৌঁছানোর প্রথম দিন থেকেই এই বাক্যগুলো কাজে লাগবে। কিছু শব্দ HSK-3-এর বাইরের, কিন্তু রোজকার জীবনে খুব দরকারি।</p>
-  <div class="row" style="margin-bottom:16px"><div class="seg" id="sc">${SV.map((c,i)=>`<button type="button" data-c="${i}" class="${i===svCat?'on':''}">${esc(c.b)}</button>`).join('')}</div></div>
-  <div class="card"><h2><span class="hz">${esc(SV[svCat].z)}</span> · ${esc(SV[svCat].b)}</h2>${SV[svCat].items.map(s=>`<div class="ex">${spk(s.z,'sm')}<div>${pyWrap(tokHTML(s,{click:true}))}${trHTML(s)}</div></div>`).join('')}</div>`;
+  ST.sv=ST.sv||{};const tier=ST.set.svt||1;
+  const vis=c=>c.items.filter(s=>s.l<=tier);
+  const allV=SV.flatMap(vis);const done=allV.filter(s=>ST.sv[s.z]).length;
+  const cats=svCat<0?SV:[SV[svCat]];
+  app.innerHTML=`<h1>চীনে দৈনন্দিন চাইনিজ</h1><p class="lead">চীনে প্রতিদিন যা যা বলতে হয়, সেগুলো এখানে। প্রথমে সবচেয়ে জরুরি ১০০টা শেখো, তারপর ২০০, শেষে ৪০০+। বাক্য শুনে, জোরে বলে, পারলে ✓ চাপো।</p>
+  <div class="row" style="margin-bottom:10px"><div class="seg" id="svt">${SVT.map(([k,n,c])=>`<button type="button" data-t="${k}" class="${tier===k?'on':''}">${n} · ${c}</button>`).join('')}</div></div>
+  <div class="card" style="padding:12px 16px;margin-bottom:12px"><div class="row" style="justify-content:space-between;gap:10px"><b>তোমার অগ্রগতি</b><span>${bnNum(done)} / ${bnNum(allV.length)}</span></div><div class="meter" style="margin-top:8px"><i style="width:${allV.length?Math.round(done/allV.length*100):0}%"></i></div></div>
+  <div class="row" style="margin-bottom:16px"><div class="seg" id="sc"><button type="button" data-c="-1" class="${svCat<0?'on':''}">সব বিভাগ</button>${SV.map((c,i)=>`<button type="button" data-c="${i}" class="${i===svCat?'on':''}">${esc(c.b)} <span class="muted small">${bnNum(vis(c).length)}</span></button>`).join('')}</div></div>
+  ${cats.map(c=>`<div class="card" style="margin-bottom:14px"><h2><span class="hz">${esc(c.z)}</span> · ${esc(c.b)}</h2>${vis(c).map(s=>`<div class="ex sv${ST.sv[s.z]?' done':''}">${spk(s.z,'sm')}<div>${pyWrap(tokHTML(s,{click:true}))}${trHTML(s)}<button type="button" class="svtick" data-z="${esc(s.z)}" aria-pressed="${ST.sv[s.z]?'true':'false'}">${ST.sv[s.z]?'✓ পারি':'বলতে পারি?'}</button></div></div>`).join('')}</div>`).join('')}`;
+  $('#svt').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;ST.set.svt=+b.dataset.t;save();route()});
   $('#sc').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;svCat=+b.dataset.c;route()});
   wireTokClicks(app);
 }
@@ -731,7 +740,7 @@ const HOWTO={
  writing:['<b>বাক্য সাজাও</b>-এ টুকরোগুলোতে চাপ দিয়ে ঠিক ক্রমে বসাও। মনে রাখবে: কে → কখন → কোথায় → কী করে।','<b>পিনইন দেখে অক্ষর</b>-এর জন্য কম্পিউটার বা ফোনে চাইনিজ (পিনইন) কিবোর্ড চালু করে নাও। প্রথমদিকে অপশন দেখে উত্তর দিলেও চলবে।','নিয়মিত হাতে খাতায় অক্ষর লেখো। নতুন HSK 3.0-তে হাতে অক্ষর লেখার গুরুত্ব বেড়েছে।'],
  speaking:['স্পিকারে চাপ দিয়ে বাক্যটা শোনো, তারপর <b>এবার তুমি বলো</b> চাপো আর জোরে বলো।','লাল দাগ দেওয়া অক্ষরগুলো ঠিকমতো শোনা যায়নি। সেগুলো আবার শুনে বলো।','মাইক কাজ না করলে ফোনের ভয়েস টাইপিং দিয়ে চাইনিজে বলে নিচের বক্সে পেস্ট করো।'],
  mock:['শব্দ আর অনুশীলন কিছুটা হয়ে গেলে প্রথম মক টেস্ট দাও। প্রথমবার স্কোর কম এলে চিন্তা কোরো না।','মক দেওয়ার সময় শান্ত জায়গায় বসো আর হেডফোন লাগাও। মাঝপথে থামবে না।','ফলাফলের নিচে প্রতিটা ভুল উত্তর দেখো, আর যে অংশে নম্বর কম সেই সেকশনে বেশি অনুশীলন করো। সপ্তাহে একটা মক যথেষ্ট।'],
- survival:['প্রতিদিন একটা বিভাগ থেকে ৩–৪টা বাক্য শোনো আর জোরে বলো।','চীনে যাওয়ার আগে নিজের পরিচয়, খাবার (হালাল, ঝাল না), যাতায়াত আর ব্যাংকের বাক্যগুলো মুখস্থ করে রাখো।']};
+ survival:['উপরে প্রথমে "সবচেয়ে জরুরি · ১০০" রাখো। রোজ ৫–১০টা বাক্য শোনো, নিজে জোরে বলো, যেটা পারো সেটায় ✓ চাপো।','১০০টা হয়ে গেলে "আরও কাজের · ২০০" আর তারপর "সব · ৪০০+" চালু করো। কোনো একটা পরিস্থিতিতে (হাসপাতাল, ব্যাংক ইত্যাদি) যাওয়ার আগে সেই বিভাগটা আলাদা করে দেখে নাও।']};
 function howToHTML(v){const steps=HOWTO[v];if(!steps)return'';const fresh=!(ST.stats[v]&&ST.stats[v].n>0)&&!(v==='vocab'&&Object.keys(ST.srs).length);
   const op=fresh&&!isPhone();return `<details class="g howto" ${op?'open':''} style="margin-bottom:16px"><summary><b>কীভাবে করবে?</b><span class="small muted">${op?'প্রথমবার এসেছ, তাই খোলা আছে':fresh?'প্রথমবার? চাপ দিয়ে দেখে নাও':'চাপ দিলে খুলবে'}</span></summary><div class="gb"><ol style="margin:0;padding-left:1.3em">${steps.map(s=>`<li style="margin-bottom:6px">${s}</li>`).join('')}</ol></div></details>`}
 
