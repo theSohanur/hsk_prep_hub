@@ -13,7 +13,7 @@ const PART=new Set(['的','了','吗','吧','呢','得','过','着','地','啊']
 
 /* ---------- storage ---------- */
 const KEY='hskhub.v1';
-let ST={srs:{},mocks:[],seen:{},stats:{},set:{py:true,en:true,bn:true,rate:0.85,target:'2027-03-01',lv:'all',ver:'3'},streak:{last:0,n:0}};
+let ST={srs:{},mocks:[],seen:{},stats:{},set:{py:true,pb:true,en:true,bn:true,rate:0.85,target:'2027-03-01',lv:'all',ver:'3'},streak:{last:0,n:0}};
 try{const raw=localStorage.getItem(KEY);if(raw){const o=JSON.parse(raw);ST={...ST,...o,set:{...ST.set,...(o.set||{})}}}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}}
 function bump(sec,ok){const s=ST.stats[sec]||(ST.stats[sec]={n:0,ok:0});s.n++;if(ok)s.ok++;const t=today();if(ST.streak.last!==t){ST.streak.n=(ST.streak.last===t-DAY)?ST.streak.n+1:1;ST.streak.last=t}save()}
@@ -21,7 +21,30 @@ function bump(sec,ok){const s=ST.stats[sec]||(ST.stats[sec]={n:0,ok:0});s.n++;if
 /* ---------- pinyin & tones ---------- */
 const TONES=[['āēīōūǖĀĒĪŌŪǕ',1],['áéíóúǘÁÉÍÓÚǗ',2],['ǎěǐǒǔǚǍĚǏǑǓǙ',3],['àèìòùǜÀÈÌÒÙǛ',4]];
 function toneOf(s){for(const[ch,t]of TONES)for(const c of ch)if(s.includes(c))return t;return 5}
-function pyHTML(p){return String(p||'').split(/\s+/).filter(Boolean).map(s=>`<span class="t${toneOf(s)}">${esc(s)}</span>`).join(' ')}
+/* ---------- pinyin -> Bangla pronunciation (approximate; tones are shown by colour) ---------- */
+const BI={b:'ব',p:'প',m:'ম',f:'ফ',d:'দ',t:'ত',n:'ন',l:'ল',g:'গ',k:'ক',h:'হ',j:'জ',q:'ছ',x:'শ',zh:'ঝ',ch:'চ',sh:'ষ',r:'র',z:'জ',c:'ৎস',s:'স'};
+const BF={a:'া',ai:'াই',an:'ান',ang:'াং',ao:'াও',e:'ো',ei:'েই',en:'েন',eng:'েং',i:'ি',ia:'িয়া',ian:'িয়েন',iang:'িয়াং',iao:'িয়াও',ie:'িয়ে',in:'িন',ing:'িং',iong:'িয়ুং',iu:'িউ',o:'ুও',ong:'ুং',ou:'ৌ',u:'ু',ua:'ুয়া',uai:'ুয়াই',uan:'ুয়ান',uang:'ুয়াং',ui:'ুয়েই',un:'ুন',uo:'ুও','ü':'ূ','üe':'ুয়ে','üan':'ুয়ান','ün':'ূন'};
+const BY={yi:'ই',yin:'ইন',ying:'ইং',ya:'ইয়া',ye:'ইয়ে',yao:'ইয়াও',you:'ইউ',yan:'ইয়েন',yang:'ইয়াং',yong:'ইয়ুং',yu:'ঊ',yue:'উয়ে',yuan:'উয়ান',yun:'ঊন',
+ wu:'উ',wa:'ওয়া',wo:'ওয়ো',wai:'ওয়াই',wei:'ওয়েই',wan:'ওয়ান',wen:'ওয়েন',wang:'ওয়াং',weng:'ওয়েং',
+ a:'আ',ai:'আই',an:'আন',ang:'আং',ao:'আও',e:'অ',ei:'এই',en:'এন',eng:'এং',er:'আর',o:'ও',ou:'ও',
+ zi:'জ্',ci:'ৎস্',si:'স্',zhi:'ঝি',chi:'চি',shi:'ষি',ri:'রি'};
+function bnSyl(s){
+  let t=s.toLowerCase().replace(/[ǖǘǚǜü]/g,'v').normalize('NFD').replace(/[̀-ͯ]/g,'');
+  if(!/^[a-z]+$/.test(t))return s;
+  let er='';if(t.length>2&&t.endsWith('r')&&t!=='er'){er='র';t=t.slice(0,-1)}
+  if(BY[t])return BY[t]+er;
+  const m=t.match(/^(zh|ch|sh|[bpmfdtnlgkhjqxzcsr])(.+)$/);if(!m)return s;
+  let f=m[2].replace('v','ü');
+  if('jqx'.includes(m[1])&&/^u/.test(f))f=f.replace(/^u/,'ü');
+  if(m[1]==='y')return s;
+  const fs=BF[f];if(!fs)return s;
+  return BI[m[1]]+fs+er;
+}
+const bnPy=p=>String(p||'').split(/\s+/).filter(Boolean).map(bnSyl);
+function pyHTML(p){const L=String(p||'').split(/\s+/).filter(Boolean);const main=L.map(s=>`<span class="t${toneOf(s)}">${esc(s)}</span>`).join(' ');
+  if(!ST.set.pb)return main;
+  const b=L.map(s=>/[a-züêǖǘǚǜ]/i.test(s)?`<span class="t${toneOf(s)}">${esc(bnSyl(s))}</span>`:esc(s)).join(' ');
+  return `${main}<span class="pb">${b}</span>`}
 const plain=p=>String(p||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ü/g,'v').replace(/\s+/g,'').toLowerCase();
 function sentPy(t){return t.filter(x=>x.p).map(x=>x.p).join(' ')}
 /* render a tokenised sentence with pinyin over each word */
@@ -181,6 +204,7 @@ document.addEventListener('wheel',e=>{const el=e.target.closest('nav.tabs,.seg,.
 $('#setBtn').addEventListener('click',()=>{
   openDlg(`<h2>সেটিংস</h2>
   <label class="toggle"><input type="checkbox" id="sPy" ${ST.set.py?'checked':''}> পিনইন দেখাও</label>
+  <label class="toggle"><input type="checkbox" id="sPb" ${ST.set.pb?'checked':''}> পিনইনের নিচে বাংলা উচ্চারণ দেখাও</label>
   <label class="toggle"><input type="checkbox" id="sBn" ${ST.set.bn?'checked':''}> বাংলা অর্থ দেখাও</label>
   <label class="toggle"><input type="checkbox" id="sEn" ${ST.set.en?'checked':''}> English অর্থ দেখাও</label>
   <div style="margin-top:12px"><label for="sRate">উচ্চারণের গতি: <b id="sRateV">${ST.set.rate}</b></label><input type="range" id="sRate" min="0.5" max="1.3" step="0.05" value="${ST.set.rate}" style="width:100%;accent-color:var(--red)"></div>
@@ -188,7 +212,7 @@ $('#setBtn').addEventListener('click',()=>{
   <p class="small muted" style="margin-top:6px">ভয়েস: ${esc(zhVoice?zhVoice.name+' ('+zhVoice.lang+')':(ttsCap?'Claude voice':'চাইনিজ ভয়েস পাওয়া যায়নি'))}</p>
   <div style="margin-top:12px"><label for="sTarget">লক্ষ্য তারিখ (HSK পরীক্ষা বা ক্লাস শুরু)</label><input type="date" id="sTarget" value="${esc(ST.set.target)}"></div>
   <div class="row" style="margin-top:16px"><button class="btn sm" type="button" id="sReset" style="color:var(--bad)">সব অগ্রগতি মুছে ফেলো</button></div>`);
-  const upd=()=>{ST.set.py=$('#sPy').checked;ST.set.bn=$('#sBn').checked;ST.set.en=$('#sEn').checked;ST.set.rate=+$('#sRate').value;ST.set.target=$('#sTarget').value||ST.set.target;$('#sRateV').textContent=ST.set.rate;save()};
+  const upd=()=>{ST.set.py=$('#sPy').checked;ST.set.pb=$('#sPb').checked;ST.set.bn=$('#sBn').checked;ST.set.en=$('#sEn').checked;ST.set.rate=+$('#sRate').value;ST.set.target=$('#sTarget').value||ST.set.target;$('#sRateV').textContent=ST.set.rate;save()};
   $$('#dlgBody input').forEach(i=>i.addEventListener('change',upd));$('#sRate').addEventListener('input',upd);
   $('#sTest').addEventListener('click',()=>say('你好，欢迎学习汉语！'));
   const si=$('#sInstall');if(si)si.addEventListener('click',async()=>{try{installEvt.prompt();await installEvt.userChoice}catch(e){}installEvt=null;si.remove()});
@@ -766,6 +790,7 @@ function viewGuide(app){
   <h2 style="margin-top:24px">কিছু দরকারি টিপস</h2>
   <div class="stack">${[
    ['শব্দের পাশে রঙিন লেখাটা কী?','ওটা পিনইন, মানে চাইনিজ উচ্চারণ ইংরেজি অক্ষরে লেখা। রং দেখে টোন বোঝা যায়: <span class="t1">লাল = ১ম</span>, <span class="t2">কমলা = ২য়</span>, <span class="t3">সবুজ = ৩য়</span>, <span class="t4">নীল = ৪র্থ</span>, <span class="t5">ধূসর = হালকা টোন</span>।'],
+   ['পিনইনের নিচের বাংলা উচ্চারণটা কীভাবে পড়ব?','পিনইনের ঠিক নিচে বাংলা অক্ষরে প্রায় একই উচ্চারণ লেখা থাকে, রংও টোন অনুযায়ী একই। যেমন <span class="t3">nǐ</span> <span class="t3">hǎo</span> → <span class="t3">নি</span> <span class="t3">হাও</span>। এটা আনুমানিক, কারণ বাংলা অক্ষরে টোন লেখা যায় না, আর কিছু চাইনিজ ধ্বনি বাংলায় নেই। তাই সবসময় সাথে অডিও শুনে মিলিয়ে নাও।<br><b>কঠিন ধ্বনি:</b> <b>zh = ঝ</b> (জিভ উল্টে, "জ্র"-এর মতো), <b>ch = চ</b> (জিভ উল্টে, জোরে ফুঁ দিয়ে), <b>sh = ষ</b> (জিভ উল্টে "শ"), <b>x = শ</b> (জিভের সামনের অংশ, হাসির মতো), <b>q = ছ</b>, <b>j = জ</b>, <b>z = জ</b>, <b>c = ৎস</b> (ফুঁ দিয়ে), <b>r = র</b> (জিভ উল্টে, "ঝ়"-এর কাছাকাছি)। <b>b, d, g</b> চাইনিজে ফুঁ ছাড়া বলতে হয় (ব, দ, গ-এর মতো লেখা, কিন্তু নরম করে), আর <b>p, t, k</b> ফুঁ দিয়ে।<br><b>স্বর:</b> <b>ূ (ü)</b> বলতে ঠোঁট গোল করে "ই" বলো (জূ, ছূ, শূ, লূ, নূ)। <b>e = ো</b> (গলার ভেতর থেকে, "অ"-ঘেঁষা), <b>zi, ci, si</b> (জ্, ৎস্, স্) আর <b>zhi, chi, shi, ri</b> (ঝি, চি, ষি, রি)-এর স্বরটা আসলে পরিষ্কার "ই" নয়, গুনগুনে এক ধরনের শব্দ। জিভ যেখানে আছে সেখানেই রেখে শব্দটা বের করো।<br>সেটিংসে "পিনইনের নিচে বাংলা উচ্চারণ দেখাও" বন্ধ করলে এটা লুকিয়ে যাবে।'],
    ['উচ্চারণ শোনা যাচ্ছে না','Chrome বা Edge ব্রাউজার ব্যবহার করো। সেটিংসে গিয়ে "ভয়েস পরীক্ষা" চাপো। ফোনে না শোনা গেলে ফোনের সেটিংসে Text-to-Speech-এ চাইনিজ ভাষা ডাউনলোড করে নাও।'],
    ['পিনইন বা অনুবাদ লুকাতে চাই','উপরের <b>সেটিংস</b> থেকে পিনইন, বাংলা আর English আলাদাভাবে চালু বা বন্ধ করা যায়। প্রথমদিকে সব চালু রাখো, পরে ধীরে ধীরে বন্ধ করো।'],
    ['আমার অগ্রগতি কোথায় সেভ হয়?','যে ব্রাউজারে খুলছ সেখানেই সেভ থাকে। তাই সবসময় একই ফোন বা একই ব্রাউজার থেকে পড়লে সুবিধা হবে।'],
