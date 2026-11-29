@@ -181,7 +181,8 @@ details.g .gb{padding:14px 16px}
 .tcell{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--paper);display:flex;align-items:center;gap:10px;cursor:pointer;text-align:left}
 .tcell:hover{border-color:var(--red)}
 .tcell b{font-size:22px;min-width:34px}
-.tcell .hz{font-size:24px}
+.tcell .hz{font-size:24px;flex:none;line-height:1.1}
+.tcell>span:not(.hz){min-width:0}
 .fig{position:relative;min-height:220px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
 table{border-collapse:collapse;width:100%}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
