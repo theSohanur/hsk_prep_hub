@@ -1,0 +1,101 @@
+## 市场购物|বাজার ও কেনাকাটা|shop
+1|这个多少钱？|How much is this?|এটা কত টাকা?
+1|太贵了，便宜一点儿吧。|Too expensive, make it a bit cheaper.|খুব দামি, একটু কম করুন।
+1|我只是看看。|I'm just looking.|আমি শুধু দেখছি।
+1|可以试一下吗？|Can I try it on?|একটু পরে দেখতে পারি?
+1|有没有大一点儿的？|Do you have a bigger one?|একটু বড় সাইজের আছে?
+1|我要这个。|I'll take this one.|আমি এটা নেব।
+1|可以用微信支付吗？|Can I pay with WeChat Pay?|উইচ্যাট পে দিয়ে দেওয়া যাবে?
+1|请给我一个袋子。|Please give me a bag.|আমাকে একটা ব্যাগ দিন।
+2|这个有没有别的颜色？|Does this come in other colors?|এটার অন্য রং আছে?
+2|有没有小一点儿的？|Do you have a smaller one?|একটু ছোট সাইজের আছে?
+2|能不能打折？|Can you give a discount?|ছাড় দেওয়া যাবে?
+2|我买两个，能便宜吗？|If I buy two, can it be cheaper?|দুটো নিলে কম হবে?
+2|一斤苹果多少钱？|How much is a jin of apples?|এক জিন আপেল কত?
+2|我想买一点儿水果。|I'd like to buy some fruit.|আমি কিছু ফল কিনতে চাই।
+2|这个新鲜吗？|Is this fresh?|এটা কি তাজা?
+2|请帮我称一下。|Please weigh it for me.|দয়া করে একটু ওজন করে দিন।
+3|这件衣服可以退吗？|Can I return this clothing?|এই জামাটা কি ফেরত দেওয়া যাবে?
+3|我想换一件。|I'd like to exchange it for another.|আমি একটা বদলে নিতে চাই।
+3|这个有点儿贵，我再看看。|This is a bit expensive, I'll look around more.|এটা একটু দামি, আমি আরেকটু দেখি।
+3|可以便宜五块钱吗？|Can you take five yuan off?|পাঁচ ইউয়ান কম হবে?
+3|你们几点关门？|What time do you close?|আপনারা কয়টায় বন্ধ করেন?
+3|超市在哪儿？|Where is the supermarket?|সুপারমার্কেট কোথায়?
+3|这里有没有卖电池的？|Is there anywhere here that sells batteries?|এখানে কি ব্যাটারি বিক্রি হয়?
+3|我要买一双运动鞋。|I want to buy a pair of sneakers.|আমি এক জোড়া স্পোর্টস জুতা কিনতে চাই।
+3|我穿三十九号。|I wear size thirty-nine.|আমি ৩৯ নম্বর পরি।
+3|这个牌子的质量好吗？|Is the quality of this brand good?|এই ব্র্যান্ডের মান ভালো?
+3|可以给我发票吗？|Can I have an invoice?|আমাকে ইনভয়েস দেওয়া যাবে?
+3|请找我零钱。|Please give me the change.|দয়া করে খুচরা ফেরত দিন।
+3|你们收现金吗？|Do you accept cash?|আপনারা কি নগদ টাকা নেন?
+3|我的钱包不见了。|My wallet is missing.|আমার মানিব্যাগ হারিয়ে গেছে।
+3|我找不到收银台。|I can't find the checkout.|আমি ক্যাশ কাউন্টার খুঁজে পাচ্ছি না।
+3|这个要冷冻还是常温保存？|Does this need to be frozen or kept at room temperature?|এটা কি ফ্রিজে রাখতে হবে নাকি সাধারণ তাপমাত্রায়?
+## 餐厅点餐|রেস্টুরেন্টে খাওয়া|food
+1|服务员，请给我菜单。|Waiter, the menu please.|ওয়েটার, মেনুটা দিন।
+1|我不吃猪肉。|I don't eat pork.|আমি শূকরের মাংস খাই না।
+1|有没有清真菜？|Is there halal food?|হালাল খাবার আছে?
+1|请不要放辣椒。|Please don't add chili.|দয়া করে মরিচ দেবেন না।
+1|这个辣不辣？|Is this spicy?|এটা কি ঝাল?
+1|我要一碗米饭。|I'd like a bowl of rice.|আমাকে এক বাটি ভাত দিন।
+1|买单！|The bill, please!|বিল দিন!
+1|请给我一杯水。|Please give me a glass of water.|আমাকে এক গ্লাস পানি দিন।
+2|你们这儿有什么好吃的？|What's good to eat here?|আপনাদের এখানে কী কী ভালো খাবার আছে?
+2|这是什么菜？|What dish is this?|এটা কী খাবার?
+2|我要一份鸡肉和一碗汤。|I'd like a chicken dish and a bowl of soup.|আমাকে একটা মুরগির পদ আর এক বাটি স্যুপ দিন।
+2|可以少放一点儿盐吗？|Can you use a little less salt?|একটু কম লবণ দেওয়া যাবে?
+2|这个菜里有猪肉吗？|Does this dish contain pork?|এই খাবারে কি শূকরের মাংস আছে?
+2|我对花生过敏。|I'm allergic to peanuts.|আমার চিনাবাদামে অ্যালার্জি আছে।
+2|我们一共三个人。|There are three of us.|আমরা মোট তিনজন।
+2|请再来一瓶水。|Another bottle of water, please.|আরেক বোতল পানি দিন।
+3|请问，有包间吗？|Excuse me, do you have a private room?|একটা আলাদা রুম আছে?
+3|我们想坐靠窗的位子。|We'd like a seat by the window.|আমরা জানালার ধারে বসতে চাই।
+3|要等多长时间？|How long is the wait?|কতক্ষণ অপেক্ষা করতে হবে?
+3|菜还没上来。|The dish hasn't come yet.|খাবার এখনো আসেনি।
+3|我点的不是这个。|This isn't what I ordered.|আমি এটা অর্ডার করিনি।
+3|这个菜太咸了。|This dish is too salty.|এই খাবারটা খুব নোনতা।
+3|可以打包吗？|Can I get this to go?|প্যাক করে দেওয়া যাবে?
+3|请给我一双筷子。|Please give me a pair of chopsticks.|আমাকে এক জোড়া চপস্টিক দিন।
+3|有没有勺子和叉子？|Do you have a spoon and fork?|চামচ আর কাঁটা আছে?
+3|我吃素。|I'm vegetarian.|আমি নিরামিষ খাই।
+3|不要放香菜。|No cilantro, please.|ধনেপাতা দেবেন না।
+3|我想吃面条。|I feel like eating noodles.|আমার নুডলস খেতে ইচ্ছে করছে।
+3|再来一碗米饭。|One more bowl of rice.|আরেক বাটি ভাত দিন।
+3|怎么付钱？扫码吗？|How do I pay? Scan a code?|কীভাবে টাকা দেব? কিউআর স্ক্যান করব?
+3|很好吃，谢谢！|It's delicious, thank you!|খুব মজা হয়েছে, ধন্যবাদ!
+3|有没有不辣的菜？|Do you have any dishes that aren't spicy?|ঝাল না এমন কোনো খাবার আছে?
+3|可以微辣吗？|Can it be mildly spicy?|হালকা ঝাল করা যাবে?
+## 网购外卖|অনলাইন অর্ডার ও পেমেন্ট|online
+1|我想点外卖。|I want to order takeout.|আমি খাবার অর্ডার করতে চাই।
+1|我用支付宝付款。|I'll pay with Alipay.|আমি আলিপে দিয়ে দেব।
+1|外卖几点能到？|What time will the delivery arrive?|ডেলিভারি কয়টায় পৌঁছাবে?
+1|请放在门口。|Please leave it at the door.|দয়া করে দরজার সামনে রেখে যান।
+1|请把外卖放到前台。|Please leave the food at the front desk.|দয়া করে খাবারটা রিসেপশনে রেখে যান।
+1|我的快递到了吗？|Has my parcel arrived?|আমার পার্সেল কি এসেছে?
+1|我的手机号码是这个。|This is my phone number.|এটা আমার ফোন নম্বর।
+1|谢谢你，辛苦了。|Thank you, you've worked hard.|ধন্যবাদ, কষ্ট করলেন।
+2|我的订单怎么还没到？|Why hasn't my order arrived yet?|আমার অর্ডার এখনো আসছে না কেন?
+2|地址写错了，请帮我改一下。|I wrote the wrong address, please help me change it.|ঠিকানা ভুল লিখেছি, বদলে দিন।
+2|请打我的电话。|Please call my phone.|দয়া করে আমার ফোনে কল করুন।
+2|快递放在哪儿了？|Where was the parcel left?|পার্সেলটা কোথায় রেখেছেন?
+2|我想取消订单。|I'd like to cancel my order.|আমি অর্ডার বাতিল করতে চাই।
+2|我想退货。|I want to return the goods.|আমি জিনিসটা ফেরত দিতে চাই।
+2|可以退款吗？|Can I get a refund?|টাকা ফেরত পাওয়া যাবে?
+2|商品和图片不一样。|The item doesn't match the picture.|জিনিসটা ছবির সাথে মেলে না।
+3|我在淘宝上买了一件衣服。|I bought a piece of clothing on Taobao.|আমি তাওবাওয়ে একটা জামা কিনেছি।
+3|我的快递在驿站吗？|Is my parcel at the pickup station?|আমার পার্সেল কি পিকআপ স্টেশনে?
+3|取件码是多少？|What's the pickup code?|পার্সেল তোলার কোড কত?
+3|我收到的东西坏了。|The item I received is broken.|আমি যা পেয়েছি সেটা ভাঙা।
+3|运费是多少？|How much is the shipping?|ডেলিভারি খরচ কত?
+3|可以用优惠券吗？|Can I use a coupon?|কুপন ব্যবহার করা যাবে?
+3|我的手机没有网络。|My phone has no network.|আমার ফোনে ইন্টারনেট নেই।
+3|我想叫一辆车。|I want to call a car.|আমি একটা গাড়ি ডাকতে চাই।
+3|司机在哪儿？|Where is the driver?|ড্রাইভার কোথায়?
+3|我在大门口等你。|I'm waiting for you at the main gate.|আমি মূল গেটে অপেক্ষা করছি।
+3|请再核对一下我的订单。|Please check my order again.|দয়া করে আমার অর্ডারটা আবার মিলিয়ে দেখুন।
+3|这个软件怎么用？|How do I use this app?|এই অ্যাপটা কীভাবে ব্যবহার করব?
+3|我不会扫码。|I don't know how to scan the code.|আমি কিউআর স্ক্যান করতে পারি না।
+3|我的账号登录不了。|I can't log into my account.|আমার অ্যাকাউন্টে লগইন হচ্ছে না।
+3|验证码没有收到。|I haven't received the verification code.|ভেরিফিকেশন কোড পাইনি।
+3|请给我一个好评。|Please give me a good review.|দয়া করে একটা ভালো রিভিউ দিন।
+3|我可以自己去取吗？|Can I pick it up myself?|আমি নিজে গিয়ে নিয়ে আসতে পারি?

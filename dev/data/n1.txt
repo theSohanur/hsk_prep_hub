@@ -1,0 +1,86 @@
+一些|some; a few|কিছু; কয়েকটা
+一半|half|অর্ধেক
+上学|to go to school|স্কুলে যাওয়া
+上课|to attend class; class begins|ক্লাস করা; ক্লাস শুরু হওয়া
+下班|to get off work|অফিস ছুটি হওয়া; কাজ শেষ করা
+下课|class is over|ক্লাস শেষ হওয়া
+不要|don't; not want|করো না; চাই না
+中学|middle school|মাধ্যমিক বিদ্যালয়
+中学生|middle school student|মাধ্যমিকের ছাত্র
+书店|bookstore|বইয়ের দোকান
+事|matter; thing|ব্যাপার; কাজ
+今年|this year|এ বছর
+他们|they (male/mixed)|তারা
+们|plural suffix for people|(বহুবচন) -রা
+你们|you (plural)|তোমরা
+你好|hello|হ্যালো; নমস্কার
+做饭|to cook|রান্না করা
+前|front; before|সামনে; আগে
+包子|steamed stuffed bun|বাওজি (ভাপে সেদ্ধ পুর ভরা রুটি)
+午饭|lunch|দুপুরের খাবার
+后|back; after|পেছনে; পরে
+听见|to hear|শুনতে পাওয়া
+哪个|which one|কোনটা
+哪些|which ones|কোনগুলো
+哪里|where|কোথায়
+唱|to sing|গাওয়া
+国|country|দেশ
+外边|outside|বাইরে
+大学|university|বিশ্ববিদ্যালয়
+大学生|university student|বিশ্ববিদ্যালয়ের ছাত্র
+天|day; sky|দিন; আকাশ
+女士|lady; Ms.|ভদ্রমহিলা
+女朋友|girlfriend|বান্ধবী (প্রেমিকা)
+她们|they (female)|তারা (মেয়েরা)
+好听|pleasant to hear|শুনতে ভালো
+好玩儿|fun; interesting|মজার
+好看|good-looking; nice to watch|দেখতে সুন্দর
+学|to learn|শেখা
+它们|they (things/animals)|সেগুলো
+家人|family members|পরিবারের লোকজন
+小学|primary school|প্রাথমিক বিদ্যালয়
+小学生|primary school pupil|প্রাথমিকের ছাত্র
+小朋友|kid; little friend|ছোট্ট বন্ধু; বাচ্চা
+店|shop; store|দোকান
+开车|to drive a car|গাড়ি চালানো
+早|early; good morning|সকাল সকাল; সুপ্রভাত
+早饭|breakfast|সকালের নাস্তা
+明年|next year|আগামী বছর
+星期天|Sunday|রবিবার
+星期日|Sunday|রবিবার
+晚|late|দেরি; রাত
+晚饭|dinner|রাতের খাবার
+有些|some|কিছু কিছু
+有点儿|a little; somewhat|একটু
+有的|some (of them)|কোনো কোনো
+歌|song|গান
+汉字|Chinese character|চীনা অক্ষর
+没事|it's nothing; no problem|কিছু না; সমস্যা নেই
+火车|train|ট্রেন
+电影院|cinema|সিনেমা হল
+电话|telephone; phone call|টেলিফোন; ফোন কল
+男朋友|boyfriend|প্রেমিক
+病|illness; sick|অসুখ; অসুস্থ
+白天|daytime|দিনের বেলা
+看病|to see a doctor|ডাক্তার দেখানো
+睡|to sleep|ঘুমানো
+第|ordinal prefix (No.)|-তম (ক্রমবাচক)
+见|to see; to meet|দেখা; সাক্ষাৎ করা
+请问|excuse me, may I ask|শুনুন, জানতে পারি
+读书|to read; to study|পড়াশোনা করা
+车|vehicle; car|গাড়ি
+边|side|দিক; পাশ
+这个|this one|এটা
+这些|these|এগুলো
+这儿|here|এখানে
+这边|this side; over here|এদিকে
+这里|here|এখানে
+那个|that one|ওটা
+那些|those|ওগুলো
+那儿|there|ওখানে
+那边|that side; over there|ওদিকে
+那里|there|ওখানে
+雨|rain|বৃষ্টি
+面条儿|noodles|নুডলস
+饭|meal; cooked rice|খাবার; ভাত
+饺子|dumplings|জিয়াওজি (ডাম্পলিং)

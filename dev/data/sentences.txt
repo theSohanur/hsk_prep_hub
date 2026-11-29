@@ -1,0 +1,136 @@
+1|你好，我叫王明。|Hello, my name is Wang Ming.|হ্যালো, আমার নাম ওয়াং মিং।
+1|你叫什么名字？|What is your name?|তোমার নাম কী?
+1|我是中国人。|I am Chinese.|আমি চীনা।
+1|他是我的老师。|He is my teacher.|উনি আমার শিক্ষক।
+1|你是学生吗？|Are you a student?|তুমি কি ছাত্র?
+1|我不是医生。|I am not a doctor.|আমি ডাক্তার নই।
+1|这是什么？|What is this?|এটা কী?
+1|那是我的书。|That is my book.|ওটা আমার বই।
+1|你家有几个人？|How many people are in your family?|তোমার পরিবারে কয়জন আছে?
+1|我家有四个人。|There are four people in my family.|আমার পরিবারে চারজন আছে।
+1|今天几号？|What is the date today?|আজ কত তারিখ?
+1|今天星期三。|Today is Wednesday.|আজ বুধবার।
+1|现在几点？|What time is it now?|এখন কয়টা বাজে?
+1|现在八点十分。|It is ten past eight now.|এখন আটটা বেজে দশ মিনিট।
+1|我喜欢喝茶。|I like to drink tea.|আমি চা খেতে পছন্দ করি।
+1|你想吃什么？|What do you want to eat?|তুমি কী খেতে চাও?
+1|我想吃米饭。|I want to eat rice.|আমি ভাত খেতে চাই।
+1|这个苹果多少钱？|How much is this apple?|এই আপেলটার দাম কত?
+1|三块钱。|Three yuan.|তিন ইউয়ান।
+1|我在学校学习汉语。|I study Chinese at school.|আমি স্কুলে চীনা ভাষা শিখি।
+1|你会说汉语吗？|Can you speak Chinese?|তুমি কি চীনা ভাষা বলতে পারো?
+1|我会说一点儿汉语。|I can speak a little Chinese.|আমি একটু চীনা ভাষা বলতে পারি।
+1|明天你去哪儿？|Where are you going tomorrow?|আগামীকাল তুমি কোথায় যাবে?
+1|我去商店买东西。|I am going to the shop to buy things.|আমি দোকানে জিনিস কিনতে যাচ্ছি।
+1|他坐出租车去医院。|He takes a taxi to the hospital.|সে ট্যাক্সিতে করে হাসপাতালে যায়।
+1|我女儿很漂亮。|My daughter is very pretty.|আমার মেয়ে খুব সুন্দর।
+1|今天天气很热。|The weather is very hot today.|আজ আবহাওয়া খুব গরম।
+1|昨天下雨了。|It rained yesterday.|গতকাল বৃষ্টি হয়েছিল।
+1|我们都是同学。|We are all classmates.|আমরা সবাই সহপাঠী।
+1|你在做什么呢？|What are you doing?|তুমি কী করছ?
+1|我在看电视。|I am watching TV.|আমি টিভি দেখছি।
+1|桌子上有一个杯子。|There is a cup on the table.|টেবিলের উপর একটা কাপ আছে।
+1|我的猫在椅子下面。|My cat is under the chair.|আমার বিড়াল চেয়ারের নিচে।
+1|很高兴认识你。|Nice to meet you.|তোমার সাথে পরিচিত হয়ে খুব খুশি হলাম।
+1|对不起！——没关系。|Sorry! — It doesn't matter.|দুঃখিত! — সমস্যা নেই।
+1|谢谢你！——不客气。|Thank you! — You're welcome.|ধন্যবাদ! — স্বাগতম।
+1|我爸爸在北京工作。|My dad works in Beijing.|আমার বাবা বেইজিংয়ে কাজ করেন।
+1|她八岁了。|She is eight years old.|ওর বয়স আট বছর।
+1|你什么时候回家？|When will you go home?|তুমি কখন বাড়ি ফিরবে?
+1|我下午三点回来。|I will come back at three in the afternoon.|আমি বিকেল তিনটায় ফিরব।
+1|你喜欢狗吗？|Do you like dogs?|তুমি কি কুকুর পছন্দ করো?
+1|我没有电脑。|I don't have a computer.|আমার কম্পিউটার নেই।
+1|请坐，请喝水。|Please sit down and have some water.|দয়া করে বসুন, পানি খান।
+1|他是谁？|Who is he?|উনি কে?
+1|你的朋友怎么样？|How is your friend?|তোমার বন্ধু কেমন আছে?
+1|我看见他了。|I saw him.|আমি তাকে দেখেছি।
+2|我每天早上六点起床。|I get up at six every morning.|আমি প্রতিদিন সকাল ছয়টায় ঘুম থেকে উঠি।
+2|他正在打篮球。|He is playing basketball right now.|সে এখন বাস্কেটবল খেলছে।
+2|我们一起去吃饭吧。|Let's go eat together.|চলো একসাথে খেতে যাই।
+2|这件衣服太贵了。|This piece of clothing is too expensive.|এই জামাটা খুব দামি।
+2|有没有便宜一点儿的？|Is there a cheaper one?|একটু সস্তা কিছু আছে?
+2|你为什么不高兴？|Why are you unhappy?|তুমি কেন খুশি নও?
+2|因为我生病了，所以没去上班。|Because I was sick, I didn't go to work.|অসুস্থ ছিলাম বলে অফিসে যাইনি।
+2|虽然很累，但是我很快乐。|Although I am tired, I am very happy.|যদিও ক্লান্ত, তবুও আমি খুব আনন্দিত।
+2|我家离公司很远。|My home is far from the company.|আমার বাসা কোম্পানি থেকে অনেক দূরে।
+2|火车站离这儿不远。|The train station is not far from here.|রেলস্টেশন এখান থেকে দূরে নয়।
+2|我比我弟弟高。|I am taller than my younger brother.|আমি আমার ছোট ভাইয়ের চেয়ে লম্বা।
+2|今天比昨天冷。|Today is colder than yesterday.|আজ গতকালের চেয়ে ঠান্ডা।
+2|你去过中国吗？|Have you ever been to China?|তুমি কি কখনো চীনে গেছ?
+2|我去过两次北京。|I have been to Beijing twice.|আমি দুইবার বেইজিং গেছি।
+2|他汉语说得很好。|He speaks Chinese very well.|সে খুব ভালো চীনা ভাষা বলে।
+2|她跑得非常快。|She runs very fast.|সে খুব দ্রুত দৌড়ায়।
+2|门开着，请进。|The door is open, please come in.|দরজা খোলা আছে, ভেতরে আসুন।
+2|别说话，孩子在睡觉。|Don't talk, the child is sleeping.|কথা বলো না, বাচ্চা ঘুমাচ্ছে।
+2|我已经吃完饭了。|I have already finished eating.|আমি ইতিমধ্যে খাওয়া শেষ করেছি।
+2|你可以帮助我吗？|Can you help me?|তুমি কি আমাকে সাহায্য করতে পারবে?
+2|请告诉我你的手机号。|Please tell me your phone number.|দয়া করে আমাকে তোমার মোবাইল নম্বর বলো।
+2|我觉得这个问题很难。|I think this question is very difficult.|আমার মনে হয় এই প্রশ্নটা খুব কঠিন।
+2|医生让我多休息。|The doctor told me to rest more.|ডাক্তার আমাকে বেশি বিশ্রাম নিতে বলেছেন।
+2|我希望明天是晴天。|I hope tomorrow will be sunny.|আশা করি আগামীকাল রোদ থাকবে।
+2|服务员，我要一杯咖啡。|Waiter, I want a cup of coffee.|ওয়েটার, আমার এক কাপ কফি চাই।
+2|我在等公共汽车。|I am waiting for the bus.|আমি বাসের জন্য অপেক্ষা করছি।
+2|从这儿往右边走就到了。|Walk to the right from here and you'll be there.|এখান থেকে ডান দিকে হাঁটলেই পৌঁছে যাবে।
+2|你的生日是几月几号？|What is the date of your birthday?|তোমার জন্মদিন কোন মাসের কত তারিখে?
+2|这是我送给你的生日礼物。|This is the birthday gift I'm giving you.|এটা তোমাকে দেওয়া আমার জন্মদিনের উপহার।
+2|妹妹喜欢唱歌和跳舞。|My younger sister likes singing and dancing.|ছোট বোন গান গাইতে আর নাচতে পছন্দ করে।
+2|我每天跑步一个小时。|I run for one hour every day.|আমি প্রতিদিন এক ঘণ্টা দৌড়াই।
+2|考试快要开始了。|The exam is about to start.|পরীক্ষা শিগগিরই শুরু হবে।
+2|这个字是什么意思？|What does this character mean?|এই অক্ষরটার অর্থ কী?
+2|我听懂了。|I understood (what I heard).|আমি শুনে বুঝেছি।
+2|你还要别的吗？|Do you want anything else?|তুমি কি আর কিছু চাও?
+2|我找到我的手表了。|I found my watch.|আমি আমার হাতঘড়ি খুঁজে পেয়েছি。
+2|外面下雪了，很冷。|It's snowing outside, it's very cold.|বাইরে তুষার পড়ছে, খুব ঠান্ডা।
+2|哥哥的房间很大。|My older brother's room is big.|বড় ভাইয়ের রুমটা অনেক বড়।
+2|她穿着一件红衣服。|She is wearing red clothes.|সে একটা লাল জামা পরে আছে।
+2|运动对身体很好。|Exercise is very good for the body.|ব্যায়াম শরীরের জন্য খুব ভালো।
+2|我们坐飞机去旅游。|We are traveling by plane.|আমরা বিমানে করে ভ্রমণে যাচ্ছি।
+2|这是我第一次来中国。|This is my first time coming to China.|এটা আমার প্রথমবার চীনে আসা।
+2|你慢一点儿说，好吗？|Could you speak a little slower?|একটু ধীরে বলবে, প্লিজ?
+3|我打算明年去中国留学。|I plan to study abroad in China next year.|আমি আগামী বছর চীনে পড়তে যাওয়ার পরিকল্পনা করছি।
+3|为了提高汉语水平，我每天都练习。|To improve my Chinese level, I practice every day.|চীনা ভাষার মান উন্নত করতে আমি প্রতিদিন অনুশীলন করি।
+3|如果明天下雨，我们就不去爬山了。|If it rains tomorrow, we won't go mountain climbing.|যদি কাল বৃষ্টি হয়, তাহলে আমরা পাহাড়ে যাব না।
+3|他不但会说汉语，而且会写汉字。|He can not only speak Chinese, but also write characters.|সে শুধু চীনা বলতেই পারে না, অক্ষরও লিখতে পারে।
+3|只有努力学习，才能考好。|Only by studying hard can you do well in the exam.|কেবল মন দিয়ে পড়লেই পরীক্ষা ভালো হবে।
+3|请把护照给我看一下。|Please let me have a look at your passport.|দয়া করে পাসপোর্টটা আমাকে একটু দেখান।
+3|我把作业做完了。|I have finished my homework.|আমি বাড়ির কাজ শেষ করেছি।
+3|我的自行车被朋友借走了。|My bicycle was borrowed by a friend.|আমার সাইকেলটা এক বন্ধু ধার নিয়ে গেছে।
+3|这个城市越来越漂亮了。|This city is getting more and more beautiful.|এই শহরটা দিন দিন আরও সুন্দর হচ্ছে।
+3|他一边吃饭，一边看手机。|He looks at his phone while eating.|সে খেতে খেতে মোবাইল দেখে।
+3|我是坐地铁来的。|I came by subway.|আমি মেট্রোতে করে এসেছি।
+3|除了数学，我还喜欢历史。|Besides math, I also like history.|গণিত ছাড়াও আমি ইতিহাস পছন্দ করি।
+3|我对中国文化很感兴趣。|I am very interested in Chinese culture.|চীনা সংস্কৃতির প্রতি আমার অনেক আগ্রহ।
+3|你应该多锻炼身体。|You should exercise more.|তোমার আরও বেশি ব্যায়াম করা উচিত।
+3|别担心，我会照顾自己。|Don't worry, I will take care of myself.|চিন্তা করো না, আমি নিজের যত্ন নেব।
+3|我忘记带伞了。|I forgot to bring an umbrella.|আমি ছাতা আনতে ভুলে গেছি।
+3|这家超市的水果很新鲜。|The fruit in this supermarket is very fresh.|এই সুপারমার্কেটের ফলগুলো খুব তাজা।
+3|银行就在图书馆旁边。|The bank is right next to the library.|ব্যাংকটা লাইব্রেরির ঠিক পাশেই।
+3|我可以用信用卡吗？|Can I use a credit card?|আমি কি ক্রেডিট কার্ড ব্যবহার করতে পারি?
+3|会议九点半开始，别迟到。|The meeting starts at 9:30, don't be late.|মিটিং সাড়ে নয়টায় শুরু, দেরি করো না।
+3|我头疼，还有点儿发烧。|I have a headache and a bit of a fever.|আমার মাথা ব্যথা, আর একটু জ্বরও আছে।
+3|经理同意我明天请假。|The manager agreed to let me take leave tomorrow.|ম্যানেজার আমাকে আগামীকাল ছুটি দিতে রাজি হয়েছেন।
+3|你喝茶还是喝咖啡？|Will you drink tea or coffee?|তুমি চা খাবে নাকি কফি?
+3|我已经习惯这里的天气了。|I am already used to the weather here.|আমি এখানকার আবহাওয়ায় অভ্যস্ত হয়ে গেছি।
+3|他终于找到了满意的工作。|He finally found a satisfying job.|অবশেষে সে মনের মতো একটা চাকরি পেয়েছে।
+3|这个问题很简单，我马上就能解决。|This problem is simple, I can solve it right away.|সমস্যাটা খুব সহজ, আমি এখনই সমাধান করতে পারব।
+3|电梯坏了，我们只能爬楼。|The elevator is broken, we can only take the stairs.|লিফট নষ্ট, আমাদের সিঁড়ি দিয়ে উঠতেই হবে।
+3|她比以前瘦多了。|She is much thinner than before.|সে আগের চেয়ে অনেক রোগা হয়েছে।
+3|我们班一共有三十个学生。|Our class has thirty students in total.|আমাদের ক্লাসে মোট ত্রিশজন শিক্ষার্থী।
+3|周末我一般在家打扫房间。|On weekends I usually clean my room at home.|সপ্তাহান্তে আমি সাধারণত বাসায় রুম পরিষ্কার করি।
+3|根据天气预报，明天会刮风。|According to the forecast, it will be windy tomorrow.|আবহাওয়ার পূর্বাভাস অনুযায়ী কাল বাতাস বইবে।
+3|你最近工作忙不忙？|Have you been busy with work recently?|ইদানীং কাজে ব্যস্ত নাকি?
+3|这里的环境又安静又干净。|The environment here is both quiet and clean.|এখানকার পরিবেশ শান্ত আর পরিষ্কার দুটোই।
+3|我相信你一定能成功。|I believe you will definitely succeed.|আমি বিশ্বাস করি তুমি অবশ্যই সফল হবে।
+3|飞机马上就要起飞了。|The plane is about to take off.|বিমান এখনই উড্ডয়ন করবে।
+3|请检查一下你的行李箱。|Please check your suitcase.|দয়া করে আপনার স্যুটকেসটা একটু চেক করুন।
+3|我给你发电子邮件了。|I sent you an email.|আমি তোমাকে ইমেইল পাঠিয়েছি।
+3|我们见面以后再决定吧。|Let's decide after we meet.|দেখা হওয়ার পর সিদ্ধান্ত নিই।
+3|他突然哭了起来。|He suddenly started crying.|সে হঠাৎ কাঁদতে শুরু করল।
+3|这儿附近有没有洗手间？|Is there a restroom near here?|এখানে কাছাকাছি কোনো ওয়াশরুম আছে?
+3|我的邻居很热情。|My neighbor is very warm and friendly.|আমার প্রতিবেশী খুব আন্তরিক।
+3|老师讲得很清楚。|The teacher explains very clearly.|শিক্ষক খুব স্পষ্টভাবে বোঝান।
+3|他高兴地说：“我考上了！”|He said happily: "I passed!"|সে খুশি হয়ে বলল: "আমি পাস করেছি!"
+3|先复习，然后再做练习。|Review first, then do the exercises.|আগে রিভিশন দাও, তারপর অনুশীলনী করো।
+3|我花了两个小时才写完。|It took me two hours to finish writing.|লিখে শেষ করতে আমার দুই ঘণ্টা লেগেছে।
+3|这个地方我好像来过。|I seem to have been to this place before.|মনে হচ্ছে আমি এই জায়গায় আগে এসেছি।
+3|他的成绩比我好得多。|His grades are much better than mine.|তার ফলাফল আমার চেয়ে অনেক ভালো।

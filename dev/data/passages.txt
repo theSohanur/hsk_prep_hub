@@ -1,0 +1,87 @@
+#1
+T: 我叫李月，我是学生。我家有三个人：爸爸、妈妈和我。爸爸是医生，妈妈是老师。我们都很喜欢猫。|My name is Li Yue, I'm a student. There are three people in my family: dad, mom and me. Dad is a doctor, mom is a teacher. We all like cats.|আমার নাম লি ইউয়ে, আমি ছাত্রী। আমার পরিবারে তিনজন: বাবা, মা আর আমি। বাবা ডাক্তার, মা শিক্ষক। আমরা সবাই বিড়াল পছন্দ করি।
+Q: 李月的妈妈做什么工作？|What does Li Yue's mom do?|লি ইউয়ের মা কী কাজ করেন?
++: 老师|teacher|শিক্ষক
+-: 医生|doctor|ডাক্তার
+-: 学生|student|ছাত্রী
+Q: 李月家有几个人？|How many people are in Li Yue's family?|লি ইউয়ের পরিবারে কতজন?
++: 三个|three|তিনজন
+-: 四个|four|চারজন
+-: 两个|two|দুইজন
+
+#1
+T: 今天是星期天，天气很好。上午我和朋友去商店买东西，中午我们在饭店吃饭。下午我在家看电视。|Today is Sunday and the weather is nice. In the morning my friend and I went shopping; at noon we ate at a restaurant. In the afternoon I watched TV at home.|আজ রবিবার, আবহাওয়া চমৎকার। সকালে আমি আর বন্ধু দোকানে কেনাকাটা করতে গেলাম, দুপুরে রেস্তোরাঁয় খেলাম। বিকেলে বাসায় টিভি দেখলাম।
+Q: 他们中午在哪儿吃饭？|Where did they eat at noon?|দুপুরে তারা কোথায় খেয়েছে?
++: 饭店|at a restaurant|রেস্তোরাঁয়
+-: 家里|at home|বাসায়
+-: 学校|at school|স্কুলে
+Q: 下午他做什么了？|What did he do in the afternoon?|বিকেলে সে কী করেছে?
++: 看电视|watched TV|টিভি দেখেছে
+-: 买东西|went shopping|কেনাকাটা করেছে
+-: 睡觉|slept|ঘুমিয়েছে
+
+#2
+T: 我每天早上六点半起床，然后去跑步。跑步以后，我洗澡、吃早饭。八点我坐公共汽车去公司。我们公司离我家不太远，坐车二十分钟就到了。|I get up at 6:30 every morning, then go running. After running I shower and eat breakfast. At eight I take the bus to the company. My company isn't far from home; twenty minutes by bus.|আমি প্রতিদিন সকাল সাড়ে ছয়টায় উঠি, তারপর দৌড়াতে যাই। দৌড়ের পর গোসল করে নাস্তা খাই। আটটায় বাসে অফিসে যাই। অফিস বাসা থেকে খুব দূরে না, বাসে বিশ মিনিট।
+Q: 他怎么去公司？|How does he get to the company?|সে কীভাবে অফিসে যায়?
++: 坐公共汽车|by bus|বাসে
+-: 走路|on foot|হেঁটে
+-: 坐出租车|by taxi|ট্যাক্সিতে
+Q: 他起床以后先做什么？|What does he do first after getting up?|ঘুম থেকে উঠে সে প্রথমে কী করে?
++: 跑步|goes running|দৌড়ায়
+-: 吃早饭|eats breakfast|নাস্তা খায়
+-: 洗澡|takes a shower|গোসল করে
+
+#2
+T: 我妹妹今年十六岁，她非常喜欢唱歌和跳舞。她唱歌唱得比我好多了。下个月是她的生日，我准备送给她一个新手机。|My younger sister is sixteen this year. She loves singing and dancing, and sings much better than me. Next month is her birthday; I plan to give her a new phone.|আমার ছোট বোনের এ বছর ষোলো বছর বয়স। সে গান গাইতে আর নাচতে খুব ভালোবাসে, আমার চেয়ে অনেক ভালো গায়। আগামী মাসে তার জন্মদিন; আমি তাকে একটা নতুন মোবাইল দেওয়ার কথা ভাবছি।
+Q: 妹妹多大了？|How old is the younger sister?|ছোট বোনের বয়স কত?
++: 十六岁|sixteen|ষোলো বছর
+-: 十岁|ten|দশ বছর
+-: 六岁|six|ছয় বছর
+Q: 他准备送妹妹什么？|What does he plan to give his sister?|সে বোনকে কী দিতে চায়?
++: 手机|a phone|মোবাইল
+-: 衣服|clothes|জামা
+-: 手表|a watch|হাতঘড়ি
+
+#3
+T: 我去年九月来中国留学。刚来的时候，我一点儿汉语也不会说，也不习惯这里的天气和饭菜。后来，我认识了很多中国朋友，他们经常帮助我。现在我不但能用汉语聊天，而且很喜欢吃中国菜了。|I came to China to study last September. When I first came, I couldn't speak any Chinese and wasn't used to the weather and food. Later I met many Chinese friends who often helped me. Now I can not only chat in Chinese, but I also really like Chinese food.|আমি গত সেপ্টেম্বরে চীনে পড়তে এসেছি। প্রথম যখন আসি, একটুও চীনা বলতে পারতাম না, এখানকার আবহাওয়া আর খাবারেও অভ্যস্ত ছিলাম না। পরে অনেক চীনা বন্ধুর সাথে পরিচয় হলো, তারা প্রায়ই আমাকে সাহায্য করত। এখন আমি শুধু চীনা ভাষায় গল্পই করতে পারি না, চীনা খাবারও খুব পছন্দ করি।
+Q: 他刚来中国的时候怎么样？|How was he when he first came to China?|প্রথম চীনে এসে তার অবস্থা কেমন ছিল?
++: 不会说汉语|couldn't speak Chinese|চীনা বলতে পারত না
+-: 汉语说得很好|spoke Chinese well|ভালো চীনা বলত
+-: 很喜欢中国菜|loved Chinese food|চীনা খাবার খুব পছন্দ করত
+Q: 谁经常帮助他？|Who often helped him?|কে প্রায়ই তাকে সাহায্য করত?
++: 中国朋友|Chinese friends|চীনা বন্ধুরা
+-: 老师|teachers|শিক্ষকরা
+-: 邻居|neighbors|প্রতিবেশীরা
+
+#3
+T: 很多人觉得只有去健身房才能锻炼身体，其实不是这样。每天走路上班、爬楼梯、周末去公园骑自行车，这些都是很好的运动。最重要的是每天坚持，不要今天练三个小时，然后一个星期都不动。|Many people think only going to the gym counts as exercise, but that's not true. Walking to work every day, taking the stairs, cycling in the park on weekends—these are all good exercise. Most important is keeping it up daily, not three hours today and then nothing for a week.|অনেকে মনে করে জিমে গেলেই কেবল ব্যায়াম হয়, আসলে তা নয়। প্রতিদিন হেঁটে অফিসে যাওয়া, সিঁড়ি দিয়ে ওঠা, সপ্তাহান্তে পার্কে সাইকেল চালানো—এগুলো সবই ভালো ব্যায়াম। সবচেয়ে গুরুত্বপূর্ণ হলো প্রতিদিন চালিয়ে যাওয়া, আজ তিন ঘণ্টা করে তারপর এক সপ্তাহ কিছু না করা নয়।
+Q: 这段话主要想告诉我们什么？|What is this passage mainly telling us?|এই অনুচ্ছেদ মূলত কী বলতে চায়?
++: 每天坚持运动最重要|daily exercise is what matters most|প্রতিদিন ব্যায়াম চালিয়ে যাওয়াই সবচেয়ে জরুরি
+-: 一定要去健身房|you must go to the gym|অবশ্যই জিমে যেতে হবে
+-: 每天要练三个小时|train three hours a day|প্রতিদিন তিন ঘণ্টা ব্যায়াম করতে হবে
+Q: 下面哪个不是文中说的运动？|Which is NOT mentioned as exercise?|কোনটি অনুচ্ছেদে বলা ব্যায়াম নয়?
++: 游泳|swimming|সাঁতার
+-: 爬楼梯|taking the stairs|সিঁড়ি দিয়ে ওঠা
+-: 骑自行车|cycling|সাইকেল চালানো
+
+#3
+T: 上个周末，我和同事一起去爬山。我们早上七点就出发了，因为山上的风景非常漂亮，我们拍了很多照片。可是下山的时候突然下起了大雨，我们都没带伞，衣服全湿了。第二天，我就感冒了。|Last weekend I went hiking with colleagues. We set off at 7 a.m. The mountain scenery was beautiful and we took lots of photos. But on the way down it suddenly started pouring, nobody had an umbrella, and our clothes were soaked. The next day I caught a cold.|গত সপ্তাহান্তে সহকর্মীদের সাথে পাহাড়ে গিয়েছিলাম। সকাল সাতটায় রওনা দিই। পাহাড়ের দৃশ্য খুব সুন্দর ছিল, অনেক ছবি তুলেছি। কিন্তু নামার সময় হঠাৎ জোরে বৃষ্টি শুরু হলো, কারও কাছে ছাতা ছিল না, জামাকাপড় পুরো ভিজে গেল। পরদিন আমার সর্দি লাগল।
+Q: 他为什么感冒了？|Why did he catch a cold?|তার সর্দি লাগল কেন?
++: 被雨淋湿了|he got soaked in the rain|বৃষ্টিতে ভিজে গিয়েছিল
+-: 山上太冷了|it was too cold on the mountain|পাহাড়ে খুব ঠান্ডা ছিল
+-: 起得太早了|he got up too early|খুব ভোরে উঠেছিল
+Q: 他和谁去爬山的？|Who did he go hiking with?|সে কার সাথে পাহাড়ে গিয়েছিল?
++: 同事|colleagues|সহকর্মীরা
+-: 家人|family|পরিবার
+-: 同学|classmates|সহপাঠীরা
+
+#3
+T: 欢迎大家来参加今天的会议。会议一共有三个部分：第一，经理介绍公司今年的情况；第二，大家讨论明年的计划；最后，我们一起吃晚饭。请大家把手机关了，谢谢！|Welcome to today's meeting. It has three parts: first, the manager presents the company's situation this year; second, everyone discusses next year's plan; finally, we have dinner together. Please turn off your phones, thank you!|আজকের মিটিংয়ে সবাইকে স্বাগতম। মিটিংয়ের মোট তিনটি অংশ: প্রথমে ম্যানেজার এ বছরের কোম্পানির অবস্থা জানাবেন; দ্বিতীয়ত, সবাই আগামী বছরের পরিকল্পনা নিয়ে আলোচনা করবে; শেষে একসাথে রাতের খাবার। দয়া করে সবাই মোবাইল বন্ধ রাখুন, ধন্যবাদ!
+Q: 会议的第二部分是什么？|What is the second part of the meeting?|মিটিংয়ের দ্বিতীয় অংশ কী?
++: 讨论明年的计划|discuss next year's plan|আগামী বছরের পরিকল্পনা নিয়ে আলোচনা
+-: 经理介绍情况|the manager's presentation|ম্যানেজারের উপস্থাপনা
+-: 一起吃晚饭|dinner together|একসাথে রাতের খাবার
+Q: 说话人让大家做什么？|What does the speaker ask everyone to do?|বক্তা সবাইকে কী করতে বললেন?
++: 关手机|turn off phones|মোবাইল বন্ধ করতে
+-: 早点儿来|come early|একটু আগে আসতে
+-: 做准备|prepare|প্রস্তুতি নিতে

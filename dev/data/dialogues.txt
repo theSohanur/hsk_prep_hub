@@ -1,0 +1,215 @@
+#1
+A: 你好！你是新来的同学吗？|Hello! Are you the new classmate?|হ্যালো! তুমি কি নতুন সহপাঠী?
+B: 是的，我叫大卫，我是美国人。|Yes, my name is David, I'm American.|হ্যাঁ, আমার নাম ডেভিড, আমি আমেরিকান।
+Q: 大卫是哪国人？|Which country is David from?|ডেভিড কোন দেশের মানুষ?
++: 美国人|American|আমেরিকান
+-: 中国人|Chinese|চীনা
+-: 日本人|Japanese|জাপানি
+
+#1
+A: 你明天几点来？|What time are you coming tomorrow?|তুমি কাল কয়টায় আসবে?
+B: 上午十点，我十点到你家。|10 a.m., I'll get to your home at ten.|সকাল দশটায়, দশটায় তোমার বাসায় পৌঁছাব।
+Q: 他明天什么时候来？|When will he come tomorrow?|সে কাল কখন আসবে?
++: 上午十点|10 in the morning|সকাল দশটা
+-: 下午十点|10 in the evening|রাত দশটা
+-: 中午十二点|12 noon|দুপুর বারোটা
+
+#1
+A: 这个杯子多少钱？|How much is this cup?|এই কাপটার দাম কত?
+B: 二十五块。|Twenty-five yuan.|পঁচিশ ইউয়ান।
+Q: 杯子多少钱？|How much is the cup?|কাপের দাম কত?
++: 25块|25 yuan|২৫ ইউয়ান
+-: 52块|52 yuan|৫২ ইউয়ান
+-: 15块|15 yuan|১৫ ইউয়ান
+
+#1
+A: 你女儿在哪儿工作？|Where does your daughter work?|তোমার মেয়ে কোথায় কাজ করে?
+B: 她在医院工作，她是医生。|She works in a hospital, she is a doctor.|সে হাসপাতালে কাজ করে, সে ডাক্তার।
+Q: 女儿做什么工作？|What does the daughter do?|মেয়েটি কী কাজ করে?
++: 医生|doctor|ডাক্তার
+-: 老师|teacher|শিক্ষক
+-: 学生|student|ছাত্রী
+
+#1
+A: 你喜欢喝什么？茶还是水？|What do you like to drink? Tea or water?|তুমি কী খেতে পছন্দ করো? চা নাকি পানি?
+B: 我不喜欢喝茶，请给我一杯水。|I don't like tea, please give me a glass of water.|আমি চা পছন্দ করি না, আমাকে এক গ্লাস পানি দিন।
+Q: 他想喝什么？|What does he want to drink?|সে কী খেতে চায়?
++: 水|water|পানি
+-: 茶|tea|চা
+-: 咖啡|coffee|কফি
+
+#1
+A: 昨天的天气怎么样？|How was the weather yesterday?|গতকাল আবহাওয়া কেমন ছিল?
+B: 昨天下雨了，很冷。|It rained yesterday, it was cold.|গতকাল বৃষ্টি হয়েছিল, খুব ঠান্ডা ছিল।
+Q: 昨天天气怎么样？|How was the weather yesterday?|গতকাল আবহাওয়া কেমন ছিল?
++: 下雨，冷|rainy and cold|বৃষ্টি, ঠান্ডা
+-: 很热|very hot|খুব গরম
+-: 天气很好|very nice weather|চমৎকার আবহাওয়া
+
+#2
+A: 你怎么还没起床？已经八点了。|Why aren't you up yet? It's already eight.|এখনো ওঠোনি কেন? আটটা বেজে গেছে।
+B: 今天是星期六，我不上班。|Today is Saturday, I'm not working.|আজ শনিবার, আমার অফিস নেই।
+Q: 今天是星期几？|What day is today?|আজ কী বার?
++: 星期六|Saturday|শনিবার
+-: 星期一|Monday|সোমবার
+-: 星期天|Sunday|রবিবার
+
+#2
+A: 你的手机是新的吧？多少钱买的？|Your phone is new, right? How much was it?|তোমার মোবাইলটা নতুন, তাই না? কত দিয়ে কিনলে?
+B: 是我哥哥送给我的生日礼物。|It's a birthday gift from my older brother.|এটা আমার বড় ভাইয়ের দেওয়া জন্মদিনের উপহার।
+Q: 手机是谁送的？|Who gave the phone?|মোবাইলটা কে দিয়েছে?
++: 哥哥|older brother|বড় ভাই
+-: 妹妹|younger sister|ছোট বোন
+-: 爸爸|dad|বাবা
+
+#2
+A: 去机场怎么走？坐公共汽车还是出租车？|How do I get to the airport? Bus or taxi?|বিমানবন্দরে কীভাবে যাব? বাসে নাকি ট্যাক্সিতে?
+B: 坐出租车吧，快一点儿，公共汽车太慢了。|Take a taxi, it's faster; the bus is too slow.|ট্যাক্সিতে যাও, একটু দ্রুত হবে; বাস খুব ধীর।
+Q: 男的建议怎么去机场？|How does the man suggest going to the airport?|পুরুষটি বিমানবন্দরে কীভাবে যেতে বলল?
++: 坐出租车|by taxi|ট্যাক্সিতে
+-: 坐公共汽车|by bus|বাসে
+-: 走路|on foot|হেঁটে
+
+#2
+A: 你每天几点到公司？|What time do you get to the company every day?|তুমি প্রতিদিন কয়টায় অফিসে পৌঁছাও?
+B: 我家离公司很近，走路十分钟，所以我八点五十到。|My home is near, ten minutes on foot, so I arrive at 8:50.|আমার বাসা কাছে, হেঁটে দশ মিনিট, তাই আটটা পঞ্চাশে পৌঁছাই।
+Q: 他从家到公司要多长时间？|How long does it take him from home to the company?|বাসা থেকে অফিসে যেতে তার কত সময় লাগে?
++: 十分钟|ten minutes|দশ মিনিট
+-: 五十分钟|fifty minutes|পঞ্চাশ মিনিট
+-: 一个小时|one hour|এক ঘণ্টা
+
+#2
+A: 你身体怎么样？好点儿了吗？|How are you feeling? Any better?|শরীর কেমন? একটু ভালো লাগছে?
+B: 好多了，医生说再休息两天就可以上课了。|Much better; the doctor says after two more days of rest I can go to class.|অনেক ভালো, ডাক্তার বলেছেন আর দুই দিন বিশ্রাম নিলেই ক্লাসে যেতে পারব।
+Q: 他还要休息几天？|How many more days does he need to rest?|তাকে আর কয় দিন বিশ্রাম নিতে হবে?
++: 两天|two days|দুই দিন
+-: 一天|one day|এক দিন
+-: 一个星期|one week|এক সপ্তাহ
+
+#2
+A: 这件衣服你穿着很漂亮，买吧！|This looks pretty on you, buy it!|এই জামাটায় তোমাকে খুব সুন্দর লাগছে, কিনে ফেলো!
+B: 可是太贵了，有没有便宜一点儿的？|But it's too expensive, is there a cheaper one?|কিন্তু খুব দামি, একটু সস্তা কিছু আছে?
+Q: 女的觉得衣服怎么样？|What does the woman think of the clothes?|মহিলাটির কাছে জামাটা কেমন মনে হলো?
++: 太贵了|too expensive|খুব দামি
+-: 不漂亮|not pretty|সুন্দর না
+-: 太小了|too small|খুব ছোট
+
+#2
+A: 你们学校有多少学生？|How many students does your school have?|তোমাদের স্কুলে কতজন ছাত্র?
+B: 三千多个，比去年多了五百个。|Over three thousand, five hundred more than last year.|তিন হাজারের বেশি, গত বছরের চেয়ে পাঁচশো বেশি।
+Q: 去年学校大概有多少学生？|About how many students did the school have last year?|গত বছর স্কুলে মোটামুটি কতজন ছাত্র ছিল?
++: 两千五百多|over 2,500|আড়াই হাজারের বেশি
+-: 三千五百多|over 3,500|সাড়ে তিন হাজারের বেশি
+-: 五百多|over 500|পাঁচশোর বেশি
+
+#3
+A: 小王，你的汉语说得越来越好了！|Xiao Wang, your Chinese is getting better and better!|শিয়াও ওয়াং, তোমার চীনা ভাষা দিন দিন ভালো হচ্ছে!
+B: 谢谢！我每天都跟中国朋友聊天，还看中国电影。|Thanks! I chat with Chinese friends every day and watch Chinese movies.|ধন্যবাদ! আমি প্রতিদিন চীনা বন্ধুদের সাথে গল্প করি, চীনা সিনেমাও দেখি।
+Q: 小王是怎么提高汉语水平的？|How did Xiao Wang improve his Chinese?|শিয়াও ওয়াং কীভাবে চীনা ভাষার মান বাড়িয়েছে?
++: 和中国朋友聊天|chatting with Chinese friends|চীনা বন্ধুদের সাথে গল্প করে
+-: 上汉语课|taking Chinese classes|চীনা ভাষার ক্লাস করে
+-: 去中国旅游|traveling to China|চীনে ভ্রমণ করে
+
+#3
+A: 会议几点开始？我怕迟到。|What time does the meeting start? I'm afraid of being late.|মিটিং কয়টায় শুরু? দেরি হওয়ার ভয় পাচ্ছি।
+B: 两点半，现在才一点四十，别着急。|At 2:30; it's only 1:40 now, don't worry.|আড়াইটায়; এখন মাত্র একটা চল্লিশ, তাড়াহুড়ো কোরো না।
+Q: 离会议开始还有多长时间？|How much time is left before the meeting?|মিটিং শুরু হতে আর কত সময় বাকি?
++: 五十分钟|fifty minutes|পঞ্চাশ মিনিট
+-: 半个小时|half an hour|আধা ঘণ্টা
+-: 一个小时|one hour|এক ঘণ্টা
+
+#3
+A: 我的护照找不到了，怎么办？|I can't find my passport, what should I do?|আমার পাসপোর্ট খুঁজে পাচ্ছি না, কী করব?
+B: 别着急，你是不是把它放在行李箱里了？|Don't panic, did you put it in your suitcase?|চিন্তা কোরো না, তুমি কি ওটা স্যুটকেসে রেখেছ?
+Q: 女的找不到什么？|What can't the woman find?|মহিলাটি কী খুঁজে পাচ্ছে না?
++: 护照|passport|পাসপোর্ট
+-: 行李箱|suitcase|স্যুটকেস
+-: 信用卡|credit card|ক্রেডিট কার্ড
+
+#3
+A: 周末你打算做什么？|What do you plan to do this weekend?|সপ্তাহান্তে তুমি কী করার পরিকল্পনা করছ?
+B: 如果天气好，我就去爬山；如果下雨，我就在家复习。|If the weather is good I'll go hiking; if it rains, I'll study at home.|আবহাওয়া ভালো হলে পাহাড়ে যাব; বৃষ্টি হলে বাসায় রিভিশন দেব।
+Q: 下雨的话，他会做什么？|What will he do if it rains?|বৃষ্টি হলে সে কী করবে?
++: 在家复习|study at home|বাসায় রিভিশন দেবে
+-: 去爬山|go hiking|পাহাড়ে যাবে
+-: 去看电影|go to a movie|সিনেমা দেখতে যাবে
+
+#3
+A: 这个房间又干净又安静，你满意吗？|This room is clean and quiet, are you satisfied?|এই রুমটা পরিষ্কার আর শান্ত, তুমি সন্তুষ্ট?
+B: 很满意，就是离地铁站有点儿远。|Very satisfied, it's just a bit far from the subway station.|খুব সন্তুষ্ট, শুধু মেট্রো স্টেশন থেকে একটু দূরে।
+Q: 男的觉得房间有什么问题？|What problem does the man find with the room?|পুরুষটি রুমে কী সমস্যা দেখল?
++: 离地铁站远|far from the subway|মেট্রো স্টেশন থেকে দূরে
+-: 不干净|not clean|পরিষ্কার না
+-: 太吵了|too noisy|খুব কোলাহল
+
+#3
+A: 你的电子邮件我收到了，可是没看见照片。|I got your email, but didn't see the photos.|তোমার ইমেইল পেয়েছি, কিন্তু ছবিগুলো দেখলাম না।
+B: 对不起，我忘记放了，我马上再发一次。|Sorry, I forgot to attach them; I'll send it again right away.|দুঃখিত, দিতে ভুলে গেছি; এখনই আবার পাঠাচ্ছি।
+Q: 男的接下来要做什么？|What will the man do next?|পুরুষটি এরপর কী করবে?
++: 再发一次邮件|send the email again|আবার ইমেইল পাঠাবে
+-: 去拍照片|go take photos|ছবি তুলতে যাবে
+-: 打电话|make a phone call|ফোন করবে
+
+#3
+A: 你感冒了？要不要去医院检查一下？|You have a cold? Do you want to get checked at the hospital?|তোমার সর্দি লেগেছে? হাসপাতালে একটু চেক করাবে?
+B: 不用，就是有点儿头疼，喝点儿热水，睡一觉就好了。|No need, just a bit of a headache; some hot water and a sleep will fix it.|দরকার নেই, শুধু একটু মাথা ব্যথা; একটু গরম পানি খেয়ে ঘুমালেই ঠিক হয়ে যাবে।
+Q: 男的打算怎么做？|What does the man plan to do?|পুরুষটি কী করার পরিকল্পনা করছে?
++: 喝热水，睡觉|drink hot water and sleep|গরম পানি খেয়ে ঘুমাবে
+-: 去医院|go to the hospital|হাসপাতালে যাবে
+-: 吃药|take medicine|ওষুধ খাবে
+
+#3
+A: 你是怎么来的？坐地铁还是骑自行车？|How did you come? By subway or bike?|তুমি কীভাবে এলে? মেট্রোতে নাকি সাইকেলে?
+B: 我是坐公共汽车来的，地铁站太远了。|I came by bus; the subway station is too far.|আমি বাসে এসেছি; মেট্রো স্টেশন অনেক দূরে।
+Q: 女的是怎么来的？|How did the woman come?|মহিলাটি কীভাবে এসেছে?
++: 坐公共汽车|by bus|বাসে
+-: 坐地铁|by subway|মেট্রোতে
+-: 骑自行车|by bike|সাইকেলে
+
+#3
+A: 除了汉语，你还会说什么语言？|Besides Chinese, what other languages can you speak?|চীনা ছাড়া তুমি আর কোন ভাষা বলতে পারো?
+B: 我会说英语和孟加拉语，孟加拉语是我的母语。|I speak English and Bengali; Bengali is my mother tongue.|আমি ইংরেজি আর বাংলা বলতে পারি; বাংলা আমার মাতৃভাষা।
+Q: 男的的母语是什么？|What is the man's mother tongue?|পুরুষটির মাতৃভাষা কী?
++: 孟加拉语|Bengali|বাংলা
+-: 英语|English|ইংরেজি
+-: 汉语|Chinese|চীনা
+
+#3
+A: 经理，明天我想请一天假，我要去银行办信用卡。|Manager, I'd like a day off tomorrow; I need to go to the bank for a credit card.|ম্যানেজার, কাল আমি এক দিনের ছুটি চাই; ক্রেডিট কার্ডের জন্য ব্যাংকে যেতে হবে।
+B: 可以，但是下午的会议你一定要参加。|OK, but you must attend the afternoon meeting.|ঠিক আছে, কিন্তু বিকেলের মিটিংয়ে তোমাকে অবশ্যই থাকতে হবে।
+Q: 女的为什么要请假？|Why does the woman want leave?|মহিলাটি কেন ছুটি চাইছে?
++: 去银行|to go to the bank|ব্যাংকে যেতে
+-: 生病了|she's sick|অসুস্থ
+-: 去机场|to go to the airport|বিমানবন্দরে যেতে
+
+#3
+A: 你看，那个穿红裙子的女孩儿是谁？|Look, who is that girl in the red skirt?|দেখো, লাল স্কার্ট পরা মেয়েটা কে?
+B: 她是我们的新同事，刚从北京来。|She's our new colleague, just came from Beijing.|ও আমাদের নতুন সহকর্মী, সবে বেইজিং থেকে এসেছে।
+Q: 穿红裙子的女孩儿是谁？|Who is the girl in the red skirt?|লাল স্কার্ট পরা মেয়েটি কে?
++: 新同事|a new colleague|নতুন সহকর্মী
+-: 他的妹妹|his younger sister|তার ছোট বোন
+-: 他的老师|his teacher|তার শিক্ষক
+
+#3
+A: 冰箱里还有什么吃的？我饿了。|What food is left in the fridge? I'm hungry.|ফ্রিজে আর কী খাবার আছে? আমার ক্ষুধা লেগেছে।
+B: 只有两个鸡蛋和一些面包，我们去超市买点儿吧。|Only two eggs and some bread; let's go buy some at the supermarket.|শুধু দুটো ডিম আর কিছু পাউরুটি; চলো সুপারমার্কেট থেকে কিছু কিনে আনি।
+Q: 冰箱里有什么？|What's in the fridge?|ফ্রিজে কী আছে?
++: 鸡蛋和面包|eggs and bread|ডিম আর পাউরুটি
+-: 水果和牛奶|fruit and milk|ফল আর দুধ
+-: 什么也没有|nothing at all|কিছুই নেই
+
+#3
+A: 这次考试你考得怎么样？|How did you do on this exam?|এবারের পরীক্ষা কেমন দিলে?
+B: 比上次好多了，因为这次我复习得很认真。|Much better than last time, because I reviewed carefully this time.|আগের বারের চেয়ে অনেক ভালো, কারণ এবার মন দিয়ে রিভিশন দিয়েছি।
+Q: 这次为什么考得好？|Why did he do well this time?|এবার কেন ভালো হলো?
++: 认真复习了|he reviewed carefully|মন দিয়ে রিভিশন দিয়েছে
+-: 题很简单|the questions were easy|প্রশ্ন সহজ ছিল
+-: 老师帮助他|the teacher helped him|শিক্ষক সাহায্য করেছেন
+
+#3
+A: 请问，附近有银行吗？|Excuse me, is there a bank nearby?|শুনুন, কাছাকাছি কোনো ব্যাংক আছে?
+B: 有，一直往前走，在第二个路口往左，银行就在超市旁边。|Yes, go straight, turn left at the second intersection; the bank is next to the supermarket.|আছে, সোজা যান, দ্বিতীয় মোড়ে বামে ঘুরুন; ব্যাংকটা সুপারমার্কেটের পাশে।
+Q: 银行在哪儿？|Where is the bank?|ব্যাংক কোথায়?
++: 超市旁边|next to the supermarket|সুপারমার্কেটের পাশে
+-: 图书馆旁边|next to the library|লাইব্রেরির পাশে
+-: 第一个路口|at the first intersection|প্রথম মোড়ে

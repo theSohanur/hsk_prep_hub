@@ -1,0 +1,137 @@
+## 医院|হাসপাতাল ও ওষুধ|hospital
+1|我不舒服，想去医院。|I don't feel well, I want to go to the hospital.|আমার শরীর ভালো না, হাসপাতালে যেতে চাই।
+1|我想挂号。|I'd like to register.|আমি রেজিস্ট্রেশন করতে চাই।
+1|我发烧了，还咳嗽。|I have a fever and a cough.|আমার জ্বর, কাশিও আছে।
+1|我这儿疼。|It hurts here.|আমার এখানে ব্যথা।
+1|我头疼。|I have a headache.|আমার মাথা ব্যথা।
+1|我肚子疼。|I have a stomachache.|আমার পেট ব্যথা।
+1|这个药一天吃几次？|How many times a day do I take this medicine?|এই ওষুধ দিনে কয়বার খাব?
+1|请帮我叫救护车。|Please call an ambulance for me.|দয়া করে আমার জন্য অ্যাম্বুলেন্স ডাকুন।
+2|我想看内科。|I'd like to see internal medicine.|আমি মেডিসিন বিভাগে দেখাতে চাই।
+2|我嗓子很疼。|My throat hurts a lot.|আমার গলা খুব ব্যথা করছে।
+2|我拉肚子了。|I have diarrhea.|আমার পাতলা পায়খানা হচ্ছে।
+2|我感冒了。|I've caught a cold.|আমার ঠান্ডা লেগেছে।
+2|我对青霉素过敏。|I'm allergic to penicillin.|আমার পেনিসিলিনে অ্যালার্জি আছে।
+2|饭前吃还是饭后吃？|Take it before or after meals?|খাবারের আগে খাব নাকি পরে?
+2|需要住院吗？|Do I need to be hospitalized?|ভর্তি হতে হবে কি?
+2|我需要打针吗？|Do I need an injection?|আমাকে কি ইনজেকশন নিতে হবে?
+3|我已经不舒服两天了。|I've been feeling unwell for two days.|আমি দুদিন ধরে অসুস্থ বোধ করছি।
+3|我的腿受伤了。|My leg is injured.|আমার পা চোট পেয়েছে।
+3|我晚上睡不着。|I can't sleep at night.|আমি রাতে ঘুমাতে পারি না।
+3|我吃不下饭。|I have no appetite.|আমার খেতে ইচ্ছে করে না।
+3|我浑身没力气。|My whole body feels weak.|আমার সারা শরীরে শক্তি নেই।
+3|我有点儿恶心。|I feel a bit nauseous.|আমার একটু বমি বমি লাগছে।
+3|我需要做检查吗？|Do I need any tests?|আমাকে কি পরীক্ষা করাতে হবে?
+3|化验结果什么时候出来？|When will the test results be out?|পরীক্ষার ফল কবে আসবে?
+3|药店在哪儿？|Where is the pharmacy?|ওষুধের দোকান কোথায়?
+3|请给我开一些药。|Please prescribe me some medicine.|দয়া করে আমাকে কিছু ওষুধ লিখে দিন।
+3|这个药有副作用吗？|Does this medicine have side effects?|এই ওষুধের কি পার্শ্বপ্রতিক্রিয়া আছে?
+3|我需要休息几天？|How many days do I need to rest?|আমাকে কয়দিন বিশ্রাম নিতে হবে?
+3|我可以吃辣的吗？|Can I eat spicy food?|আমি কি ঝাল খেতে পারি?
+3|请给我开一张病假条。|Please write me a sick note.|দয়া করে আমাকে একটা অসুস্থতার সনদ দিন।
+3|我的学校有医疗保险。|My school has medical insurance.|আমার স্কুলে চিকিৎসা বিমা আছে।
+3|医院可以刷医保卡吗？|Can I use my insurance card at the hospital?|হাসপাতালে কি বিমা কার্ড চলবে?
+3|我想去看牙医。|I'd like to see a dentist.|আমি দাঁতের ডাক্তার দেখাতে চাই।
+3|医生，谢谢您。|Thank you, doctor.|ডাক্তার সাহেব, ধন্যবাদ।
+## 银行手机|ব্যাংক ও সিম|bank
+1|我想办一张银行卡。|I'd like to open a bank card.|আমি একটা ব্যাংক কার্ড করতে চাই।
+1|需要带护照吗？|Do I need to bring my passport?|পাসপোর্ট আনতে হবে?
+1|我想换钱。|I want to exchange money.|আমি টাকা ভাঙাতে চাই।
+1|我想买一张手机卡。|I want to buy a SIM card.|আমি একটা সিম কার্ড কিনতে চাই।
+1|这里有无线网吗？|Is there Wi-Fi here?|এখানে ওয়াইফাই আছে?
+1|无线网密码是多少？|What's the Wi-Fi password?|ওয়াইফাইয়ের পাসওয়ার্ড কত?
+1|我的手机没电了。|My phone is out of battery.|আমার ফোনে চার্জ নেই।
+1|我要充话费。|I want to top up my phone credit.|আমি ফোনে রিচার্জ করতে চাই।
+2|我想开一个银行账户。|I'd like to open a bank account.|আমি একটা ব্যাংক অ্যাকাউন্ট খুলতে চাই।
+2|开户需要什么材料？|What documents do I need to open an account?|অ্যাকাউন্ট খুলতে কী কাগজ লাগে?
+2|我想取钱。|I want to withdraw money.|আমি টাকা তুলতে চাই।
+2|我想存钱。|I want to deposit money.|আমি টাকা জমা দিতে চাই।
+2|我的银行卡被吞了。|The machine swallowed my bank card.|মেশিন আমার ব্যাংক কার্ড গিলে ফেলেছে।
+2|我忘记密码了。|I forgot my password.|আমি পাসওয়ার্ড ভুলে গেছি।
+2|今天的汇率是多少？|What's today's exchange rate?|আজকের বিনিময় হার কত?
+2|可以绑定微信吗？|Can it be linked to WeChat?|উইচ্যাটের সাথে যুক্ত করা যাবে?
+3|我想给国外汇款。|I want to send money abroad.|আমি বিদেশে টাকা পাঠাতে চাই।
+3|手续费是多少？|What's the handling fee?|হ্যান্ডলিং ফি কত?
+3|钱什么时候能到账？|When will the money arrive?|টাকা কবে পৌঁছাবে?
+3|我想看一下账户余额。|I'd like to check my account balance.|আমি অ্যাকাউন্টের ব্যালেন্স দেখতে চাই।
+3|我想打印银行流水。|I'd like to print my bank statement.|আমি ব্যাংক স্টেটমেন্ট প্রিন্ট করতে চাই।
+3|我的卡不能用了。|My card doesn't work anymore.|আমার কার্ড আর কাজ করছে না।
+3|我要办理挂失。|I'd like to report my card lost.|আমি কার্ড হারানোর রিপোর্ট করতে চাই।
+3|这个套餐一个月多少钱？|How much is this plan per month?|এই প্যাকেজ মাসে কত?
+3|流量用完了怎么办？|What if I use up my data?|ডেটা শেষ হয়ে গেলে কী করব?
+3|我想办一个有国际长途的套餐。|I'd like a plan with international calls.|আমি আন্তর্জাতিক কলসহ একটা প্যাকেজ চাই।
+3|我的手机号码停机了。|My phone number has been suspended.|আমার ফোন নম্বর বন্ধ হয়ে গেছে।
+3|我需要实名认证。|I need to complete real-name verification.|আমাকে আসল নাম দিয়ে যাচাই করাতে হবে।
+3|请帮我绑定银行卡。|Please help me link my bank card.|দয়া করে আমার ব্যাংক কার্ড যুক্ত করে দিন।
+3|二维码怎么付款？|How do I pay with the QR code?|কিউআর কোড দিয়ে কীভাবে টাকা দেব?
+3|我想下载微信。|I'd like to download WeChat.|আমি উইচ্যাট ডাউনলোড করতে চাই।
+3|麻烦您帮我看看手机。|Could you please take a look at my phone?|একটু কষ্ট করে আমার ফোনটা দেখে দেবেন?
+3|手机屏幕碎了，可以修吗？|The phone screen is cracked, can it be fixed?|ফোনের স্ক্রিন ভেঙে গেছে, ঠিক করা যাবে?
+## 签证居留|ভিসা ও রেসিডেন্স পারমিট|visa
+1|我的签证快到期了。|My visa is about to expire.|আমার ভিসার মেয়াদ প্রায় শেষ।
+1|我想延长签证。|I'd like to extend my visa.|আমি ভিসা বাড়াতে চাই।
+1|这是我的护照。|This is my passport.|এটা আমার পাসপোর্ট।
+1|我是留学生。|I'm an international student.|আমি একজন বিদেশি শিক্ষার্থী।
+1|需要什么材料？|What documents are needed?|কী কী কাগজ লাগবে?
+1|办这个手续要多长时间？|How long does this procedure take?|এই কাজ শেষ হতে কত সময় লাগে?
+1|我需要办居留许可。|I need to apply for a residence permit.|আমাকে রেসিডেন্স পারমিট করতে হবে।
+1|请问，出入境管理局在哪儿？|Excuse me, where's the Exit-Entry Administration?|আচ্ছা, ইমিগ্রেশন অফিস কোথায়?
+2|我需要预约吗？|Do I need an appointment?|আমাকে কি আগে সময় নিতে হবে?
+2|这是我的录取通知书。|This is my admission letter.|এটা আমার ভর্তির চিঠি।
+2|学校会开证明吗？|Will the school issue a certificate?|স্কুল কি সনদ দেবে?
+2|我需要体检吗？|Do I need a medical exam?|আমাকে কি স্বাস্থ্য পরীক্ষা করাতে হবে?
+2|我的照片可以吗？|Is my photo OK?|আমার ছবিটা কি ঠিক আছে?
+2|什么时候可以来取？|When can I come to collect it?|কবে এসে নিতে পারব?
+2|这个表格怎么填？|How do I fill out this form?|এই ফর্ম কীভাবে পূরণ করব?
+2|请问，要交多少钱？|Excuse me, how much do I need to pay?|আচ্ছা, কত টাকা দিতে হবে?
+3|我的签证过期了怎么办？|What should I do if my visa has expired?|ভিসার মেয়াদ শেষ হয়ে গেলে কী করব?
+3|我想办多次往返签证。|I'd like a multiple-entry visa.|আমি একাধিকবার যাতায়াতের ভিসা চাই।
+3|我的居留许可还有三个月。|My residence permit has three months left.|আমার রেসিডেন্স পারমিটের আর তিন মাস বাকি।
+3|我需要到派出所登记住宿。|I need to register my accommodation at the police station.|আমাকে থানায় বাসস্থান নিবন্ধন করতে হবে।
+3|我的护照丢了。|I lost my passport.|আমার পাসপোর্ট হারিয়ে গেছে।
+3|我想补办护照。|I'd like to get a replacement passport.|আমি নতুন পাসপোর্ট করাতে চাই।
+3|请问，大使馆在哪儿？|Excuse me, where's the embassy?|আচ্ছা, দূতাবাস কোথায়?
+3|我需要翻译。|I need a translator.|আমার একজন অনুবাদক দরকার।
+3|您能说英语吗？|Can you speak English?|আপনি কি ইংরেজি বলতে পারেন?
+3|这些材料够了吗？|Are these documents enough?|এই কাগজগুলো কি যথেষ্ট?
+3|我下周再来可以吗？|Is it OK if I come back next week?|আমি আগামী সপ্তাহে আবার এলে হবে?
+3|我想办理学生签证。|I'd like to apply for a student visa.|আমি ছাত্র ভিসার আবেদন করতে চাই।
+3|请问，这里可以拍照吗？|Excuse me, can I take a photo here?|আচ্ছা, এখানে ছবি তোলা যাবে?
+3|我要出国一个星期。|I'll be leaving the country for a week.|আমি এক সপ্তাহের জন্য দেশের বাইরে যাব।
+3|我的出生日期是一九九八年三月五日。|My date of birth is March 5, 1998.|আমার জন্ম তারিখ ১৯৯৮ সালের ৫ মার্চ।
+3|我的邮箱是这个。|This is my email.|এটা আমার ইমেইল।
+3|谢谢，麻烦您了。|Thank you, sorry for the trouble.|ধন্যবাদ, আপনাকে কষ্ট দিলাম।
+## 警察办事|পুলিশ ও সরকারি অফিস|police
+1|救命！|Help!|বাঁচাও!
+1|我要报警。|I want to call the police.|আমি পুলিশে খবর দিতে চাই।
+1|我的手机被偷了。|My phone was stolen.|আমার ফোন চুরি হয়েছে।
+1|我的钱包丢了。|I lost my wallet.|আমার মানিব্যাগ হারিয়ে গেছে।
+1|请帮帮我。|Please help me.|দয়া করে আমাকে সাহায্য করুন।
+1|派出所在哪儿？|Where is the police station?|থানা কোথায়?
+1|我迷路了。|I'm lost.|আমি পথ হারিয়েছি।
+1|我听不懂，请找翻译。|I don't understand, please find a translator.|আমি বুঝতে পারছি না, অনুবাদক ডাকুন।
+2|我在地铁上丢了东西。|I lost something on the subway.|আমি মেট্রোতে একটা জিনিস হারিয়েছি।
+2|我想办一个证明。|I'd like to get a certificate.|আমি একটা প্রত্যয়নপত্র করাতে চাই।
+2|发生了交通事故。|There's been a traffic accident.|একটা সড়ক দুর্ঘটনা হয়েছে।
+2|有人受伤了。|Someone is hurt.|কেউ আহত হয়েছে।
+2|请问，在哪儿办理？|Excuse me, where do I handle this?|আচ্ছা, এটা কোথায় করতে হয়?
+2|请问，这个窗口办什么业务？|Excuse me, what does this window handle?|আচ্ছা, এই জানালায় কী কাজ হয়?
+2|我要取号。|I need to take a number.|আমি টোকেন নিতে চাই।
+2|我排在第几个？|What number am I in line?|আমি কত নম্বরে আছি?
+3|请问，派出所几点上班？|Excuse me, what time does the police station open?|আচ্ছা, থানা কয়টায় খোলে?
+3|我想报案。|I'd like to file a report.|আমি অভিযোগ জানাতে চাই।
+3|小偷偷了我的包。|A thief stole my bag.|চোর আমার ব্যাগ চুরি করেছে।
+3|我是在公交车上被偷的。|It was stolen on the bus.|বাসে আমার জিনিস চুরি হয়েছে।
+3|我需要一份报案证明。|I need a copy of the police report.|আমার একটা অভিযোগের প্রমাণপত্র দরকার।
+3|您能不能说得慢一点儿？|Could you speak more slowly?|আপনি একটু ধীরে বলতে পারবেন?
+3|我不知道怎么办。|I don't know what to do.|আমি জানি না কী করব।
+3|请把地址写下来。|Please write the address down.|দয়া করে ঠিকানাটা লিখে দিন।
+3|我明天要带什么东西？|What do I need to bring tomorrow?|আমাকে কাল কী কী আনতে হবে?
+3|这个文件需要盖章吗？|Does this document need a stamp?|এই কাগজে কি সিল লাগবে?
+3|复印机在哪儿？|Where is the copy machine?|ফটোকপি মেশিন কোথায়?
+3|我想复印两份。|I'd like two copies.|আমি দুই কপি করাতে চাই।
+3|请问，我可以在这儿等吗？|Excuse me, may I wait here?|আচ্ছা, আমি কি এখানে অপেক্ষা করতে পারি?
+3|我没有违反规定。|I didn't break any rules.|আমি কোনো নিয়ম ভাঙিনি।
+3|对不起，我不知道这个规定。|Sorry, I didn't know this rule.|দুঃখিত, আমি এই নিয়মটা জানতাম না।
+3|麻烦您再确认一下。|Could you please confirm once more?|দয়া করে আরেকবার নিশ্চিত করে নিন।
+3|谢谢您，再见。|Thank you, goodbye.|ধন্যবাদ, আসি।

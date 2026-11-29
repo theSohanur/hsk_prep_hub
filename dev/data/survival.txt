@@ -1,0 +1,49 @@
+## 校园和宿舍|ক্যাম্পাস ও ডরম
+请问，留学生办公室在哪儿？|Excuse me, where is the international students office?|শুনুন, বিদেশি শিক্ষার্থী অফিস কোথায়?
+我是新来的留学生。|I'm a new international student.|আমি নতুন বিদেশি শিক্ষার্থী।
+我住在留学生宿舍三楼。|I live on the third floor of the international dorm.|আমি বিদেশি ছাত্রাবাসের তিনতলায় থাকি।
+我的房间空调坏了。|The air conditioner in my room is broken.|আমার রুমের এসি নষ্ট।
+图书馆几点开门？|What time does the library open?|লাইব্রেরি কয়টায় খোলে?
+老师，我可以请假吗？|Teacher, may I take leave?|শিক্ষক, আমি কি ছুটি নিতে পারি?
+我的导师是张老师。|My supervisor is Professor Zhang.|আমার সুপারভাইজার অধ্যাপক চাং।
+你能再说一遍吗？|Could you say that again?|আরেকবার বলবেন?
+我听不懂，请说慢一点儿。|I don't understand, please speak slower.|বুঝতে পারছি না, একটু ধীরে বলুন।
+这个用汉语怎么说？|How do you say this in Chinese?|এটা চীনা ভাষায় কীভাবে বলে?
+## 银行和手机|ব্যাংক ও মোবাইল
+我想办一张银行卡。|I'd like to open a bank card.|আমি একটা ব্যাংক কার্ড করতে চাই।
+需要带护照吗？|Do I need to bring my passport?|পাসপোর্ট আনতে হবে?
+我想换钱。|I want to exchange money.|আমি টাকা ভাঙাতে চাই।
+我想买一张手机卡。|I want to buy a SIM card.|আমি একটা সিম কার্ড কিনতে চাই।
+可以用微信支付吗？|Can I pay with WeChat Pay?|উইচ্যাট পে দিয়ে দেওয়া যাবে?
+可以用支付宝吗？|Can I use Alipay?|আলিপে ব্যবহার করা যাবে?
+这里有无线网吗？密码是多少？|Is there Wi-Fi here? What's the password?|এখানে ওয়াইফাই আছে? পাসওয়ার্ড কী?
+## 吃饭和买东西|খাবার ও কেনাকাটা
+服务员，请给我菜单。|Waiter, the menu please.|ওয়েটার, মেনুটা দিন।
+我不吃猪肉。|I don't eat pork.|আমি শূকরের মাংস খাই না।
+有没有清真菜？|Is there halal food?|হালাল খাবার আছে?
+请不要放辣椒。|Please don't add chili.|দয়া করে মরিচ দেবেন না।
+这个辣不辣？|Is this spicy?|এটা কি ঝাল?
+我要一碗米饭和一个鸡肉。|I'd like a bowl of rice and a chicken dish.|আমাকে এক বাটি ভাত আর একটা মুরগির তরকারি দিন।
+买单！/ 多少钱？|The bill, please! / How much?|বিল দিন! / কত টাকা?
+太贵了，便宜一点儿吧。|Too expensive, make it a bit cheaper.|খুব দামি, একটু কম করুন।
+我只是看看。|I'm just looking.|আমি শুধু দেখছি।
+可以试一下吗？|Can I try it on?|একটু পরে দেখতে পারি?
+## 交通|যাতায়াত
+去火车站怎么走？|How do I get to the railway station?|রেলস্টেশনে কীভাবে যাব?
+师傅，请到这个地址。|Driver, to this address please.|ড্রাইভার সাহেব, এই ঠিকানায় যাব।
+在这儿停一下，谢谢。|Stop here please, thanks.|এখানে একটু থামুন, ধন্যবাদ।
+地铁站离这儿远吗？|Is the subway station far from here?|মেট্রো স্টেশন এখান থেকে দূরে?
+我要买一张去上海的票。|I want a ticket to Shanghai.|আমি সাংহাইয়ের একটা টিকিট চাই।
+这路公共汽车到学校吗？|Does this bus go to the school?|এই বাস কি স্কুলে যায়?
+## 看病|ডাক্তার দেখানো
+我不舒服，想去医院。|I don't feel well, I want to go to the hospital.|আমার শরীর ভালো না, হাসপাতালে যেতে চাই।
+我发烧了，还咳嗽。|I have a fever and a cough.|আমার জ্বর, কাশিও আছে।
+我这儿疼。|It hurts here.|আমার এখানে ব্যথা।
+这个药一天吃几次？|How many times a day do I take this medicine?|এই ওষুধ দিনে কয়বার খাব?
+## 交朋友|বন্ধুত্ব ও আলাপ
+我是孟加拉国人。|I'm from Bangladesh.|আমি বাংলাদেশি।
+我来中国读研究生。|I came to China for my master's.|আমি চীনে মাস্টার্স করতে এসেছি।
+我的专业是控制工程。|My major is control engineering.|আমার বিষয় কন্ট্রোল ইঞ্জিনিয়ারিং।
+我们加个微信吧。|Let's add each other on WeChat.|চলো উইচ্যাটে যুক্ত হই।
+有空一起吃饭吧！|Let's eat together when you're free!|সময় পেলে একসাথে খাই!
+你的汉语说得真好！——哪里哪里。|Your Chinese is great! — Not at all.|তোমার চীনা দারুণ! — আরে না, তেমন কিছু না।

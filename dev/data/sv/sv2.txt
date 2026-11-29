@@ -1,0 +1,102 @@
+## 上课|ক্লাস ও শিক্ষক|class
+1|老师，我没听懂。|Teacher, I didn't understand.|শিক্ষক, আমি বুঝতে পারিনি।
+1|请再说一遍。|Please say it again.|দয়া করে আরেকবার বলুন।
+1|请说慢一点儿。|Please speak a bit slower.|দয়া করে একটু ধীরে বলুন।
+1|这个用汉语怎么说？|How do you say this in Chinese?|এটা চীনা ভাষায় কীভাবে বলে?
+1|老师，我可以问一个问题吗？|Teacher, may I ask a question?|শিক্ষক, আমি কি একটা প্রশ্ন করতে পারি?
+1|老师，我可以请假吗？|Teacher, may I take leave?|শিক্ষক, আমি কি ছুটি নিতে পারি?
+1|对不起，我来晚了。|Sorry, I'm late.|দুঃখিত, আমার দেরি হয়ে গেছে।
+1|这个字怎么读？|How do you read this character?|এই অক্ষরটা কীভাবে পড়ে?
+2|老师，这个字是什么意思？|Teacher, what does this character mean?|শিক্ষক, এই অক্ষরের মানে কী?
+2|请您写在黑板上。|Please write it on the blackboard.|দয়া করে বোর্ডে লিখে দিন।
+2|作业是什么？|What's the homework?|হোমওয়ার্ক কী?
+2|作业什么时候交？|When is the homework due?|হোমওয়ার্ক কবে জমা দিতে হবে?
+2|明天考试吗？|Is there an exam tomorrow?|কাল কি পরীক্ষা আছে?
+2|我生病了，今天不能来上课。|I'm sick and can't come to class today.|আমি অসুস্থ, আজ ক্লাসে আসতে পারব না।
+2|我的导师是张老师。|My supervisor is Professor Zhang.|আমার সুপারভাইজার অধ্যাপক চাং।
+2|我想预约老师的时间。|I'd like to book some of the teacher's time.|আমি শিক্ষকের সাথে সময় নিতে চাই।
+3|请问，教室在几楼？|Excuse me, which floor is the classroom on?|আচ্ছা, ক্লাসরুম কত তলায়?
+3|我找不到三零二教室。|I can't find classroom 302.|আমি ৩০২ নম্বর ক্লাসরুম খুঁজে পাচ্ছি না।
+3|今天的课几点结束？|What time does today's class end?|আজকের ক্লাস কয়টায় শেষ হবে?
+3|我可以录音吗？|May I record this?|আমি কি রেকর্ড করতে পারি?
+3|能不能把课件发给我？|Could you send me the slides?|ক্লাসের স্লাইড আমাকে পাঠানো যাবে?
+3|我想借这本书。|I'd like to borrow this book.|আমি এই বইটা ধার নিতে চাই।
+3|图书馆几点开门？|What time does the library open?|লাইব্রেরি কয়টায় খোলে?
+3|我的学生证丢了。|I lost my student card.|আমার ছাত্র কার্ড হারিয়ে গেছে।
+3|我想报名参加汉语课。|I'd like to sign up for the Chinese class.|আমি চীনা ভাষার ক্লাসে নাম লেখাতে চাই।
+3|论文什么时候交？|When is the paper due?|প্রবন্ধ কবে জমা দিতে হবে?
+3|老师，能帮我看一下这篇文章吗？|Teacher, could you look at this article for me?|শিক্ষক, এই লেখাটা একটু দেখে দিতে পারবেন?
+3|我下周要做报告。|I have to give a presentation next week.|আমাকে আগামী সপ্তাহে প্রেজেন্টেশন দিতে হবে।
+3|我们小组一起讨论吧。|Let's discuss it together as a group.|চলো আমরা দলে মিলে আলোচনা করি।
+3|你能借我笔记看看吗？|Could you lend me your notes?|তোমার নোটটা একটু ধার দেবে?
+3|实验室几点开门？|What time does the lab open?|ল্যাব কয়টায় খোলে?
+3|老师，谢谢您的帮助。|Teacher, thank you for your help.|শিক্ষক, আপনার সাহায্যের জন্য ধন্যবাদ।
+3|我一定会努力学习的。|I will definitely study hard.|আমি অবশ্যই কঠোর পরিশ্রম করে পড়ব।
+3|我的汉语不太好，请多关照。|My Chinese isn't very good, please look after me.|আমার চীনা ভালো না, একটু সাহায্য করবেন।
+## 宿舍|ডরম ও রুমমেট|dorm
+1|我住在留学生宿舍。|I live in the international student dorm.|আমি বিদেশি ছাত্রাবাসে থাকি।
+1|我的房间空调坏了。|The air conditioner in my room is broken.|আমার রুমের এসি নষ্ট।
+1|请帮我修一下。|Please help me fix it.|দয়া করে ঠিক করে দিন।
+1|热水不够用。|There isn't enough hot water.|গরম পানি যথেষ্ট নেই।
+1|房间里没有网络。|There's no internet in the room.|রুমে ইন্টারনেট নেই।
+1|我的钥匙丢了。|I lost my key.|আমার চাবি হারিয়ে গেছে।
+1|请问洗手间在哪儿？|Excuse me, where is the restroom?|আচ্ছা, টয়লেট কোথায়?
+1|晚上几点关门？|What time does the door close at night?|রাতে গেট কয়টায় বন্ধ হয়?
+2|宿舍管理员在哪儿？|Where is the dorm manager?|ডরমের ম্যানেজার কোথায়?
+2|我想换一个房间。|I'd like to change rooms.|আমি রুম বদলাতে চাই।
+2|洗衣机怎么用？|How do I use the washing machine?|ওয়াশিং মেশিন কীভাবে চালাব?
+2|我的床有点儿硬。|My bed is a bit hard.|আমার বিছানাটা একটু শক্ত।
+2|我想要一床被子。|I'd like a quilt.|আমি একটা লেপ চাই।
+2|灯坏了，请来修一下。|The light is broken, please come fix it.|বাতি নষ্ট, এসে ঠিক করে দিন।
+2|厕所的水一直在流。|The toilet water keeps running.|টয়লেটে পানি পড়েই যাচ্ছে।
+2|可以带朋友来宿舍吗？|Can I bring friends to the dorm?|বন্ধুকে ডরমে আনা যাবে?
+3|宿舍里可以做饭吗？|Can I cook in the dorm?|ডরমে রান্না করা যাবে?
+3|这里有没有厨房？|Is there a kitchen here?|এখানে কি রান্নাঘর আছে?
+3|我的室友很吵。|My roommate is very noisy.|আমার রুমমেট খুব হইচই করে।
+3|请小声一点儿，我想睡觉。|Please be a bit quieter, I want to sleep.|একটু আস্তে করুন, আমি ঘুমাতে চাই।
+3|我可以把窗户打开吗？|May I open the window?|আমি কি জানালা খুলতে পারি?
+3|我想关灯睡觉了。|I'd like to turn off the light and sleep.|আমি বাতি নিভিয়ে ঘুমাতে চাই।
+3|垃圾要扔在哪儿？|Where should I throw the trash?|ময়লা কোথায় ফেলব?
+3|我要交电费。|I need to pay the electricity bill.|আমাকে বিদ্যুৎ বিল দিতে হবে।
+3|房租怎么交？|How do I pay the rent?|ভাড়া কীভাবে দেব?
+3|我周末要出去旅行，不在宿舍。|I'm going on a trip this weekend and won't be in the dorm.|আমি সপ্তাহান্তে বেড়াতে যাব, ডরমে থাকব না।
+3|我可以借你的充电器吗？|Can I borrow your charger?|তোমার চার্জারটা ধার নিতে পারি?
+3|我们轮流打扫房间吧。|Let's take turns cleaning the room.|চলো পালা করে রুম পরিষ্কার করি।
+3|这是我的东西，请不要动。|These are my things, please don't touch them.|এগুলো আমার জিনিস, দয়া করে ধরবেন না।
+3|晚上十一点以后请保持安静。|Please keep quiet after eleven at night.|রাত এগারোটার পর দয়া করে চুপ থাকুন।
+3|我想在宿舍住到六月。|I'd like to stay in the dorm until June.|আমি জুন পর্যন্ত ডরমে থাকতে চাই।
+## 交朋友|বন্ধুদের সাথে|friends
+1|你好，我叫小明。|Hello, my name is Xiaoming.|হ্যালো, আমার নাম শিয়াওমিং।
+1|我是孟加拉国人。|I'm from Bangladesh.|আমি বাংলাদেশি।
+1|很高兴认识你。|Nice to meet you.|আপনার সাথে পরিচিত হয়ে ভালো লাগল।
+1|我来中国读研究生。|I came to China to do a master's.|আমি চীনে মাস্টার্স করতে এসেছি।
+1|你叫什么名字？|What's your name?|তোমার নাম কী?
+1|我们加个微信吧。|Let's add each other on WeChat.|চলো উইচ্যাটে যুক্ত হই।
+1|你的汉语说得真好！|Your Chinese is really good!|তোমার চীনা সত্যিই ভালো!
+1|我的汉语不太好。|My Chinese isn't very good.|আমার চীনা খুব ভালো না।
+2|我的专业是控制工程。|My major is control engineering.|আমার বিষয় কন্ট্রোল ইঞ্জিনিয়ারিং।
+2|你是哪个国家的？|Which country are you from?|তুমি কোন দেশের?
+2|你多大了？|How old are you?|তোমার বয়স কত?
+2|你在哪儿学习？|Where do you study?|তুমি কোথায় পড়ো?
+2|有空一起吃饭吧！|Let's eat together when you're free!|সময় পেলে একসাথে খাই!
+2|周末你有什么安排？|What are your plans for the weekend?|সপ্তাহান্তে তোমার কী পরিকল্পনা?
+2|我们一起去玩儿吧。|Let's go have fun together.|চলো একসাথে ঘুরতে যাই।
+2|你喜欢中国菜吗？|Do you like Chinese food?|তুমি কি চীনা খাবার পছন্দ করো?
+3|你的家人在哪儿？|Where's your family?|তোমার পরিবার কোথায়?
+3|我家有五口人。|There are five people in my family.|আমাদের পরিবারে পাঁচজন।
+3|我很想家。|I miss home a lot.|আমার বাড়ির জন্য খুব মন খারাপ।
+3|在孟加拉国，我们喝很多茶。|In Bangladesh, we drink a lot of tea.|বাংলাদেশে আমরা অনেক চা খাই।
+3|你能教我说汉语吗？|Can you teach me to speak Chinese?|তুমি কি আমাকে চীনা বলা শেখাবে?
+3|我可以教你说孟加拉语。|I can teach you to speak Bengali.|আমি তোমাকে বাংলা শেখাতে পারি।
+3|你周末喜欢做什么？|What do you like to do on weekends?|তুমি সপ্তাহান্তে কী করতে পছন্দ করো?
+3|我喜欢打篮球。|I like playing basketball.|আমি বাস্কেটবল খেলতে পছন্দ করি।
+3|我们一起去图书馆学习吧。|Let's go study at the library together.|চলো একসাথে লাইব্রেরিতে পড়তে যাই।
+3|今天天气真好！|The weather is really nice today!|আজ আবহাওয়া সত্যিই সুন্দর!
+3|你去过哪些城市？|Which cities have you been to?|তুমি কোন কোন শহরে গেছ?
+3|我想去北京玩儿。|I want to go visit Beijing.|আমি বেইজিং ঘুরতে যেতে চাই।
+3|谢谢你的帮助，我请你吃饭。|Thanks for your help, let me treat you to a meal.|সাহায্যের জন্য ধন্যবাদ, আমি তোমাকে খাওয়াব।
+3|不好意思，我没听清楚。|Sorry, I didn't catch that.|দুঃখিত, আমি ভালো শুনতে পাইনি।
+3|你的汉语说得真好！——哪里哪里。|Your Chinese is great! — Not at all.|তোমার চীনা দারুণ! — আরে না না।
+3|下次见！|See you next time!|পরের বার দেখা হবে!
+3|祝你周末愉快！|Have a nice weekend!|সপ্তাহান্ত শুভ হোক!
+3|有事就给我打电话。|Call me if anything comes up.|কিছু হলে আমাকে ফোন কোরো।

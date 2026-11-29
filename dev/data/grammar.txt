@@ -1,0 +1,171 @@
+## 1|是 দিয়ে "হয়" বলা|A 是 B
+bn: দুটো বিশেষ্যকে যুক্ত করতে 是 ব্যবহার হয় (আমি ছাত্র, উনি শিক্ষক)। খেয়াল রাখো: বিশেষণের আগে 是 বসে না। "আমি ব্যস্ত" হবে 我很忙, 我是忙 নয়।
+en: 是 links two nouns. Don't use it before adjectives.
+ex: 我是学生。|I am a student.|আমি ছাত্র।
+ex: 他不是老师。|He is not a teacher.|উনি শিক্ষক নন।
+
+## 1|吗 দিয়ে হ্যাঁ/না প্রশ্ন|Statement + 吗？
+bn: যেকোনো সাধারণ বাক্যের শেষে 吗 যোগ করলে হ্যাঁ/না প্রশ্ন হয়ে যায়। শব্দের ক্রম বদলাতে হয় না।
+en: Add 吗 to the end of a statement to make a yes/no question.
+ex: 你是中国人吗？|Are you Chinese?|তুমি কি চীনা?
+ex: 你喜欢喝茶吗？|Do you like tea?|তুমি কি চা পছন্দ করো?
+
+## 1|বিশেষণ বাক্যে 很|Subject + 很 + Adj
+bn: বিশেষণকে বিধেয় হিসেবে বসালে সাধারণত সামনে 很 লাগে। এখানে 很 সবসময় "খুব" অর্থে নয়, অনেকটা সংযোগকারী শব্দের কাজ করে।
+en: Adjective predicates usually need 很 (often just a linker).
+ex: 我很好。|I'm fine.|আমি ভালো আছি।
+ex: 今天很热。|It's hot today.|আজ গরম।
+
+## 1|প্রশ্নবোধক শব্দ জায়গায় বসে|什么 / 谁 / 哪儿 / 几 / 多少
+bn: চীনা ভাষায় প্রশ্নবোধক শব্দ বাক্যের শুরুতে যায় না। উত্তরে যে শব্দটা বসবে, প্রশ্নবোধক শব্দটাও ঠিক সেই জায়গায় বসে। 几 সাধারণত ১০-এর কম সংখ্যার জন্য, 多少 যেকোনো সংখ্যার জন্য।
+en: Question words stay where the answer would go. 几 for small numbers, 多少 for any.
+ex: 你叫什么名字？|What's your name?|তোমার নাম কী?
+ex: 你去哪儿？|Where are you going?|তুমি কোথায় যাচ্ছ?
+
+## 1|পরিমাপক শব্দ (量词)|Number + MW + Noun
+bn: সংখ্যা বা 这/那-এর পরে বিশেষ্যের আগে পরিমাপক শব্দ লাগে, বাংলার "টা/টি/খানা"-র মতো। 个 সবচেয়ে সাধারণ। বইয়ের জন্য 本, জামার জন্য 件, চ্যাপ্টা জিনিসের জন্য 张। পরিমাপক শব্দের আগে "দুই" হয় 两, 二 নয়।
+en: Numbers and 这/那 need a measure word before the noun. Use 两 (not 二) before measure words.
+ex: 三个人|three people|তিনজন মানুষ
+ex: 我买了两本书。|I bought two books.|আমি দুটো বই কিনেছি।
+
+## 1|的 দিয়ে মালিকানা|A 的 B
+bn: 的 মানে "-র/-এর"। 我的书 মানে আমার বই। খুব কাছের সম্পর্কে 的 বাদ দেওয়া যায়, যেমন 我妈妈, 我家।
+en: 的 marks possession; often dropped for close relations.
+ex: 这是我的电脑。|This is my computer.|এটা আমার কম্পিউটার।
+ex: 我妈妈是医生。|My mom is a doctor.|আমার মা ডাক্তার।
+
+## 1|在 দিয়ে স্থান ও চলমান কাজ|在 + Place / 在 + Verb
+bn: 在-এর পরে স্থান বসলে মানে "-এ আছে / -এ করে"। আর ক্রিয়ার আগে বসলে মানে "করছে" (চলমান কাজ)। চলমান কাজ বোঝাতে বাক্যের শেষে প্রায়ই 呢 যোগ হয়।
+en: 在 + place = at/in; 在 + verb = doing (ongoing).
+ex: 我在学校学习。|I study at school.|আমি স্কুলে পড়ি।
+ex: 他在看电视呢。|He's watching TV.|সে টিভি দেখছে।
+
+## 1|不 আর 没 দিয়ে "না"|不 + V / 没 + V
+bn: 不 বর্তমান, ভবিষ্যৎ, অভ্যাস আর ইচ্ছার "না" বোঝায়। 没/没有 অতীতের "করেনি" আর "নেই" বোঝায়। 有-এর না-বোধক সবসময় 没有, 不有 কখনো বলা হয় না।
+en: 不 for present/future/habit; 没 for past actions and for 有.
+ex: 我不喝咖啡。|I don't drink coffee.|আমি কফি খাই না।
+ex: 我昨天没去。|I didn't go yesterday.|আমি গতকাল যাইনি।
+
+## 1|সময় বসে ক্রিয়ার আগে|Subject + Time + Place + Verb
+bn: চীনা বাক্যের ক্রম হলো: কে → কখন → কোথায় → কী করে। সময় বা স্থান কখনো বাক্যের একদম শেষে বসে না।
+en: Order: who → when → where → action.
+ex: 我明天在家休息。|I'll rest at home tomorrow.|আমি কাল বাসায় বিশ্রাম নেব।
+ex: 他下午三点去医院。|He goes to the hospital at 3 p.m.|সে বিকেল তিনটায় হাসপাতালে যায়।
+
+## 1|了 দিয়ে কাজ শেষ/পরিবর্তন|V + 了 / Sentence + 了
+bn: ক্রিয়ার পরে 了 বসলে বোঝায় কাজটা হয়ে গেছে। বাক্যের শেষে 了 বসলে বোঝায় অবস্থার পরিবর্তন হয়েছে (যেমন বৃষ্টি শুরু হয়েছে, এখন আট বছর)। না-বোধক বাক্যে 没 ব্যবহার হয়, তখন 了 বাদ যায়।
+en: 了 after a verb = completed; at sentence end = change of state. Drop 了 with 没.
+ex: 我买了一本书。|I bought a book.|আমি একটা বই কিনেছি।
+ex: 下雨了。|It's raining now.|বৃষ্টি শুরু হয়েছে।
+
+## 2|过 দিয়ে অভিজ্ঞতা|V + 过
+bn: ক্রিয়ার পরে 过 বসলে মানে "কখনো করেছি" (জীবনে অভিজ্ঞতা আছে)। না-বোধক রূপ হলো 没 + V + 过।
+en: V + 过 = have ever done; negative 没 V 过.
+ex: 我去过中国。|I have been to China.|আমি চীনে গেছি।
+ex: 我没吃过羊肉。|I've never eaten lamb.|আমি কখনো খাসির মাংস খাইনি।
+
+## 2|比 দিয়ে তুলনা|A 比 B + Adj
+bn: "A, B-র চেয়ে বেশি…" বোঝাতে 比 ব্যবহার হয়। এখানে বিশেষণের আগে 很/非常 বসে না। পার্থক্য কতটা, সেটা বিশেষণের পরে বলা হয়: 多了 বা 得多 মানে "অনেক বেশি", 一点儿 মানে "একটু"।
+en: A 比 B + adj. No 很 before the adjective; degree comes after.
+ex: 我比他高。|I'm taller than him.|আমি তার চেয়ে লম্বা।
+ex: 今天比昨天冷多了。|Today is much colder than yesterday.|আজ গতকালের চেয়ে অনেক ঠান্ডা।
+
+## 2|得 দিয়ে কাজের মাত্রা|V + 得 + Adj
+bn: কাজটা কেমনভাবে হলো সেটা বলতে ক্রিয়ার পরে 得 আর তারপর বিশেষণ বসে। ক্রিয়ার কর্ম থাকলে ক্রিয়াটা দুবার আসে, অথবা কর্মটা সামনে চলে যায়।
+en: V + 得 + adj describes how well an action is done.
+ex: 他跑得很快。|He runs fast.|সে দ্রুত দৌড়ায়।
+ex: 她汉语说得很好。|She speaks Chinese well.|সে খুব ভালো চীনা বলে।
+
+## 2|正在 / 着 দিয়ে চলমান অবস্থা|正在 + V / V + 着
+bn: 正在 মানে "ঠিক এখন করছে"। 着 বোঝায় কোনো অবস্থা চলছে, যেমন দরজা খোলা আছে বা জামা পরে আছে।
+en: 正在 = in the middle of; V 着 = continuing state.
+ex: 我正在吃饭。|I'm eating right now.|আমি এখন খাচ্ছি।
+ex: 门开着。|The door is open.|দরজা খোলা আছে।
+
+## 2|因为……所以……|因为 A，所以 B
+bn: "যেহেতু A, তাই B"। বাংলার মতোই কারণ আগে আসে, ফল পরে।
+en: Because A, therefore B.
+ex: 因为下雨，所以我没去。|Because it rained, I didn't go.|বৃষ্টি হচ্ছিল বলে আমি যাইনি।
+
+## 2|虽然……但是……|虽然 A，但是 B
+bn: "যদিও A, তবুও B"। ইংরেজিতে although আর but একসাথে বসে না, কিন্তু চীনা ভাষায় দুটো একসাথেই বসে।
+en: Although A, (but) B. Unlike English, both words are used.
+ex: 虽然很贵，但是很好。|Although it's expensive, it's good.|যদিও দামি, তবুও ভালো।
+
+## 2|别 / 不要 দিয়ে নিষেধ|别 + V
+bn: "করো না" বোঝাতে 别 বা 不要 ব্যবহার হয়।
+en: 别 / 不要 = don't.
+ex: 别说话！|Don't talk!|কথা বলো না!
+ex: 别担心。|Don't worry.|চিন্তা করো না।
+
+## 2|离 দিয়ে দূরত্ব|A 离 B + 远/近
+bn: "A, B থেকে দূরে/কাছে" বোঝাতে 离 ব্যবহার হয়। 从 মানে "থেকে (শুরু করে)", এটা গতির জন্য, দূরত্বের জন্য নয়।
+en: A 离 B 远/近 = A is far/near from B.
+ex: 我家离学校很近。|My home is close to school.|আমার বাসা স্কুলের কাছে।
+
+## 2|吧 দিয়ে প্রস্তাব|…吧
+bn: বাক্যের শেষে 吧 বসালে প্রস্তাব ("চলো…") বা নরম অনুমান ("…তাই না?") বোঝায়।
+en: 吧 = let's / I suppose.
+ex: 我们走吧。|Let's go.|চলো যাই।
+ex: 你是新同学吧？|You're the new classmate, right?|তুমি নতুন সহপাঠী, তাই না?
+
+## 3|把 বাক্য|S + 把 + O + V + অন্য কিছু
+bn: কর্মটাকে ক্রিয়ার আগে এনে বোঝানো হয় তার উপর কী করা হলো। ক্রিয়ার পরে আরও কিছু লাগে, যেমন 了, 完, 好 বা কোনো স্থান। যেমন 把作业做完了 মানে বাড়ির কাজটা শেষ করেছি।
+en: 把 moves the object before the verb to show what was done to it; verb needs a complement.
+ex: 请把门关上。|Please close the door.|দয়া করে দরজাটা বন্ধ করো।
+ex: 我把作业做完了。|I finished the homework.|আমি বাড়ির কাজ শেষ করেছি।
+
+## 3|被 দিয়ে কর্মবাচ্য|O + 被 + (কর্তা) + V + 了
+bn: "…দ্বারা করা হয়েছে" বোঝাতে 被 ব্যবহার হয়। সাধারণত খারাপ বা অপ্রত্যাশিত ঘটনায় বেশি ব্যবহৃত হয়।
+en: Passive with 被, often for unfortunate events.
+ex: 我的自行车被借走了。|My bike was borrowed.|আমার সাইকেলটা কেউ ধার নিয়ে গেছে।
+
+## 3|是……的 দিয়ে বিস্তারিত|是 + সময়/স্থান/উপায় + V + 的
+bn: অতীতে ঘটে যাওয়া কাজ কখন, কোথায় বা কীভাবে হয়েছে, সেটায় জোর দিতে 是……的 ব্যবহার হয়।
+en: Emphasizes when/where/how a past action happened.
+ex: 我是坐飞机来的。|I came by plane.|আমি বিমানে করে এসেছি।
+ex: 你是什么时候来的？|When did you come?|তুমি কখন এসেছ?
+
+## 3|如果……就……|如果 A，就 B
+bn: "যদি A হয়, তাহলে B"। 就 বসে দ্বিতীয় অংশের কর্তার পরে।
+en: If A, then B.
+ex: 如果明天下雨，我就不去了。|If it rains tomorrow, I won't go.|কাল বৃষ্টি হলে আমি যাব না।
+
+## 3|不但……而且……|不但 A，而且 B
+bn: "শুধু A নয়, B-ও"।
+en: Not only A, but also B.
+ex: 她不但漂亮，而且很聪明。|She's not only pretty but also smart.|সে শুধু সুন্দরই নয়, বুদ্ধিমানও।
+
+## 3|只有……才……|只有 A，才 B
+bn: "কেবল A হলেই B হবে"। মানে A-টা অপরিহার্য শর্ত।
+en: Only if A, then B (A is necessary).
+ex: 只有多练习，才能说好汉语。|Only with lots of practice can you speak Chinese well.|অনেক অনুশীলন করলেই কেবল ভালো চীনা বলা যায়।
+
+## 3|越来越 / 越……越……|越来越 + Adj / 越 A 越 B
+bn: 越来越 মানে "দিন দিন আরও"। 越 A 越 B মানে "যত A, তত B"।
+en: 越来越 = more and more; 越 A 越 B = the more A, the more B.
+ex: 天气越来越冷了。|It's getting colder and colder.|আবহাওয়া দিন দিন ঠান্ডা হচ্ছে।
+ex: 汉语越学越有意思。|The more you learn Chinese, the more interesting it gets.|চীনা যত শিখি, তত মজা লাগে।
+
+## 3|一边……一边……|一边 V1，一边 V2
+bn: একই সময়ে দুটো কাজ করা বোঝায়।
+en: Doing two actions at the same time.
+ex: 他一边听音乐，一边写作业。|He does homework while listening to music.|সে গান শুনতে শুনতে বাড়ির কাজ করে।
+
+## 3|除了……以外，还/都……|除了 A，还 B / 都 B
+bn: 还 ব্যবহার করলে মানে "A ছাড়াও B" (যোগ করা)। 都 ব্যবহার করলে মানে "A বাদে বাকি সব" (বাদ দেওয়া)।
+en: 除了…还 = besides (adding); 除了…都 = except (excluding).
+ex: 除了汉语，我还学英语。|Besides Chinese, I also study English.|চীনা ছাড়াও আমি ইংরেজি শিখি।
+ex: 除了他，大家都来了。|Everyone came except him.|সে ছাড়া সবাই এসেছে।
+
+## 3|দিকনির্দেশক পরিপূরক|V + 来/去, V + 上/下/起来
+bn: ক্রিয়ার পরে 来 বা 去 বসে দিক বোঝায়: 来 মানে বক্তার দিকে, 去 মানে বক্তার থেকে দূরে। 起来 মানে কোনো কাজ শুরু হওয়া।
+en: 来 toward speaker, 去 away; 起来 = start to.
+ex: 他走进来了。|He walked in.|সে হেঁটে ভেতরে এল।
+ex: 她突然笑起来了。|She suddenly started laughing.|সে হঠাৎ হাসতে শুরু করল।
+
+## 3|ফল পরিপূরক|V + 完/好/到/懂/见
+bn: ক্রিয়ার পরে ফল বোঝাতে 完 (শেষ), 到 (পেয়েছি বা পৌঁছেছি), 懂 (বুঝেছি), 见 (দেখতে বা শুনতে পেয়েছি) বসে।
+en: Result complements show the outcome of a verb.
+ex: 我听懂了。|I understood.|আমি বুঝেছি।
+ex: 我找到手机了。|I found my phone.|আমি মোবাইল খুঁজে পেয়েছি।

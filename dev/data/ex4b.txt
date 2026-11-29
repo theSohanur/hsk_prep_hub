@@ -1,0 +1,300 @@
+孙女|奶奶很喜欢她的孙女。|Grandma loves her granddaughter very much.|দাদি তার নাতনিকে খুব ভালোবাসেন।
+孙子|爷爷每天送孙子去上学。|Grandpa takes his grandson to school every day.|দাদা প্রতিদিন নাতিকে স্কুলে পৌঁছে দেন।
+学费|这所大学的学费不太贵。|The tuition at this university isn't too expensive.|এই বিশ্ববিদ্যালয়ের পড়ার খরচ খুব বেশি না।
+学院|他在外语学院学习。|He studies at the foreign languages college.|সে বিদেশি ভাষা কলেজে পড়ে।
+安排|明天的工作已经安排好了。|Tomorrow's work has been arranged.|কালকের কাজ ঠিক করে রাখা হয়েছে।
+安检|进站前要过安检。|You must pass security before entering the station.|স্টেশনে ঢোকার আগে নিরাপত্তা তল্লাশি পেরোতে হয়।
+完全|我完全同意你的看法。|I completely agree with your view.|আমি তোমার মতের সাথে পুরোপুরি একমত।
+定|我们定在周五见面吧。|Let's set the meeting for Friday.|চলো শুক্রবার দেখা করা ঠিক করি।
+实在|我实在太累了。|I'm really too tired.|আমি সত্যিই খুব ক্লান্ত।
+实际|计划要符合实际情况。|Plans should match actual conditions.|পরিকল্পনা বাস্তব অবস্থার সাথে মিলতে হবে।
+实际上|他看起来很严格，实际上很好。|He looks strict, but in fact he's very nice.|তাকে কড়া মনে হয়, আসলে সে খুব ভালো।
+客厅|我们在客厅看电视。|We watch TV in the living room.|আমরা বসার ঘরে টিভি দেখি।
+客气|别客气，这是我应该做的。|Don't mention it; it's what I should do.|সংকোচ কোরো না, এটা তো আমার কর্তব্য।
+害羞|这个孩子很害羞，不爱说话。|This child is shy and doesn't like talking.|বাচ্চাটা খুব লাজুক, কথা বলতে চায় না।
+家具|我们买了一些新家具。|We bought some new furniture.|আমরা কিছু নতুন আসবাব কিনেছি।
+家庭|他有一个幸福的家庭。|He has a happy family.|তার একটা সুখী পরিবার আছে।
+家长|明天学校开家长会。|Tomorrow the school has a parents' meeting.|কাল স্কুলে অভিভাবক সভা হবে।
+寄|我要给妈妈寄一个包裹。|I want to mail a package to my mom.|আমি আম্মুকে একটা পার্সেল পাঠাতে চাই।
+密码|我忘了邮箱的密码。|I forgot my email password.|আমি ইমেইলের পাসওয়ার্ড ভুলে গেছি।
+寒假|寒假你打算去哪儿？|Where do you plan to go for winter vacation?|শীতের ছুটিতে কোথায় যাওয়ার পরিকল্পনা?
+寒冷|北方的冬天很寒冷。|Winters in the north are cold.|উত্তরের শীতকাল খুব ঠান্ডা।
+对于|对于这个问题，你怎么看？|What do you think about this issue?|এই বিষয়টা নিয়ে তোমার মত কী?
+对方|打电话时要先问对方是谁。|When phoning, first ask who the other person is.|ফোন করলে আগে জিজ্ঞেস করতে হয় অপর পাশে কে।
+对面|银行就在学校对面。|The bank is right across from the school.|ব্যাংকটা স্কুলের ঠিক উল্টো দিকে।
+导游|导游带我们参观了长城。|The tour guide showed us the Great Wall.|গাইড আমাদের মহাপ্রাচীর ঘুরিয়ে দেখালেন।
+将|会议将在明天上午举行。|The meeting will be held tomorrow morning.|মিটিং কাল সকালে অনুষ্ঠিত হবে।
+将来|你将来想做什么？|What do you want to do in the future?|ভবিষ্যতে তুমি কী করতে চাও?
+将要|火车将要出发了。|The train is about to leave.|ট্রেন এখনই ছাড়বে।
+小伙子|这个小伙子很能干。|This young man is very capable.|এই ছেলেটা খুব কাজের।
+小吃|这条街有很多好吃的小吃。|This street has lots of tasty snacks.|এই রাস্তায় অনেক মজার নাস্তা পাওয়া যায়।
+小组|我们分成四个小组讨论。|We split into four groups to discuss.|আমরা চারটা দলে ভাগ হয়ে আলোচনা করলাম।
+少年|他少年时代在农村生活。|He lived in the countryside as a teenager.|কৈশোরে সে গ্রামে থাকত।
+少数|只有少数人知道这件事。|Only a few people know about this.|শুধু অল্প কয়েকজন ব্যাপারটা জানে।
+少见|这么大的雪在这里很少见。|Such heavy snow is rare here.|এত তুষারপাত এখানে খুব কমই দেখা যায়।
+少量|做菜的时候放少量盐。|Add a little salt when cooking.|রান্নার সময় অল্প লবণ দাও।
+尤其|我喜欢水果，尤其是苹果。|I like fruit, especially apples.|আমি ফল পছন্দ করি, বিশেষ করে আপেল।
+尽管|尽管很累，他还是坚持工作。|Although tired, he kept working.|ক্লান্ত হলেও সে কাজ চালিয়ে গেল।
+工人|工人们正在修路。|The workers are repairing the road.|শ্রমিকেরা রাস্তা মেরামত করছে।
+工厂|这家工厂生产汽车。|This factory produces cars.|এই কারখানায় গাড়ি তৈরি হয়।
+左右|他三十岁左右。|He's about thirty.|তার বয়স ত্রিশের কাছাকাছি।
+巧|真巧，我们又见面了！|What a coincidence, we meet again!|কী কাকতালীয়, আবার দেখা হয়ে গেল!
+巧克力|孩子们都喜欢吃巧克力。|Children all like chocolate.|বাচ্চারা সবাই চকলেট খেতে ভালোবাসে।
+已|报名时间已过。|The registration period has already passed.|নিবন্ধনের সময় পেরিয়ে গেছে।
+市区|我住在市区，上班很方便。|I live downtown, so commuting is easy.|আমি শহরের ভেতরে থাকি, অফিসে যাওয়া সুবিধাজনক।
+市场|我去市场买菜。|I'm going to the market to buy vegetables.|আমি বাজারে সবজি কিনতে যাচ্ছি।
+帅|你哥哥长得真帅。|Your brother is really handsome.|তোমার ভাইয়া দেখতে সত্যিই সুদর্শন।
+师生|全校师生都参加了活动。|All the teachers and students joined the event.|স্কুলের সব শিক্ষক-ছাত্র অনুষ্ঠানে যোগ দিল।
+幅|墙上挂着一幅画。|A painting hangs on the wall.|দেয়ালে একটা ছবি ঝুলছে।
+干杯|为我们的友谊干杯！|Cheers to our friendship!|আমাদের বন্ধুত্বের জন্য চিয়ার্স!
+干活儿|他在地里干活儿。|He's working in the fields.|সে মাঠে কাজ করছে।
+平常|我平常七点起床。|I usually get up at seven.|আমি সাধারণত সাতটায় উঠি।
+年底|年底公司很忙。|The company is busy at year end.|বছরের শেষে কোম্পানিতে খুব ব্যস্ততা।
+年龄|请问您的年龄？|May I ask your age?|আপনার বয়স কত, জানতে পারি?
+并且|他会说英语，并且说得很好。|He speaks English, and speaks it well.|সে ইংরেজি বলতে পারে, আর বেশ ভালোই বলে।
+幸福|祝你们生活幸福！|Wishing you a happy life!|তোমাদের জীবন সুখের হোক!
+广告|电视上的广告太多了。|There are too many ads on TV.|টিভিতে বিজ্ঞাপন খুব বেশি।
+广播|我每天早上听广播。|I listen to the radio every morning.|আমি প্রতিদিন সকালে রেডিও শুনি।
+庆祝|我们一起庆祝他的生日。|We celebrated his birthday together.|আমরা একসাথে তার জন্মদিন পালন করলাম।
+应聘|他去一家公司应聘了。|He went to apply for a job at a company.|সে একটা কোম্পানিতে চাকরির জন্য আবেদন করতে গেছে।
+底|杯子底有一点儿水。|There's a little water at the bottom of the cup.|কাপের তলায় একটু পানি আছে।
+底下|猫在桌子底下睡觉。|The cat is sleeping under the table.|বিড়ালটা টেবিলের নিচে ঘুমাচ্ছে।
+度假|他们去海边度假了。|They went to the seaside on holiday.|তারা ছুটি কাটাতে সমুদ্রের ধারে গেছে।
+座|这座山很高。|This mountain is very high.|এই পাহাড়টা অনেক উঁচু।
+座位|这个座位有人吗？|Is this seat taken?|এই সিটে কেউ বসেছে?
+开玩笑|别生气，我跟你开玩笑呢。|Don't be angry, I'm joking with you.|রাগ কোরো না, আমি তোমার সাথে মজা করছি।
+弄|你把我的衣服弄脏了。|You got my clothes dirty.|তুমি আমার জামা নোংরা করে দিয়েছ।
+引起|他的话引起了大家的注意。|His words caught everyone's attention.|তার কথা সবার মনোযোগ কাড়ল।
+弹|她会弹钢琴。|She can play the piano.|সে পিয়ানো বাজাতে পারে।
+强|他的工作能力很强。|His work ability is strong.|তার কাজের দক্ষতা খুব ভালো।
+当|他大学毕业后当了老师。|After college he became a teacher.|বিশ্ববিদ্যালয় শেষ করে সে শিক্ষক হয়েছে।
+当时|当时我还很小。|At that time I was still very young.|তখন আমি খুব ছোট ছিলাম।
+待|你打算在北京待几天？|How many days do you plan to stay in Beijing?|তুমি বেইজিংয়ে কয় দিন থাকবে?
+律师|他想当一名律师。|He wants to be a lawyer.|সে একজন আইনজীবী হতে চায়।
+得意|考了第一名，他很得意。|Coming first, he was very pleased with himself.|প্রথম হয়ে সে খুব গর্বিত।
+心|谢谢你的关心，我心里很温暖。|Thanks for your concern; my heart feels warm.|তোমার খোঁজখবরের জন্য ধন্যবাদ, মনটা ভরে গেল।
+快递|你的快递到了。|Your delivery has arrived.|তোমার কুরিয়ার এসেছে।
+快速|这条路可以快速到达机场。|This road gets you to the airport quickly.|এই রাস্তা দিয়ে দ্রুত বিমানবন্দরে পৌঁছানো যায়।
+快餐|我中午吃了快餐。|I had fast food for lunch.|দুপুরে আমি ফাস্টফুড খেয়েছি।
+忽然|忽然下起了大雨。|It suddenly started to pour.|হঠাৎ জোরে বৃষ্টি শুরু হলো।
+怀疑|我怀疑他说的不是真的。|I suspect what he said isn't true.|আমার সন্দেহ, সে যা বলেছে তা সত্যি না।
+性|这件事的重要性大家都知道。|Everyone knows how important this matter is.|ব্যাপারটার গুরুত্ব সবাই জানে।
+性别|请在表上写清楚性别。|Please write your gender clearly on the form.|ফর্মে লিঙ্গ স্পষ্ট করে লেখো।
+性格|她的性格很开朗。|She has a cheerful personality.|তার স্বভাব খুব হাসিখুশি।
+总结|请总结一下今天学的内容。|Please summarize what we learned today.|আজ যা শিখলাম তার সারসংক্ষেপ করো।
+恐怕|恐怕他今天来不了了。|I'm afraid he can't come today.|মনে হয় সে আজ আসতে পারবে না।
+想法|说说你的想法吧。|Tell us your idea.|তোমার চিন্তাটা বলো।
+愉快|祝你旅行愉快！|Have a pleasant trip!|তোমার ভ্রমণ আনন্দের হোক!
+意见|你对这个计划有什么意见？|What's your opinion on this plan?|এই পরিকল্পনা নিয়ে তোমার মতামত কী?
+感|我对这个城市很有好感。|I have a good feeling about this city.|এই শহরটা আমার খুব ভালো লাগে।
+感人|这个电影非常感人。|This movie is very moving.|এই সিনেমাটা খুব হৃদয়স্পর্শী।
+感受|说说你在中国的感受。|Tell us how you feel about being in China.|চীনে থাকার অনুভূতি বলো।
+感情|他们的感情很好。|They have a close relationship.|তাদের মধ্যে খুব ভালো সম্পর্ক।
+感觉|我感觉有点儿冷。|I feel a bit cold.|আমার একটু ঠান্ডা লাগছে।
+感谢|感谢大家的帮助。|Thank you all for your help.|সবার সাহায্যের জন্য ধন্যবাদ।
+懒|他太懒了，什么都不想做。|He's too lazy to do anything.|সে খুব অলস, কিছুই করতে চায় না।
+成为|她成为了一名医生。|She became a doctor.|সে একজন ডাক্তার হয়েছে।
+戴|他戴着一副眼镜。|He wears a pair of glasses.|সে একটা চশমা পরে আছে।
+房东|房东要涨房租了。|The landlord is going to raise the rent.|বাড়িওয়ালা ভাড়া বাড়াবেন।
+所有|所有的问题都解决了。|All the problems are solved.|সব সমস্যার সমাধান হয়ে গেছে।
+打印|请帮我打印这份文件。|Please print this document for me.|দয়া করে এই নথিটা প্রিন্ট করে দিন।
+打印机|打印机没有纸了。|The printer is out of paper.|প্রিন্টারে কাগজ নেই।
+打工|暑假他在餐厅打工。|He works part-time at a restaurant in summer.|গ্রীষ্মের ছুটিতে সে রেস্তোরাঁয় খণ্ডকালীন কাজ করে।
+打扰|对不起，打扰一下。|Sorry to bother you.|মাফ করবেন, একটু বিরক্ত করছি।
+打折|这些衣服都在打折。|These clothes are all on sale.|এই জামাগুলো সব ছাড়ে বিক্রি হচ্ছে।
+打招呼|见到老师要打招呼。|Greet your teacher when you see them.|শিক্ষককে দেখলে সালাম দিতে হয়।
+打败|我们打败了对手。|We defeated our opponents.|আমরা প্রতিপক্ষকে হারিয়েছি।
+打针|孩子很怕打针。|The child is afraid of injections.|বাচ্চাটা ইনজেকশনকে খুব ভয় পায়।
+扔|别把垃圾扔在地上。|Don't throw trash on the ground.|মাটিতে ময়লা ফেলো না।
+扫码|扫码就可以付钱。|You can pay by scanning the QR code.|কিউআর কোড স্ক্যান করলেই টাকা দেওয়া যায়।
+批评|老师批评了迟到的学生。|The teacher criticized the late students.|শিক্ষক দেরি করে আসা ছাত্রদের বকলেন।
+技术|这家公司的技术很先进。|This company's technology is advanced.|এই কোম্পানির প্রযুক্তি খুব উন্নত।
+护士|护士对病人很好。|The nurse is kind to patients.|নার্স রোগীদের সাথে খুব ভালো ব্যবহার করেন।
+报考|他报考了北京大学。|He applied to take the exam for Peking University.|সে পিকিং বিশ্ববিদ্যালয়ে ভর্তি পরীক্ষার জন্য নাম দিয়েছে।
+抬|帮我把桌子抬过去。|Help me carry the table over.|টেবিলটা তুলে ওদিকে নিয়ে যেতে সাহায্য করো।
+抬头|抬头看，天上有飞机。|Look up — there's a plane in the sky.|মাথা তুলে দেখো, আকাশে বিমান।
+抱|妈妈抱着孩子。|Mom is holding the child.|মা বাচ্চাকে কোলে নিয়ে আছেন।
+抱歉|很抱歉，我来晚了。|I'm sorry I'm late.|দুঃখিত, আমার দেরি হয়ে গেল।
+拉|他拉着我的手往前走。|He pulled me forward by the hand.|সে আমার হাত ধরে টেনে সামনে নিয়ে গেল।
+拒绝|他拒绝了我的邀请。|He declined my invitation.|সে আমার আমন্ত্রণ ফিরিয়ে দিয়েছে।
+招聘|我们公司正在招聘新员工。|Our company is hiring new staff.|আমাদের কোম্পানি নতুন কর্মী নিয়োগ দিচ্ছে।
+挂|把衣服挂在门后面。|Hang the clothes behind the door.|জামাগুলো দরজার পেছনে ঝুলিয়ে রাখো।
+指|他用手指了指前面。|He pointed ahead with his hand.|সে হাত দিয়ে সামনের দিকে দেখাল।
+指出|老师指出了我的错误。|The teacher pointed out my mistake.|শিক্ষক আমার ভুলটা দেখিয়ে দিলেন।
+按|按这个按钮就能开门。|Press this button to open the door.|এই বোতামটা চাপলেই দরজা খুলবে।
+换乘|在下一站换乘二号线。|Transfer to Line 2 at the next station.|পরের স্টেশনে দুই নম্বর লাইনে বদল করুন।
+掉|我的手机掉在地上了。|My phone fell on the ground.|আমার মোবাইল মাটিতে পড়ে গেছে।
+排|我坐在第一排。|I sit in the first row.|আমি প্রথম সারিতে বসি।
+排球|她是学校排球队的。|She's on the school volleyball team.|সে স্কুলের ভলিবল দলের সদস্য।
+排队|请大家排队上车。|Please line up to board.|সবাই লাইন ধরে গাড়িতে উঠুন।
+接受|我接受你的道歉。|I accept your apology.|আমি তোমার ক্ষমা চাওয়া গ্রহণ করলাম।
+接着|他喝了口水，接着说下去。|He took a sip of water and continued speaking.|সে এক চুমুক পানি খেয়ে আবার বলতে লাগল।
+推|请推门进来。|Please push the door and come in.|দরজা ঠেলে ভেতরে আসুন।
+推出|这家公司推出了新手机。|This company launched a new phone.|এই কোম্পানি নতুন মোবাইল বাজারে এনেছে।
+提供|酒店提供免费早餐。|The hotel provides free breakfast.|হোটেল বিনামূল্যে নাস্তা দেয়।
+提出|他提出了一个好建议。|He put forward a good suggestion.|সে একটা ভালো প্রস্তাব দিয়েছে।
+提到|他在信里提到了你。|He mentioned you in the letter.|সে চিঠিতে তোমার কথা উল্লেখ করেছে।
+播放|电视正在播放新闻。|The TV is broadcasting the news.|টিভিতে খবর দেখানো হচ্ছে।
+操场|学生们在操场上跑步。|The students are running on the sports ground.|ছাত্ররা মাঠে দৌড়াচ্ছে।
+擦|请把桌子擦干净。|Please wipe the table clean.|দয়া করে টেবিলটা মুছে পরিষ্কার করো।
+支付|您可以用手机支付。|You can pay by phone.|আপনি মোবাইলে পেমেন্ট করতে পারেন।
+收听|欢迎收听今天的节目。|Welcome to today's program.|আজকের অনুষ্ঠানে আপনাকে স্বাগতম।
+收费|这个停车场怎么收费？|How does this parking lot charge?|এই পার্কিংয়ে কত টাকা নেয়?
+改|这个句子有错，请改一下。|This sentence has an error; please correct it.|এই বাক্যে ভুল আছে, ঠিক করে দাও।
+改变|他改变了主意。|He changed his mind.|সে মত বদলেছে।
+故意|对不起，我不是故意的。|Sorry, I didn't do it on purpose.|দুঃখিত, আমি ইচ্ছা করে করিনি।
+效果|这种药效果很好。|This medicine works very well.|এই ওষুধটা খুব ভালো কাজ করে।
+教学|这所学校的教学质量很高。|The teaching quality at this school is high.|এই স্কুলের পড়ানোর মান খুব ভালো।
+教师|她是一名中学教师。|She is a middle-school teacher.|তিনি একজন মাধ্যমিক স্কুলের শিক্ষক।
+教授|王教授讲课很有意思。|Professor Wang's lectures are interesting.|অধ্যাপক ওয়াংয়ের ক্লাস খুব মজার।
+教练|教练让我们每天练习两个小时。|The coach has us practice two hours a day.|কোচ আমাদের প্রতিদিন দুই ঘণ্টা অনুশীলন করান।
+教育|父母很重视孩子的教育。|Parents value their children's education.|বাবা-মা সন্তানের শিক্ষাকে খুব গুরুত্ব দেন।
+敢|我不敢一个人走夜路。|I don't dare walk alone at night.|আমি রাতে একা রাস্তায় হাঁটতে সাহস পাই না।
+数|请你数一数有多少人。|Please count how many people there are.|কতজন আছে একটু গুনে দেখো।
+数字|请记住这几个数字。|Please remember these numbers.|এই সংখ্যাগুলো মনে রাখো।
+数量|今年的游客数量增加了。|The number of tourists increased this year.|এ বছর পর্যটকের সংখ্যা বেড়েছে।
+敲|有人在敲门。|Someone is knocking at the door.|কেউ দরজায় টোকা দিচ্ছে।
+整|我整整等了一个小时。|I waited a full hour.|আমি পুরো এক ঘণ্টা অপেক্ষা করেছি।
+整个|整个城市都下雪了。|It snowed over the whole city.|পুরো শহরে তুষার পড়েছে।
+整理|周末我整理了房间。|I tidied my room at the weekend.|সপ্তাহান্তে আমি ঘর গুছিয়েছি।
+文字|这种文字很难认。|This script is hard to read.|এই লিপি পড়া কঠিন।
+方式|每个人的学习方式不同。|Everyone's way of studying is different.|প্রত্যেকের পড়ার ধরন আলাদা।
+方面|在学习方面，他很努力。|In terms of study, he works hard.|পড়াশোনার দিক থেকে সে খুব পরিশ্রমী।
+旅客|旅客们正在排队登机。|The passengers are lining up to board.|যাত্রীরা লাইন ধরে বিমানে উঠছে।
+旅行|我喜欢一个人去旅行。|I like to travel alone.|আমি একা ঘুরতে যেতে পছন্দ করি।
+旅馆|我们找了一家小旅馆住。|We found a small inn to stay in.|আমরা থাকার জন্য একটা ছোট হোটেল খুঁজে নিলাম।
+无|他对这件事一无所知。|He knows nothing about this.|এই ব্যাপারে সে কিছুই জানে না।
+无法|我无法回答这个问题。|I'm unable to answer this question.|আমি এই প্রশ্নের উত্তর দিতে পারছি না।
+无聊|这个电影太无聊了。|This movie is so boring.|সিনেমাটা খুব বিরক্তিকর।
+既|他既聪明又努力。|He is both clever and hardworking.|সে বুদ্ধিমানও, পরিশ্রমীও।
+日子|这些日子我很忙。|I've been busy these days.|এই কয়দিন আমি খুব ব্যস্ত।
+日常|运动是我日常生活的一部分。|Exercise is part of my daily life.|ব্যায়াম আমার দৈনন্দিন জীবনের অংশ।
+日期|请写上今天的日期。|Please write today's date.|আজকের তারিখটা লেখো।
+日记|她每天晚上写日记。|She writes a diary every night.|সে প্রতিরাতে ডায়েরি লেখে।
+早晨|早晨的空气很新鲜。|The morning air is fresh.|ভোরের বাতাস খুব তাজা।
+早餐|你早餐吃了什么？|What did you have for breakfast?|নাস্তায় কী খেয়েছ?
+时间表|请看一下火车时间表。|Please look at the train timetable.|ট্রেনের সময়সূচিটা একটু দেখো।
+星星|今晚天上有很多星星。|There are many stars in the sky tonight.|আজ রাতে আকাশে অনেক তারা।
+是否|我不知道他是否同意。|I don't know whether he agrees.|আমি জানি না সে রাজি কিনা।
+晚安|晚安，明天见！|Good night, see you tomorrow!|শুভরাত্রি, কাল দেখা হবে!
+晚餐|今天的晚餐很丰富。|Today's dinner is plentiful.|আজকের রাতের খাবার খুব জমকালো।
+普通话|她的普通话说得很标准。|Her Mandarin is very standard.|তার মান্দারিন উচ্চারণ খুব শুদ্ধ।
+普遍|这种现象很普遍。|This phenomenon is very common.|এই ঘটনা খুবই সাধারণ।
+景区|这个景区周末人很多。|This scenic area is crowded at weekends.|এই দর্শনীয় এলাকায় সপ্তাহান্তে অনেক ভিড় হয়।
+景点|北京有很多有名的景点。|Beijing has many famous tourist spots.|বেইজিংয়ে অনেক বিখ্যাত দর্শনীয় স্থান আছে।
+景色|山上的景色美极了。|The scenery on the mountain is gorgeous.|পাহাড়ের ওপরের দৃশ্য অসাধারণ।
+暂停|比赛暂停了十分钟。|The match was paused for ten minutes.|খেলা দশ মিনিটের জন্য থামানো হলো।
+暂时|我暂时住在朋友家。|I'm staying at a friend's place for now.|আমি আপাতত বন্ধুর বাসায় থাকছি।
+暑假|暑假我回国看父母。|In summer vacation I go home to see my parents.|গ্রীষ্মের ছুটিতে আমি দেশে গিয়ে বাবা-মাকে দেখি।
+暖和|今天天气很暖和。|The weather is warm today.|আজ আবহাওয়া বেশ উষ্ণ।
+更加|学了汉语以后，我更加了解中国了。|After learning Chinese, I understand China even better.|চীনা শেখার পর আমি চীনকে আরও ভালো করে বুঝি।
+最终|我们最终赢得了比赛。|We finally won the match.|শেষ পর্যন্ত আমরা খেলায় জিতেছি।
+月饼|中秋节要吃月饼。|We eat mooncakes at the Mid-Autumn Festival.|মধ্য-শরৎ উৎসবে মুনকেক খাওয়া হয়।
+有效|这张票三天内有效。|This ticket is valid for three days.|এই টিকিট তিন দিন পর্যন্ত বৈধ।
+有着|这座城市有着悠久的历史。|This city has a long history.|এই শহরের দীর্ঘ ইতিহাস আছে।
+有趣|这本书很有趣。|This book is very interesting.|বইটা খুব মজার।
+期|这本杂志每月出一期。|This magazine publishes one issue a month.|এই পত্রিকার প্রতি মাসে একটা সংখ্যা বের হয়।
+期中|下周有期中考试。|There's a midterm exam next week.|আগামী সপ্তাহে মিডটার্ম পরীক্ষা।
+期末|期末考试我考得不错。|I did well on the final exam.|ফাইনাল পরীক্ষা আমার ভালো হয়েছে।
+末|我们月末去旅行。|We're traveling at the end of the month.|আমরা মাসের শেষে ঘুরতে যাব।
+本来|我本来想去，后来改主意了。|I originally wanted to go but changed my mind.|আমি আসলে যেতে চেয়েছিলাম, পরে মত বদলেছি।
+本科|他本科学的是数学。|He studied mathematics as an undergraduate.|স্নাতকে সে গণিত পড়েছে।
+杂志|我喜欢看时尚杂志。|I like reading fashion magazines.|আমি ফ্যাশন ম্যাগাজিন পড়তে পছন্দ করি।
+条件|这里的生活条件很好。|Living conditions here are good.|এখানকার জীবনযাত্রার অবস্থা খুব ভালো।
+来不及|快点儿，要来不及了！|Hurry, we won't make it in time!|তাড়াতাড়ি করো, নইলে দেরি হয়ে যাবে!
+来得及|别着急，还来得及。|Don't worry, there's still time.|চিন্তা কোরো না, এখনো সময় আছে।
+果汁|我要一杯橙子果汁。|I'd like a glass of orange juice.|আমাকে এক গ্লাস কমলার জুস দিন।
+查找|我在网上查找资料。|I'm searching for information online.|আমি অনলাইনে তথ্য খুঁজছি।
+查看|请查看一下你的邮件。|Please check your email.|দয়া করে তোমার ইমেইল দেখে নাও।
+标准|他的发音很标准。|His pronunciation is standard.|তার উচ্চারণ খুব শুদ্ধ।
+树林|小鸟在树林里唱歌。|Birds are singing in the woods.|পাখিরা বনে গান গাইছে।
+样子|看他的样子，好像很累。|He looks very tired.|তার চেহারা দেখে মনে হচ্ছে খুব ক্লান্ত।
+桶|他提着一桶水。|He's carrying a bucket of water.|সে এক বালতি পানি বয়ে নিয়ে যাচ্ছে।
+梦|我昨天做了一个奇怪的梦。|I had a strange dream yesterday.|কাল আমি একটা অদ্ভুত স্বপ্ন দেখেছি।
+棒|你说得真棒！|You spoke really well!|তুমি দারুণ বলেছ!
+森林|森林里有很多动物。|There are many animals in the forest.|বনে অনেক প্রাণী আছে।
+棵|门前有一棵大树。|There's a big tree in front of the door.|দরজার সামনে একটা বড় গাছ আছে।
+植物|这种植物需要很多水。|This plant needs lots of water.|এই গাছের অনেক পানি লাগে।
+歌声|远处传来了歌声。|Singing came from afar.|দূর থেকে গানের সুর ভেসে এল।
+正好|你来得正好，我们正要吃饭。|You came at just the right time; we're about to eat.|তুমি ঠিক সময়ে এসেছ, আমরা খেতে বসছিলাম।
+正常|他的体温很正常。|His body temperature is normal.|তার শরীরের তাপমাত্রা স্বাভাবিক।
+正式|下周一正式开学。|School officially starts next Monday.|আগামী সোমবার আনুষ্ঠানিকভাবে ক্লাস শুরু।
+正确|你的答案是正确的。|Your answer is correct.|তোমার উত্তর সঠিক।
+此|此处禁止停车。|No parking here.|এখানে গাড়ি রাখা নিষেধ।
+此外|此外，我们还需要准备护照。|Besides, we also need to prepare passports.|এছাড়া আমাদের পাসপোর্টও তৈরি রাখতে হবে।
+此次|此次会议非常成功。|This meeting was very successful.|এবারের সভা খুব সফল হয়েছে।
+步|往前走两步。|Take two steps forward.|সামনে দুই পা এগোও।
+死|花死了，因为没浇水。|The flowers died because they weren't watered.|পানি না দেওয়ায় ফুলগাছটা মরে গেছে।
+母亲|我的母亲是一名医生。|My mother is a doctor.|আমার মা একজন ডাক্তার।
+母女|她们母女长得很像。|The mother and daughter look very alike.|মা-মেয়ে দেখতে একদম একরকম।
+母子|母子俩一起去公园散步。|Mother and son went for a walk in the park.|মা-ছেলে দুজনে পার্কে হাঁটতে গেল।
+毕业生|今年的毕业生很多。|There are many graduates this year.|এ বছর অনেক শিক্ষার্থী পাশ করেছে।
+毛巾|浴室里有干净的毛巾。|There are clean towels in the bathroom.|বাথরুমে পরিষ্কার তোয়ালে আছে।
+毛衣|奶奶给我织了一件毛衣。|Grandma knitted me a sweater.|দাদি আমার জন্য একটা সোয়েটার বুনেছেন।
+民族|中国有五十六个民族。|China has fifty-six ethnic groups.|চীনে ছাপ্পান্নটা জাতিগোষ্ঠী আছে।
+气|他气得说不出话来。|He was so angry he couldn't speak.|সে রাগে কথা বলতে পারছিল না।
+永远|我永远不会忘记你。|I'll never forget you.|আমি তোমাকে কখনো ভুলব না।
+汗|跑完步，他出了一身汗。|After running, he was covered in sweat.|দৌড়ানোর পর সে ঘামে ভিজে গেল।
+江|长江是中国最长的河。|The Yangtze is China's longest river.|ইয়াংসি চীনের সবচেয়ে দীর্ঘ নদী।
+污染|这条河被污染了。|This river has been polluted.|এই নদীটা দূষিত হয়ে গেছে।
+汤|喝点儿热汤吧。|Have some hot soup.|একটু গরম স্যুপ খাও।
+汽水|小孩子少喝汽水。|Kids should drink less soda.|বাচ্চাদের কোমল পানীয় কম খাওয়া উচিত।
+油|这个菜油太多了。|This dish has too much oil.|এই খাবারে তেল খুব বেশি।
+法|你有什么好办法吗？|Do you have a good method?|তোমার কাছে কোনো ভালো উপায় আছে?
+法律|每个人都要遵守法律。|Everyone must obey the law.|সবাইকে আইন মেনে চলতে হবে।
+活|这条鱼还活着。|This fish is still alive.|মাছটা এখনো বেঁচে আছে।
+活动|学校周末有很多活动。|The school has many activities at weekends.|সপ্তাহান্তে স্কুলে অনেক কার্যক্রম হয়।
+活泼|这个小女孩很活泼。|This little girl is very lively.|ছোট মেয়েটা খুব চঞ্চল।
+流|河水慢慢地流着。|The river flows slowly.|নদীর পানি ধীরে ধীরে বয়ে যাচ্ছে।
+流行|这首歌现在很流行。|This song is very popular now.|এই গানটা এখন খুব জনপ্রিয়।
+浪漫|这是一个浪漫的故事。|This is a romantic story.|এটা একটা রোমান্টিক গল্প।
+浪费|别浪费时间了。|Stop wasting time.|সময় নষ্ট কোরো না।
+海洋|海洋里有很多鱼。|There are many fish in the ocean.|সমুদ্রে অনেক মাছ আছে।
+消息|我有一个好消息告诉你。|I have good news to tell you.|তোমাকে একটা ভালো খবর দেওয়ার আছে।
+深|这条河很深，别下去游泳。|This river is deep; don't go swimming.|নদীটা অনেক গভীর, সাঁতার কাটতে নেমো না।
+温度|今天的温度是二十五度。|Today's temperature is 25 degrees.|আজকের তাপমাত্রা পঁচিশ ডিগ্রি।
+游玩|周末我们去公园游玩。|At the weekend we go to the park to have fun.|সপ্তাহান্তে আমরা পার্কে ঘুরতে যাই।
+满|教室里坐满了学生。|The classroom is full of students.|ক্লাসরুম ছাত্রে ভরা।
+演|他在电影里演一个警察。|He plays a police officer in the movie.|সিনেমায় সে একজন পুলিশের চরিত্রে অভিনয় করেছে।
+演出|今晚的演出八点开始。|Tonight's performance starts at eight.|আজ রাতের অনুষ্ঠান আটটায় শুরু।
+演唱|她在晚会上演唱了一首歌。|She sang a song at the party.|সে অনুষ্ঠানে একটা গান গাইল।
+激动|听到这个消息，他激动得哭了。|Hearing the news, he cried with excitement.|খবরটা শুনে সে আবেগে কেঁদে ফেলল।
+火|天冷了，我们生个火吧。|It's cold; let's light a fire.|ঠান্ডা পড়েছে, চলো আগুন জ্বালাই।
+点名|上课前老师点名。|The teacher calls the roll before class.|ক্লাসের আগে শিক্ষক হাজিরা নেন।
+点头|他点头表示同意。|He nodded to show agreement.|সে মাথা নেড়ে সম্মতি জানাল।
+烟|他已经不抽烟了。|He no longer smokes.|সে আর ধূমপান করে না।
+烤|妈妈在烤蛋糕。|Mom is baking a cake.|মা কেক বেক করছেন।
+烦|这件事让我很烦。|This matter annoys me.|ব্যাপারটা আমাকে খুব বিরক্ত করছে।
+热闹|节日的街上很热闹。|The streets are lively during the festival.|উৎসবের দিনে রাস্তাগুলো খুব জমজমাট।
+然而|他很努力，然而还是失败了。|He tried hard, yet still failed.|সে খুব চেষ্টা করেছিল, তবুও ব্যর্থ হলো।
+熊|动物园里有一只大熊。|There's a big bear in the zoo.|চিড়িয়াখানায় একটা বড় ভালুক আছে।
+熟|这些苹果还没熟。|These apples aren't ripe yet.|এই আপেলগুলো এখনো পাকেনি।
+爱心|她很有爱心，常常帮助别人。|She's very caring and often helps others.|সে খুব দয়ালু, প্রায়ই অন্যদের সাহায্য করে।
+爱情|这是一部关于爱情的电影。|This is a movie about love.|এটা ভালোবাসা নিয়ে একটা সিনেমা।
+父亲|我的父亲是工程师。|My father is an engineer.|আমার বাবা একজন প্রকৌশলী।
+父女|父女俩一起去钓鱼。|Father and daughter went fishing together.|বাবা-মেয়ে একসাথে মাছ ধরতে গেল।
+父子|他们父子关系很好。|Father and son get along well.|বাবা-ছেলের সম্পর্ক খুব ভালো।
+片|给我一片西瓜。|Give me a slice of watermelon.|আমাকে এক ফালি তরমুজ দাও।
+牌|这是什么牌的手机？|What brand of phone is this?|এটা কোন ব্র্যান্ডের মোবাইল?
+牌子|门口挂着一个牌子。|A sign hangs at the entrance.|দরজার সামনে একটা সাইনবোর্ড ঝুলছে।
+牙膏|牙膏用完了，要买新的。|The toothpaste is finished; I need to buy new.|টুথপেস্ট শেষ, নতুন কিনতে হবে।
+特点|这个地方的特点是安静。|The characteristic of this place is its quiet.|এই জায়গার বৈশিষ্ট্য হলো নিরিবিলি।
+猜|你猜我今年多大？|Guess how old I am this year.|আন্দাজ করো তো আমার বয়স কত।
+环保|我们要有环保意识。|We should be environmentally conscious.|আমাদের পরিবেশ সচেতন হতে হবে।
+现有|我们现有的条件还不够。|Our existing conditions aren't enough yet.|আমাদের বর্তমান সুযোগ-সুবিধা এখনো যথেষ্ট না।
+现金|这里只收现金。|Only cash is accepted here.|এখানে শুধু নগদ টাকা নেওয়া হয়।
+球迷|他是一个足球迷。|He's a football fan.|সে একজন ফুটবল ভক্ত।
+球队|我们球队赢了。|Our team won.|আমাদের দল জিতেছে।
+理发|我想去理发。|I want to get a haircut.|আমি চুল কাটতে যেতে চাই।
+理想|我的理想是当一名医生。|My dream is to become a doctor.|আমার স্বপ্ন একজন ডাক্তার হওয়া।
+理解|谢谢你的理解。|Thank you for understanding.|বোঝার জন্য ধন্যবাদ।
+琴|他每天练两个小时琴。|He practices the piano two hours a day.|সে প্রতিদিন দুই ঘণ্টা বাদ্যযন্ত্র অনুশীলন করে।
+甚至|他忙得甚至没时间吃饭。|He's so busy he doesn't even have time to eat.|সে এত ব্যস্ত যে খাওয়ারও সময় পায় না।
+生|她生了一个女儿。|She gave birth to a daughter.|তার একটা মেয়ে হয়েছে।
+生命|生命是最宝贵的。|Life is the most precious thing.|জীবনই সবচেয়ে মূল্যবান।
+用于|这笔钱用于买书。|This money is for buying books.|এই টাকা বই কেনার জন্য।
+用来|这个箱子是用来放衣服的。|This box is used for storing clothes.|এই বাক্সটা জামাকাপড় রাখার জন্য।
+由|这个会议由我来主持。|This meeting will be chaired by me.|এই মিটিং আমি পরিচালনা করব।
+电动车|很多人骑电动车上班。|Many people ride e-bikes to work.|অনেকে ইলেকট্রিক বাইকে চড়ে অফিসে যায়।
+电视剧|我妈妈喜欢看电视剧。|My mom likes watching TV series.|আমার মা টিভি সিরিয়াল দেখতে পছন্দ করেন।
+男士|男士请走这边。|Gentlemen, please go this way.|পুরুষরা দয়া করে এদিকে আসুন।

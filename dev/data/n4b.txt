@@ -1,0 +1,340 @@
+家庭|family; household|পরিবার
+家长|parent; head of family|অভিভাবক
+寄|to send by mail|ডাকে পাঠানো
+密码|password|পাসওয়ার্ড
+寒假|winter vacation|শীতের ছুটি
+寒冷|cold (climate)|তীব্র ঠান্ডা
+对于|regarding; for|… সম্পর্কে; … এর ক্ষেত্রে
+对方|the other side|অপর পক্ষ
+对面|opposite; across|উল্টো দিকে; বিপরীতে
+导游|tour guide|ট্যুর গাইড
+将|will; shall|করবে (ভবিষ্যৎ)
+将来|future|ভবিষ্যৎ
+将要|will; be about to|শিগগিরই করবে
+尊重|to respect|সম্মান করা
+小伙子|young man|তরুণ ছেলে
+小吃|snack; street food|হালকা খাবার
+小组|group|দল
+小说|novel|উপন্যাস
+少年|teenager|কিশোর
+少数|minority; few|অল্পসংখ্যক
+少见|rare|কদাচিৎ দেখা যায়
+少量|a small amount|অল্প পরিমাণ
+尤其|especially|বিশেষ করে
+就是|exactly; just|ঠিক তাই; শুধু
+尽管|although; despite|যদিও
+工人|worker|শ্রমিক
+工厂|factory|কারখানা
+工资|wages; salary|বেতন
+左右|about; or so; left and right|আনুমানিক; ডানে-বামে
+巧|skillful; coincidental|দক্ষ; কাকতালীয়
+巧克力|chocolate|চকলেট
+差点儿|almost; nearly|প্রায় (হয়ে যাচ্ছিল)
+已|already|ইতিমধ্যে
+市区|downtown; urban area|শহর এলাকা
+市场|market|বাজার
+帅|handsome|সুদর্শন
+师傅|master; driver (address)|ওস্তাদ; (চালককে) ভাই
+师生|teachers and students|শিক্ষক-শিক্ষার্থী
+幅|measure word for paintings|(ছবির পরিমাপক) খানা
+干杯|cheers!|চিয়ার্স!
+干活儿|to work; to do a job|কাজ করা
+平常|usually; ordinary|সাধারণত; সাধারণ
+年底|end of the year|বছরের শেষ
+年龄|age|বয়স
+并|and; actually (not)|এবং; মোটেও (না)
+并且|and; moreover|এবং; তাছাড়া
+幸福|happy; happiness|সুখী; সুখ
+幽默|humorous|রসিক
+广告|advertisement|বিজ্ঞাপন
+广播|broadcast; radio|সম্প্রচার; রেডিও
+庆祝|to celebrate|উদযাপন করা
+应聘|to apply for a job|চাকরির আবেদন করা
+底|bottom; end|তলা; শেষ
+底下|under; below|নিচে
+度假|to spend a holiday|ছুটি কাটানো
+座|seat; measure word for buildings, mountains|আসন; (ভবন/পাহাড়ের পরিমাপক) টা
+座位|seat|আসন
+建议|to suggest; suggestion|পরামর্শ দেওয়া; পরামর্শ
+开玩笑|to joke|মজা করা; ঠাট্টা করা
+弄|to do; to make|করা; ঠিক করা
+引起|to cause|কারণ হওয়া
+弹|to play (piano, guitar)|(যন্ত্র) বাজানো
+强|strong|শক্তিশালী
+当|to work as; when|… হিসেবে কাজ করা; যখন
+当时|at that time|তখন
+往往|often; usually|প্রায়ই
+待|to stay|থাকা
+律师|lawyer|উকিল
+得意|proud; pleased with oneself|গর্বিত; আত্মতুষ্ট
+心|heart; mind|হৃদয়; মন
+心情|mood|মেজাজ; মন
+快递|express delivery|কুরিয়ার
+快速|fast|দ্রুত
+快餐|fast food|ফাস্ট ফুড
+忽然|suddenly|হঠাৎ
+怀疑|to doubt; to suspect|সন্দেহ করা
+态度|attitude|মনোভাব
+性|nature; sex|স্বভাব; লিঙ্গ
+性别|gender|লিঙ্গ
+性格|personality|স্বভাব; ব্যক্তিত্ব
+总结|to sum up; summary|সারসংক্ষেপ করা
+恐怕|I'm afraid; probably|মনে হয় (দুঃখজনকভাবে)
+情况|situation|পরিস্থিতি
+想法|idea; opinion|ভাবনা; মতামত
+愉快|happy; pleasant|আনন্দময়
+意见|opinion; objection|মতামত; আপত্তি
+感|to feel; feeling|অনুভব করা; অনুভূতি
+感人|touching; moving|হৃদয়স্পর্শী
+感动|to be moved|আবেগে অভিভূত হওয়া
+感受|to feel; feeling|অনুভব করা; অনুভূতি
+感情|emotion; affection|আবেগ; ভালোবাসা
+感觉|to feel; feeling|মনে হওয়া; অনুভূতি
+感谢|to thank|ধন্যবাদ জানানো
+懒|lazy|অলস
+成为|to become|হয়ে ওঠা
+成功|success; to succeed|সাফল্য; সফল হওয়া
+戴|to wear (hat, glasses)|(টুপি/চশমা) পরা
+房东|landlord|বাড়িওয়ালা
+房租|rent|বাড়িভাড়া
+所有|all|সব
+打印|to print|প্রিন্ট করা
+打印机|printer|প্রিন্টার
+打工|to work part-time|খণ্ডকালীন কাজ করা
+打扰|to disturb|বিরক্ত করা
+打折|to give a discount|ছাড় দেওয়া
+打招呼|to greet|সম্ভাষণ জানানো
+打败|to defeat|হারানো
+打针|to get an injection|ইনজেকশন দেওয়া/নেওয়া
+扔|to throw; to throw away|ছুড়ে ফেলা
+扫码|to scan a QR code|QR কোড স্ক্যান করা
+批评|to criticize|সমালোচনা করা
+技术|technology; skill|প্রযুক্তি; দক্ষতা
+护士|nurse|নার্স
+报名|to sign up|নাম লেখানো
+报考|to register for an exam|পরীক্ষার জন্য নিবন্ধন করা
+抬|to lift|তোলা
+抬头|to raise one's head|মাথা তোলা
+抱|to hug; to hold in arms|জড়িয়ে ধরা; কোলে নেওয়া
+抱歉|sorry|দুঃখিত
+拉|to pull|টানা
+拍|to clap; to take (photo)|চাপড় দেওয়া; (ছবি) তোলা
+拒绝|to refuse|প্রত্যাখ্যান করা
+招聘|to recruit|নিয়োগ দেওয়া
+挂|to hang|ঝোলানো
+指|finger; to point|আঙুল; নির্দেশ করা
+指出|to point out|উল্লেখ করা
+按|to press; according to|চাপ দেওয়া; অনুযায়ী
+按时|on time|সময়মতো
+按照|according to|অনুসারে
+换乘|to transfer (transport)|(যানবাহন) বদলানো
+掉|to fall; to drop|পড়ে যাওয়া
+排|row; to line up|সারি; সারিবদ্ধ হওয়া
+排球|volleyball|ভলিবল
+排队|to queue|লাইনে দাঁড়ানো
+接受|to accept|গ্রহণ করা
+接着|next; to continue|তারপর; চালিয়ে যাওয়া
+推|to push|ধাক্কা দেওয়া
+推出|to launch|বাজারে আনা
+推迟|to postpone|পিছিয়ে দেওয়া
+提|to carry; to mention|হাতে বহন করা; উল্লেখ করা
+提供|to provide|সরবরাহ করা
+提出|to put forward|প্রস্তাব করা
+提到|to mention|উল্লেখ করা
+提前|in advance|আগে থেকে
+提醒|to remind|মনে করিয়ে দেওয়া
+摄氏度|degree Celsius|ডিগ্রি সেলসিয়াস
+播放|to play (video, audio)|চালানো (ভিডিও/অডিও)
+操场|sports ground|খেলার মাঠ
+擦|to wipe|মোছা
+支付|to pay|পরিশোধ করা
+支持|to support|সমর্থন করা
+收入|income|আয়
+收听|to listen (to radio)|(রেডিও) শোনা
+收拾|to tidy up|গোছানো
+收费|to charge a fee|ফি নেওয়া
+改|to change; to correct|বদলানো; সংশোধন করা
+改变|to change|পরিবর্তন করা
+放弃|to give up|ছেড়ে দেওয়া
+放松|to relax|শিথিল হওয়া
+故意|on purpose|ইচ্ছাকৃতভাবে
+效果|effect; result|ফল; প্রভাব
+教学|teaching|পাঠদান
+教师|teacher|শিক্ষক
+教授|professor|অধ্যাপক
+教练|coach|কোচ
+教育|education; to educate|শিক্ষা; শিক্ষা দেওয়া
+敢|to dare|সাহস করা
+散步|to take a walk|হাঁটতে বের হওয়া
+数|number (shù); to count (shǔ)|সংখ্যা; গোনা
+数字|number; digit|সংখ্যা
+数量|quantity|পরিমাণ
+敲|to knock|টোকা দেওয়া
+整|whole; to tidy|পুরো; গোছানো
+整个|whole; entire|সমগ্র
+整理|to sort out; to tidy|গুছিয়ে রাখা
+文件|document; file|নথি; ফাইল
+文字|writing; characters|লেখা; অক্ষর
+文章|article|প্রবন্ধ
+方式|way; method|উপায়; ধরন
+方面|aspect|দিক
+旅客|traveler; passenger|যাত্রী; পর্যটক
+旅行|to travel; trip|ভ্রমণ করা; ভ্রমণ
+旅馆|hotel; inn|হোটেল
+无|no; without|নেই; ছাড়া
+无法|unable to|অসমর্থ; পারা যায় না
+无聊|boring; bored|একঘেয়ে; বিরক্ত
+无论|no matter|যাই হোক না কেন
+既|both … and; since|… ও … ও; যেহেতু
+既然|since; now that|যেহেতু
+日子|day; life|দিন; জীবনযাপন
+日常|daily|দৈনন্দিন
+日期|date|তারিখ
+日记|diary|ডায়েরি
+早晨|early morning|ভোর
+早餐|breakfast|সকালের নাস্তা
+时间表|timetable|সময়সূচি
+星星|star|তারা
+是否|whether|কিনা
+晚安|good night|শুভরাত্রি
+晚餐|dinner|রাতের খাবার
+普通|ordinary|সাধারণ
+普通话|Mandarin Chinese|ম্যান্ডারিন (প্রমিত চীনা)
+普遍|common; widespread|ব্যাপক; সাধারণ
+景区|scenic area|দর্শনীয় এলাকা
+景点|tourist attraction|দর্শনীয় স্থান
+景色|scenery|দৃশ্য
+暂停|to pause|সাময়িক বিরতি
+暂时|temporarily|আপাতত
+暑假|summer vacation|গ্রীষ্মের ছুটি
+暖和|warm (pleasant)|উষ্ণ (আরামদায়ক)
+更加|even more|আরও বেশি
+最终|finally; final|শেষ পর্যন্ত; চূড়ান্ত
+月份|month|মাস
+月饼|mooncake|মুনকেক
+有效|effective; valid|কার্যকর; বৈধ
+有着|to have|আছে
+有趣|interesting; fun|মজার
+期|period; term|সময়কাল; মেয়াদ
+期中|midterm|মিডটার্ম
+期末|end of term|সেমিস্টারের শেষ
+末|end|শেষ
+本来|originally|আসলে; মূলত
+本科|undergraduate course|স্নাতক কোর্স
+杂志|magazine|পত্রিকা (ম্যাগাজিন)
+材料|material; data|উপকরণ; তথ্য
+村|village|গ্রাম
+条件|condition|শর্ত; অবস্থা
+来不及|not enough time|সময় নেই
+来得及|there is still time|এখনো সময় আছে
+果汁|fruit juice|ফলের রস
+查找|to search for|খুঁজে বের করা
+查看|to check; to look at|দেখে নেওয়া
+标准|standard|মান; প্রমিত
+树林|woods|বন; গাছপালা
+样子|appearance; look|চেহারা; ধরন
+桥|bridge|সেতু
+桶|bucket|বালতি
+梦|dream|স্বপ্ন
+梦想|dream; to dream of|স্বপ্ন; স্বপ্ন দেখা
+棒|great; stick|দারুণ; লাঠি
+森林|forest|বন
+棵|measure word for trees|(গাছের পরিমাপক) টা
+植物|plant|উদ্ভিদ
+歌声|singing voice|গানের সুর
+歌手|singer|গায়ক
+正好|just right; happen to|ঠিক ঠিক; কাকতালীয়ভাবে
+正常|normal|স্বাভাবিক
+正式|formal; official|আনুষ্ঠানিক
+正确|correct|সঠিক
+此|this|এই
+此外|besides|এছাড়া
+此次|this time|এবার
+步|step|পদক্ষেপ
+死|to die; dead|মারা যাওয়া; মৃত
+母亲|mother|মা
+母女|mother and daughter|মা-মেয়ে
+母子|mother and son|মা-ছেলে
+毕业|to graduate|পাস করে বের হওয়া
+毕业生|graduate|স্নাতক
+毛巾|towel|তোয়ালে
+毛衣|sweater|সোয়েটার
+民族|ethnic group; nation|জাতি
+气|air; gas; anger|বাতাস; গ্যাস; রাগ
+气候|climate|জলবায়ু
+气温|air temperature|তাপমাত্রা
+永远|forever|চিরকাল
+汗|sweat|ঘাম
+江|river|নদী
+污染|pollution; to pollute|দূষণ; দূষিত করা
+汤|soup|স্যুপ
+汽水|soda|কোমল পানীয়
+油|oil|তেল
+法|law; method|আইন; পদ্ধতি
+法律|law|আইন
+活|to live; alive|বাঁচা; জীবিত
+活动|activity|কার্যক্রম
+活泼|lively|প্রাণবন্ত
+流|to flow|প্রবাহিত হওয়া
+流利|fluent|সাবলীল
+流行|popular; to spread|জনপ্রিয়; ছড়িয়ে পড়া
+浪漫|romantic|রোমান্টিক
+浪费|to waste|অপচয় করা
+海洋|ocean|মহাসাগর
+消息|news; message|খবর; বার্তা
+深|deep|গভীর
+温度|temperature|তাপমাত্রা
+游玩|to have fun; to go sightseeing|ঘুরে বেড়ানো
+满|full|পূর্ণ
+演|to perform; to act|অভিনয় করা
+演出|performance; to perform|পরিবেশনা; পরিবেশন করা
+演员|actor|অভিনেতা
+演唱|to sing (on stage)|মঞ্চে গান গাওয়া
+激动|excited|উত্তেজিত; আবেগপ্রবণ
+火|fire|আগুন
+点名|to call the roll|নাম ডাকা
+点头|to nod|মাথা নাড়া
+烟|smoke; cigarette|ধোঁয়া; সিগারেট
+烤|to roast; to bake|সেঁকা; ঝলসানো
+烦|annoyed|বিরক্ত
+烦恼|worry; worried|দুশ্চিন্তা
+热闹|lively; bustling|জমজমাট
+然而|however|তবে; অথচ
+熊|bear|ভাল্লুক
+熟|ripe; cooked; familiar|পাকা; রান্না করা; পরিচিত
+熟悉|familiar|পরিচিত
+爱心|kindness; compassion|দয়া; ভালোবাসা
+爱情|love (romantic)|প্রেম
+父亲|father|বাবা
+父女|father and daughter|বাবা-মেয়ে
+父子|father and son|বাবা-ছেলে
+父母|parents|বাবা-মা
+片|slice; piece|টুকরো; ফালি
+牌|sign; brand; card|সাইনবোর্ড; ব্র্যান্ড; তাস
+牌子|sign; brand|সাইনবোর্ড; ব্র্যান্ড
+牙膏|toothpaste|টুথপেস্ট
+特点|characteristic|বৈশিষ্ট্য
+猜|to guess|অনুমান করা
+环保|environmental protection|পরিবেশ রক্ষা
+现有|existing|বিদ্যমান
+现金|cash|নগদ টাকা
+球迷|sports fan|খেলার ভক্ত
+球队|team|দল (খেলার)
+理发|to get a haircut|চুল কাটা
+理想|ideal; dream|আদর্শ; স্বপ্ন
+理解|to understand|বোঝা
+琴|stringed instrument; piano|বাদ্যযন্ত্র; পিয়ানো
+甚至|even|এমনকি
+生|to give birth; raw; student|জন্ম দেওয়া; কাঁচা; ছাত্র
+生命|life|জীবন; প্রাণ
+生意|business|ব্যবসা
+用于|to be used for|… কাজে ব্যবহৃত
+用来|to be used for|… জন্য ব্যবহার করা
+由|by; from|দ্বারা; থেকে
+由于|due to|… কারণে
+申请|to apply|আবেদন করা
+电动车|electric vehicle; e-bike|বৈদ্যুতিক গাড়ি; ই-বাইক
+电视剧|TV series|টিভি নাটক
+男士|gentleman|ভদ্রলোক
+男性|male|পুরুষ
+留|to stay; to keep; to leave (message)|থাকা; রেখে দেওয়া

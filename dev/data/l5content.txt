@@ -1,0 +1,189 @@
+## SENT
+5|与其在家里发愁，不如出去找找机会。|Rather than worrying at home, it's better to go out and look for opportunities.|ঘরে বসে দুশ্চিন্তা করার চেয়ে বরং বাইরে গিয়ে সুযোগ খোঁজা ভালো।
+5|我宁可多花点儿钱，也不想买质量差的东西。|I'd rather spend a bit more money than buy poor-quality things.|আমি বরং একটু বেশি টাকা খরচ করব, তবু খারাপ মানের জিনিস কিনব না।
+5|哪怕再忙，他每天也会给父母打个电话。|No matter how busy he is, he calls his parents every day.|যত ব্যস্তই থাকুক, সে প্রতিদিন বাবা-মাকে একবার ফোন করে।
+5|除非你亲自去一趟，否则这件事办不成。|Unless you go there in person, this won't get done.|তুমি নিজে একবার না গেলে এই কাজটা হবে না।
+5|一旦养成了好习惯，学习就会变得轻松。|Once you form good habits, studying becomes easy.|একবার ভালো অভ্যাস গড়ে উঠলে পড়াশোনা সহজ হয়ে যায়।
+5|这道题连老师都觉得难，何况我们呢？|Even the teacher finds this question hard, let alone us.|এই প্রশ্নটা শিক্ষকের কাছেও কঠিন, আমাদের কথা তো বাদই দাও।
+5|幸亏你提醒我，不然我就忘带护照了。|Luckily you reminded me, or I would have forgotten my passport.|ভাগ্যিস তুমি মনে করিয়ে দিলে, নইলে পাসপোর্ট আনতে ভুলে যেতাম।
+5|怪不得他汉语这么好，原来他在北京住过五年。|No wonder his Chinese is so good — he lived in Beijing for five years.|তাই তো তার চীনা এত ভালো, সে আসলে পাঁচ বছর বেইজিংয়ে ছিল।
+5|出门前请检查一下门窗，以免发生意外。|Please check the doors and windows before going out, to avoid accidents.|দুর্ঘটনা এড়াতে বের হওয়ার আগে দরজা-জানালা একবার দেখে নিন।
+5|他毕竟还是个孩子，你别对他太严格了。|After all, he's still a child; don't be too strict with him.|সে তো শেষ পর্যন্ত একটা বাচ্চাই, তার সাথে এত কড়া হয়ো না।
+5|这个项目的成功离不开大家的共同努力。|The success of this project depends on everyone's joint effort.|এই প্রকল্পের সাফল্য সবার মিলিত চেষ্টা ছাড়া সম্ভব নয়।
+5|随着人口老龄化，养老问题越来越受到重视。|As the population ages, elderly care is getting more and more attention.|জনসংখ্যা বয়স্ক হওয়ার সাথে সাথে বয়স্কদের যত্নের বিষয়টা দিন দিন বেশি গুরুত্ব পাচ্ছে।
+5|面临这么大的压力，他却显得很平静。|Facing so much pressure, he nevertheless appears very calm.|এত বড় চাপের সম্মুখীন হয়েও সে বেশ শান্ত দেখাচ্ছে।
+5|公司决定采取新的措施来降低成本。|The company decided to adopt new measures to lower costs.|খরচ কমাতে কোম্পানি নতুন ব্যবস্থা নেওয়ার সিদ্ধান্ত নিয়েছে।
+5|我们要尊重不同国家的风俗习惯。|We should respect the customs of different countries.|বিভিন্ন দেশের রীতিনীতিকে আমাদের সম্মান করা উচিত।
+5|这次失败给了我一个深刻的教训。|This failure taught me a deep lesson.|এই ব্যর্থতা আমাকে একটা গভীর শিক্ষা দিয়েছে।
+5|你最好提前预订酒店，节假日房间很紧张。|You'd better book the hotel in advance; rooms are scarce on holidays.|আগে থেকে হোটেল বুক করে রাখাই ভালো, ছুটির দিনে রুম পাওয়া কঠিন।
+5|他说话很幽默，大家都喜欢跟他打交道。|He speaks humorously, and everyone likes dealing with him.|সে খুব রসিক করে কথা বলে, সবাই তার সাথে মিশতে পছন্দ করে।
+5|这份工作虽然工资不高，但是很有发展前途。|Although this job doesn't pay much, it has great prospects.|এই চাকরিতে বেতন বেশি না হলেও উন্নতির সম্ভাবনা অনেক।
+5|网上的信息不一定都是真的，我们要学会判断。|Information online isn't necessarily all true; we must learn to judge.|অনলাইনের সব তথ্যই যে সত্যি তা নয়, আমাদের বিচার করতে শিখতে হবে।
+5|经过反复讨论，双方终于达成了协议。|After repeated discussions, the two sides finally reached an agreement.|বারবার আলোচনার পর দুই পক্ষ অবশেষে একটা চুক্তিতে পৌঁছাল।
+5|看到孩子取得这么好的成绩，父母感到非常自豪。|Seeing their child achieve such good results, the parents felt very proud.|সন্তানের এত ভালো ফল দেখে বাবা-মা খুব গর্বিত বোধ করলেন।
+5|他从来不轻易放弃自己的梦想。|He never gives up his dreams easily.|সে কখনোই সহজে নিজের স্বপ্ন ছেড়ে দেয় না।
+5|老板对我们的方案非常满意，决定马上实行。|The boss is very satisfied with our plan and decided to implement it at once.|বস আমাদের পরিকল্পনায় খুব সন্তুষ্ট, সাথে সাথে বাস্তবায়নের সিদ্ধান্ত নিয়েছেন।
+5|为了保护身体健康，我们应该少吃油炸食品。|To protect our health, we should eat less deep-fried food.|শরীর সুস্থ রাখতে আমাদের ভাজাপোড়া খাবার কম খাওয়া উচিত।
+5|这本书描写了一个普通人的奋斗故事。|This book describes an ordinary person's story of struggle.|এই বইটা একজন সাধারণ মানুষের সংগ্রামের গল্প বর্ণনা করেছে।
+5|你别着急，船到桥头自然直。|Don't worry, things will work out in the end.|চিন্তা কোরো না, সময় হলে সব ঠিক হয়ে যাবে।
+5|他说的未必是实话，你还是自己去了解一下吧。|What he says isn't necessarily the truth; better find out yourself.|সে যা বলছে তা যে সত্যি, এমন নয়; তুমি বরং নিজে একটু খোঁজ নাও।
+5|至于具体的时间，我们明天再商量。|As for the specific time, we'll discuss it tomorrow.|নির্দিষ্ট সময়ের কথা বললে, আমরা কাল আবার আলোচনা করব।
+5|无论做什么事情，态度都是最重要的。|Whatever you do, attitude is the most important thing.|যে কাজই করো, মনোভাবটাই সবচেয়ে জরুরি।
+5|她一直盼望着能去中国留学，今年终于实现了。|She had long hoped to study in China, and this year it finally came true.|সে অনেকদিন ধরে চীনে পড়তে যাওয়ার আশা করছিল, এ বছর অবশেষে তা পূরণ হলো।
+5|这家公司主要从事进出口贸易。|This company is mainly engaged in import and export trade.|এই কোম্পানি মূলত আমদানি-রপ্তানি বাণিজ্যে নিয়োজিত।
+5|要是早知道会堵车，我们就坐地铁了。|If we had known there would be traffic, we would have taken the subway.|যানজট হবে আগে জানলে আমরা মেট্রোতেই যেতাম।
+5|他在会上发言的时候，显得特别自信。|When he spoke at the meeting, he looked especially confident.|মিটিংয়ে বক্তব্য দেওয়ার সময় তাকে বেশ আত্মবিশ্বাসী দেখাচ্ছিল।
+5|只有不断学习，才能跟上时代的发展。|Only by constantly learning can we keep up with the times.|শুধু নিরন্তর শিখলেই যুগের সাথে তাল মিলিয়ে চলা যায়।
+5|这里的气候比较湿润，冬天也不太冷。|The climate here is fairly humid, and winter isn't very cold either.|এখানকার আবহাওয়া বেশ আর্দ্র, শীতকালেও খুব একটা ঠান্ডা পড়ে না।
+5|我们应该珍惜时间，不要把今天的事拖到明天。|We should value time and not put off today's work until tomorrow.|আমাদের সময়ের মূল্য দেওয়া উচিত, আজকের কাজ কালকের জন্য ফেলে রাখা উচিত নয়।
+5|他把自己的经验毫无保留地告诉了我们。|He told us his experience without holding anything back.|সে নিজের অভিজ্ঞতা কোনো কিছু না লুকিয়ে আমাদের বলল।
+5|这个问题比我想象的复杂得多。|This problem is much more complicated than I imagined.|এই সমস্যাটা আমার কল্পনার চেয়ে অনেক বেশি জটিল।
+5|总之，健康比什么都重要。|In short, health is more important than anything.|মোট কথা, স্বাস্থ্য সবকিছুর চেয়ে জরুরি।
+## DLG
+#5
+A: 听说你辞职了？那么好的工作，为什么不干了？|I heard you resigned? Why quit such a good job?|শুনলাম তুমি চাকরি ছেড়ে দিয়েছ? এত ভালো চাকরি, ছাড়লে কেন?
+B: 工资虽然高，可是压力太大，我宁可换个轻松点儿的。|The pay was high, but the pressure was too much; I'd rather switch to something easier.|বেতন বেশি হলেও চাপ অনেক বেশি ছিল, আমি বরং একটু হালকা কোনো কাজ করব।
+Q: 男的为什么辞职？|Why did the man resign?|পুরুষটি কেন চাকরি ছাড়ল?
++: 压力太大|too much pressure|চাপ খুব বেশি
+-: 工资太低|pay too low|বেতন খুব কম
+-: 离家太远|too far from home|বাসা থেকে অনেক দূরে
+
+#5
+A: 你的房间怎么这么干净？平时不是挺乱的吗？|How is your room so clean? Isn't it usually quite messy?|তোমার ঘর এত পরিষ্কার কেন? সাধারণত তো বেশ এলোমেলো থাকে?
+B: 我妈妈明天要来看我，我当然得好好收拾一下。|My mom is coming to see me tomorrow; of course I had to tidy up.|কাল আম্মু আমাকে দেখতে আসবেন, তাই ভালো করে গুছিয়ে রাখতেই হলো।
+Q: 女的为什么打扫房间？|Why did the woman clean the room?|মহিলাটি কেন ঘর পরিষ্কার করল?
++: 妈妈要来|her mom is coming|তার মা আসবেন
+-: 要搬家|she's moving|বাসা বদলাবে
+-: 要开聚会|having a party|পার্টি দেবে
+
+#5
+A: 这次比赛我们又输了，大家都很灰心。|We lost the match again; everyone is discouraged.|এবারের খেলাতেও আমরা হেরে গেছি, সবাই খুব হতাশ।
+B: 别灰心，输了不要紧，关键是要找到原因，下次再努力。|Don't lose heart. Losing doesn't matter; the key is to find the cause and try harder next time.|হতাশ হয়ো না, হারলে কিছু যায় আসে না, আসল কথা হলো কারণ খুঁজে বের করে পরেরবার আরও চেষ্টা করা।
+Q: 男的是什么意思？|What does the man mean?|পুরুষটি কী বোঝাতে চাইছে?
++: 应该总结经验|should learn from it|অভিজ্ঞতা থেকে শিক্ষা নেওয়া উচিত
+-: 以后不要比赛了|stop competing|আর খেলায় অংশ না নেওয়া
+-: 换一个教练|change the coach|কোচ বদলানো
+
+#5
+A: 师傅，我的电脑突然开不了机了，您能帮我看看吗？|Sir, my computer suddenly won't turn on. Could you take a look?|ভাই, আমার কম্পিউটার হঠাৎ চালু হচ্ছে না, একটু দেখে দেবেন?
+B: 可能是电池的问题，修好大概需要两天，后天下午您来取吧。|It may be the battery. Repairs take about two days; come pick it up the afternoon after tomorrow.|সম্ভবত ব্যাটারির সমস্যা। ঠিক করতে প্রায় দুই দিন লাগবে, পরশু বিকেলে এসে নিয়ে যাবেন।
+Q: 他们最可能在哪儿？|Where are they most likely?|তারা সম্ভবত কোথায়?
++: 维修店|a repair shop|মেরামতের দোকানে
+-: 银行|a bank|ব্যাংকে
+-: 图书馆|a library|লাইব্রেরিতে
+
+#5
+A: 下个月的会议，你觉得在上海开还是在北京开好？|For next month's meeting, do you think Shanghai or Beijing is better?|আগামী মাসের মিটিংটা সাংহাইয়ে হলে ভালো, নাকি বেইজিংয়ে?
+B: 我无所谓，不过大部分客户都在上海，在那儿开更方便。|I don't mind, but most clients are in Shanghai, so it's more convenient there.|আমার কোনো আপত্তি নেই, তবে বেশিরভাগ ক্লায়েন্ট সাংহাইয়ে, ওখানে হলে বেশি সুবিধা।
+Q: 女的建议在哪儿开会？|Where does the woman suggest holding the meeting?|মহিলাটি কোথায় মিটিং করার পরামর্শ দিল?
++: 上海|Shanghai|সাংহাই
+-: 北京|Beijing|বেইজিং
+-: 都可以，没有建议|either, no suggestion|যেকোনোটা, কোনো পরামর্শ নেই
+
+#5
+A: 你最近脸色不太好，是不是又熬夜了？|You don't look well lately — staying up late again?|ইদানীং তোমার চেহারা ভালো দেখাচ্ছে না, আবার রাত জাগছ নাকি?
+B: 是啊，论文下周就要交了，我每天都写到两三点。|Yes, my thesis is due next week; I write until two or three every night.|হ্যাঁ, থিসিস আগামী সপ্তাহেই জমা দিতে হবে, প্রতিদিন রাত দুই-তিনটা পর্যন্ত লিখি।
+Q: 女的为什么脸色不好？|Why does the woman look unwell?|মহিলাটিকে কেন অসুস্থ দেখাচ্ছে?
++: 睡得太晚|she sleeps too late|খুব দেরিতে ঘুমায়
+-: 感冒了|she has a cold|ঠান্ডা লেগেছে
+-: 吃得太少|she eats too little|খুব কম খায়
+
+#5
+A: 这套房子交通方便，周围还有超市和医院，就是价格贵了点儿。|This apartment has good transport, with a supermarket and hospital nearby; it's just a bit expensive.|এই ফ্ল্যাটটার যাতায়াত সুবিধাজনক, আশেপাশে সুপারমার্কেট আর হাসপাতালও আছে, শুধু দামটা একটু বেশি।
+B: 贵是贵了点儿，不过考虑到孩子上学，还是值得的。|It is a bit pricey, but considering the kids' schooling, it's worth it.|দাম একটু বেশি ঠিকই, তবে বাচ্চাদের স্কুলের কথা ভাবলে তবুও লাভজনক।
+Q: 男的对这套房子是什么态度？|What is the man's attitude toward the apartment?|ফ্ল্যাটটা নিয়ে পুরুষটির মনোভাব কী?
++: 觉得值得买|thinks it's worth buying|মনে করে কেনার মতো
+-: 觉得太贵，不买|too expensive, won't buy|খুব দামি, কিনবে না
+-: 觉得交通不方便|thinks transport is poor|মনে করে যাতায়াত অসুবিধাজনক
+
+#5
+A: 我报名参加了下个月的马拉松，你要不要一起？|I signed up for next month's marathon. Want to join?|আমি আগামী মাসের ম্যারাথনে নাম লিখিয়েছি, তুমিও যাবে নাকি?
+B: 算了吧，我连五公里都跑不下来，何况马拉松呢！|Forget it, I can't even run five kilometers, let alone a marathon!|থাক বাবা, আমি পাঁচ কিলোমিটারই দৌড়াতে পারি না, ম্যারাথন তো দূরের কথা!
+Q: 女的是什么意思？|What does the woman mean?|মহিলাটি কী বোঝাতে চাইছে?
++: 她不参加|she won't take part|সে অংশ নেবে না
+-: 她已经报名了|she already signed up|সে আগেই নাম লিখিয়েছে
+-: 她想跑五公里|she wants to run 5 km|সে পাঁচ কিলোমিটার দৌড়াতে চায়
+## PAS
+#5
+T: 很多人认为，成功的关键在于聪明。其实，坚持比聪明更重要。有一位科学家做了几千次实验都失败了，但是他从来没有灰心。别人问他为什么不放弃，他说：“我并没有失败，我只是发现了几千种行不通的方法。”最后，他终于成功了。可见，只要不断努力，就一定能实现自己的目标。|Many people think the key to success is intelligence. In fact, persistence matters more than intelligence. A scientist failed in thousands of experiments but never lost heart. When asked why he didn't give up, he said: "I haven't failed; I've just found thousands of methods that don't work." In the end he finally succeeded. So as long as you keep working, you can reach your goals.|অনেকে মনে করে, সাফল্যের চাবিকাঠি হলো বুদ্ধি। আসলে বুদ্ধির চেয়ে লেগে থাকা বেশি জরুরি। একজন বিজ্ঞানী কয়েক হাজারবার পরীক্ষা করে ব্যর্থ হয়েছিলেন, কিন্তু কখনো হতাশ হননি। কেউ জিজ্ঞেস করল কেন তিনি হাল ছাড়েন না, তিনি বললেন: "আমি ব্যর্থ হইনি, আমি শুধু কয়েক হাজার এমন উপায় খুঁজে পেয়েছি যা কাজ করে না।" শেষে তিনি সফল হলেন। তাই, শুধু নিরন্তর চেষ্টা করলেই নিজের লক্ষ্য অবশ্যই পূরণ করা যায়।
+Q: 这段话主要想告诉我们什么？|What does this passage mainly want to tell us?|অনুচ্ছেদটি মূলত আমাদের কী বলতে চায়?
++: 坚持很重要|persistence is important|লেগে থাকা খুব জরুরি
+-: 聪明最重要|intelligence matters most|বুদ্ধিই সবচেয়ে জরুরি
+-: 实验很危险|experiments are dangerous|পরীক্ষা বিপজ্জনক
+Q: 那位科学家失败以后怎么做？|What did the scientist do after failing?|ব্যর্থ হওয়ার পর বিজ্ঞানী কী করলেন?
++: 继续实验|kept experimenting|পরীক্ষা চালিয়ে গেলেন
+-: 换了工作|changed jobs|চাকরি বদলালেন
+-: 放弃了|gave up|হাল ছেড়ে দিলেন
+
+#5
+T: 随着手机的普及，越来越多的人习惯了在网上阅读。网上阅读又快又方便，随时随地都可以看。但是专家提醒，长时间看手机对眼睛不好，而且网上的文章往往比较短，很难让人进行深入的思考。因此，专家建议大家每天抽出一点儿时间，安安静静地读一本纸质书。|As phones become widespread, more and more people are used to reading online. It's fast and convenient, available anytime, anywhere. But experts warn that looking at phones for long periods is bad for the eyes, and online articles are often short, making deep thinking hard. So experts suggest taking a little time each day to quietly read a paper book.|মোবাইল ফোন ব্যাপক হওয়ার সাথে সাথে দিন দিন আরও বেশি মানুষ অনলাইনে পড়তে অভ্যস্ত হয়ে পড়ছে। অনলাইনে পড়া দ্রুত ও সুবিধাজনক, যেকোনো সময় যেকোনো জায়গায় পড়া যায়। তবে বিশেষজ্ঞরা মনে করিয়ে দেন, দীর্ঘক্ষণ মোবাইল দেখা চোখের জন্য ক্ষতিকর, আর অনলাইনের লেখা প্রায়ই ছোট হয়, গভীরভাবে চিন্তা করা কঠিন হয়। তাই বিশেষজ্ঞরা প্রতিদিন একটু সময় বের করে চুপচাপ একটা ছাপা বই পড়ার পরামর্শ দেন।
+Q: 根据这段话，网上阅读有什么缺点？|According to the passage, what is a drawback of online reading?|অনুচ্ছেদ অনুযায়ী অনলাইনে পড়ার অসুবিধা কী?
++: 对眼睛不好|it's bad for the eyes|চোখের জন্য ক্ষতিকর
+-: 价格太贵|it's too expensive|দাম খুব বেশি
+-: 不够方便|it's not convenient|যথেষ্ট সুবিধাজনক নয়
+Q: 专家建议我们怎么做？|What do experts suggest?|বিশেষজ্ঞরা কী করতে বলেন?
++: 每天读一点儿纸质书|read some paper books daily|প্রতিদিন একটু ছাপা বই পড়া
+-: 完全不用手机|stop using phones entirely|মোবাইল একেবারে ব্যবহার না করা
+-: 只看短文章|only read short articles|শুধু ছোট লেখা পড়া
+
+#5
+T: 小王大学毕业后，没有像其他同学那样去大城市找工作，而是回到了家乡。他发现家乡的水果质量很好，可是因为交通不方便，农民很难把水果卖出去。于是，他开了一家网店，帮助农民在网上销售水果。刚开始的时候，生意并不好，但是他没有放弃。两年后，网店的销量越来越大，村里很多人的收入都提高了。|After graduating, Xiao Wang didn't go to a big city to find work like his classmates, but returned to his hometown. He found that the local fruit was of good quality, but because transport was poor, farmers struggled to sell it. So he opened an online shop to help farmers sell fruit online. At first business wasn't good, but he didn't give up. Two years later sales kept growing and many villagers' incomes rose.|বিশ্ববিদ্যালয় শেষ করে শিয়াও ওয়াং অন্য সহপাঠীদের মতো বড় শহরে চাকরি খুঁজতে যায়নি, বরং নিজের গ্রামে ফিরে এসেছিল। সে দেখল গ্রামের ফলের মান খুব ভালো, কিন্তু যাতায়াতের অসুবিধার কারণে কৃষকেরা ফল বিক্রি করতে পারছিল না। তাই সে একটা অনলাইন দোকান খুলে কৃষকদের অনলাইনে ফল বিক্রিতে সাহায্য করল। শুরুতে ব্যবসা ভালো চলেনি, কিন্তু সে হাল ছাড়েনি। দুই বছর পর দোকানের বিক্রি বাড়তে থাকল, গ্রামের অনেকের আয়ও বেড়ে গেল।
+Q: 小王毕业后做了什么？|What did Xiao Wang do after graduating?|পাশ করার পর শিয়াও ওয়াং কী করল?
++: 回家乡开网店|returned home and opened an online shop|গ্রামে ফিরে অনলাইন দোকান খুলল
+-: 去大城市工作|worked in a big city|বড় শহরে চাকরি করল
+-: 当了老师|became a teacher|শিক্ষক হলো
+Q: 农民以前为什么很难卖水果？|Why did farmers find it hard to sell fruit before?|আগে কৃষকদের ফল বিক্রি করা কঠিন ছিল কেন?
++: 交通不方便|poor transport|যাতায়াতের অসুবিধা
+-: 水果质量差|poor fruit quality|ফলের মান খারাপ
+-: 价格太高|prices too high|দাম খুব বেশি
+## GRAM
+## 5|与其……不如……|与其 A，不如 B
+bn: "A করার চেয়ে বরং B করা ভালো"। বক্তা B-কেই বেছে নিচ্ছে, A-কে বাদ দিচ্ছে।
+en: Rather than A, it's better to B.
+ex: 与其在家里发愁，不如出去找找机会。|Rather than worrying at home, better go out and look for opportunities.|ঘরে বসে দুশ্চিন্তা করার চেয়ে বরং বাইরে গিয়ে সুযোগ খোঁজা ভালো।
+ex: 与其坐车，不如走路去，反正不远。|Rather than take a car, better walk — it's not far anyway.|গাড়িতে যাওয়ার চেয়ে হেঁটে যাওয়াই ভালো, এমনিতেও দূরে না।
+## 5|宁可……也不……|宁可 A，也不 B
+bn: "বরং A (কষ্টকর হলেও) করব, তবু B করব না"। দুটো খারাপের মধ্যে A-কে বেছে নেওয়া।
+en: Would rather A than B.
+ex: 我宁可多花点儿钱，也不想买质量差的东西。|I'd rather spend more than buy poor-quality things.|আমি বরং একটু বেশি খরচ করব, তবু খারাপ মানের জিনিস কিনব না।
+ex: 他宁可自己辛苦一点儿，也不麻烦别人。|He'd rather work harder himself than trouble others.|সে বরং নিজে একটু কষ্ট করবে, তবু অন্যকে ঝামেলায় ফেলবে না।
+## 5|哪怕……也……|哪怕 A，也 B
+bn: "এমনকি A হলেও B"। 即使-এর মতো, তবে কথ্য ভাষায় বেশি চলে আর জোর বেশি।
+en: Even if A, still B.
+ex: 哪怕再忙，他每天也会给父母打个电话。|No matter how busy, he calls his parents daily.|যত ব্যস্তই থাকুক, সে প্রতিদিন বাবা-মাকে ফোন করে।
+ex: 哪怕只有一点儿希望，我们也要试一试。|Even if there's only a little hope, we must try.|এমনকি সামান্য আশা থাকলেও আমাদের চেষ্টা করতে হবে।
+## 5|除非……否则……|除非 A，否则 B
+bn: "A না হলে B হবে"। একমাত্র শর্ত A; A না হলে ফল B (সাধারণত খারাপ)।
+en: Unless A, (otherwise) B.
+ex: 除非你亲自去一趟，否则这件事办不成。|Unless you go in person, it won't get done.|তুমি নিজে না গেলে কাজটা হবে না।
+ex: 除非下大雨，否则比赛照常进行。|Unless it rains heavily, the match goes ahead as usual.|ভারী বৃষ্টি না হলে খেলা যথারীতি হবে।
+## 5|一旦……就……|一旦 A，就 B
+bn: "একবার A হয়ে গেলে, তখনই B"। A এমন কিছু যা এখনো ঘটেনি বা হঠাৎ ঘটতে পারে।
+en: Once A (happens), B.
+ex: 一旦养成了好习惯，学习就会变得轻松。|Once good habits form, study gets easy.|একবার ভালো অভ্যাস হলে পড়াশোনা সহজ হয়ে যায়।
+ex: 一旦发现问题，就要马上解决。|Once a problem is found, solve it at once.|সমস্যা ধরা পড়লেই সাথে সাথে সমাধান করতে হবে।
+## 5|……，何况……|A，何况 B（呢）？
+bn: "A-ই তো এমন, B-র কথা আর কী বলব!"। কঠিন কিছু (A) দিয়ে শুরু করে বোঝানো হয় B আরও স্পষ্টভাবে সত্য।
+en: A…, let alone / not to mention B.
+ex: 这道题连老师都觉得难，何况我们呢？|Even the teacher finds it hard, let alone us.|প্রশ্নটা শিক্ষকের কাছেও কঠিন, আমাদের কথা তো বাদই দাও।
+ex: 周末路上都堵车，何况上班时间。|Even weekends have traffic jams, let alone rush hour.|সপ্তাহান্তেই যানজট হয়, অফিস টাইমের কথা আর কী বলব।
+## 5|幸亏……不然……|幸亏 A，不然 B
+bn: "ভাগ্যিস A হয়েছিল, নইলে B (খারাপ কিছু) হতো"।
+en: Luckily A, otherwise B.
+ex: 幸亏你提醒我，不然我就忘带护照了。|Luckily you reminded me, or I'd have forgotten my passport.|ভাগ্যিস মনে করিয়ে দিলে, নইলে পাসপোর্ট ভুলে যেতাম।
+ex: 幸亏带了雨伞，不然全身都湿了。|Luckily I brought an umbrella, otherwise I'd be soaked.|ভাগ্যিস ছাতা এনেছিলাম, নইলে পুরো ভিজে যেতাম।
+## 5|怪不得 / 难怪……原来……|怪不得 A，原来 B
+bn: "তাই তো A! আসলে কারণ B"। কোনো ব্যাপারের কারণ বুঝতে পারার মুহূর্তে বলা হয়।
+en: No wonder A — (it turns out) B.
+ex: 怪不得他汉语这么好，原来他在北京住过五年。|No wonder his Chinese is so good — he lived in Beijing five years.|তাই তো তার চীনা এত ভালো, সে আসলে পাঁচ বছর বেইজিংয়ে ছিল।
+ex: 难怪这么冷，原来下雪了。|No wonder it's so cold — it's snowing.|তাই তো এত ঠান্ডা, আসলে তুষার পড়ছে।
+## 5|以免|A，以免 B
+bn: "যাতে B (খারাপ কিছু) না ঘটে, সেজন্য A করো"। লিখিত ও আনুষ্ঠানিক ভাষায় বেশি চলে।
+en: Do A so as to avoid B.
+ex: 出门前请检查一下门窗，以免发生意外。|Check doors and windows before leaving to avoid accidents.|দুর্ঘটনা এড়াতে বের হওয়ার আগে দরজা-জানালা দেখে নিন।
+ex: 你最好写下来，以免忘了。|Better write it down so you don't forget.|ভুলে না যেতে লিখে রাখাই ভালো।
+## 5|毕竟|毕竟 + কারণ/বাস্তবতা
+bn: "যাই হোক, শেষ পর্যন্ত / আসল কথা তো…"। একটা মৌলিক সত্য মনে করিয়ে দিয়ে কোনো মত বা আচরণকে যুক্তিসঙ্গত করা।
+en: After all…
+ex: 他毕竟还是个孩子，你别对他太严格了。|After all, he's still a child; don't be too strict.|সে তো শেষ পর্যন্ত বাচ্চাই, এত কড়া হয়ো না।
+ex: 别太难过了，毕竟你已经尽力了。|Don't be too sad; after all, you did your best.|বেশি মন খারাপ কোরো না, তুমি তো যথাসাধ্য চেষ্টা করেছ।

@@ -1,0 +1,104 @@
+## 旅行|ভ্রমণ ও টিকিট|travel
+1|我想买一张票。|I'd like to buy a ticket.|আমি একটা টিকিট কিনতে চাই।
+1|去火车站怎么走？|How do I get to the railway station?|রেলস্টেশনে কীভাবে যাব?
+1|请问，这儿离故宫远吗？|Excuse me, is the Forbidden City far from here?|আচ্ছা, এখান থেকে ফরবিডেন সিটি কি দূরে?
+1|可以帮我们拍张照吗？|Could you take a photo of us?|আমাদের একটা ছবি তুলে দেবেন?
+1|门票多少钱？|How much is the admission ticket?|প্রবেশ টিকিট কত?
+1|学生有优惠吗？|Is there a student discount?|ছাত্রদের জন্য ছাড় আছে?
+1|洗手间在哪儿？|Where is the restroom?|টয়লেট কোথায়?
+1|我想去这个地方。|I'd like to go to this place.|আমি এই জায়গায় যেতে চাই।
+2|请问，售票处在哪儿？|Excuse me, where is the ticket office?|আচ্ছা, টিকিট কাউন্টার কোথায়?
+2|我想去长城。|I want to go to the Great Wall.|আমি গ্রেট ওয়াল দেখতে যেতে চাই।
+2|这儿几点开门？|What time does this place open?|এটা কয়টায় খোলে?
+2|这儿几点关门？|What time does this place close?|এটা কয়টায় বন্ধ হয়?
+2|这里可以拍照吗？|Can I take photos here?|এখানে ছবি তোলা যাবে?
+2|有中文以外的讲解吗？|Is there a guide in languages other than Chinese?|চীনা ছাড়া অন্য ভাষায় গাইড আছে?
+2|这个景点值得去吗？|Is this scenic spot worth visiting?|এই দর্শনীয় স্থানটা কি যাওয়ার মতো?
+2|我想买一张地图。|I'd like to buy a map.|আমি একটা মানচিত্র কিনতে চাই।
+3|从这儿到景区要多长时间？|How long does it take from here to the scenic area?|এখান থেকে দর্শনীয় এলাকায় যেতে কত সময় লাগে?
+3|我想报一个一日游的团。|I'd like to sign up for a one-day tour.|আমি এক দিনের ট্যুরে নাম লেখাতে চাই।
+3|我们大概玩儿三个小时。|We'll spend about three hours here.|আমরা প্রায় তিন ঘণ্টা ঘুরব।
+3|附近有什么好吃的？|What's good to eat nearby?|আশেপাশে কী কী ভালো খাবার আছে?
+3|附近有厕所吗？|Is there a restroom nearby?|কাছাকাছি কি টয়লেট আছে?
+3|我想买一些纪念品。|I'd like to buy some souvenirs.|আমি কিছু স্মারক কিনতে চাই।
+3|这是什么地方？|What place is this?|এটা কোন জায়গা?
+3|我们在哪儿集合？|Where do we meet up?|আমরা কোথায় জড়ো হব?
+3|我跟不上团了。|I've fallen behind the group.|আমি দল থেকে পিছিয়ে পড়েছি।
+3|天气预报说明天有雨。|The weather forecast says rain tomorrow.|আবহাওয়ার পূর্বাভাসে কাল বৃষ্টির কথা বলেছে।
+3|山上冷不冷？|Is it cold on the mountain?|পাহাড়ে কি ঠান্ডা?
+3|我走不动了，想休息一下。|I can't walk anymore, I want to rest.|আমি আর হাঁটতে পারছি না, একটু বিশ্রাম নিতে চাই।
+3|能不能便宜一点儿？|Can it be a bit cheaper?|একটু কম করা যাবে?
+3|这里的风景真美！|The scenery here is really beautiful!|এখানকার দৃশ্য সত্যিই সুন্দর!
+3|我想订一间房。|I'd like to book a room.|আমি একটা রুম বুক করতে চাই।
+3|我下个月想去上海。|I want to go to Shanghai next month.|আমি আগামী মাসে সাংহাই যেতে চাই।
+3|我第一次来这个城市。|This is my first time in this city.|আমি এই শহরে প্রথমবার এসেছি।
+## 交通|ট্রেন, মেট্রো, ফ্লাইট|transport
+1|师傅，请到这个地址。|Driver, to this address please.|ড্রাইভার সাহেব, এই ঠিকানায় যাব।
+1|在这儿停一下，谢谢。|Stop here please, thanks.|এখানে একটু থামুন, ধন্যবাদ।
+1|地铁站离这儿远吗？|Is the subway station far from here?|মেট্রো স্টেশন এখান থেকে দূরে?
+1|我要买一张去上海的票。|I want a ticket to Shanghai.|আমি সাংহাইয়ের একটা টিকিট চাই।
+1|这路公共汽车到学校吗？|Does this bus go to the school?|এই বাস কি স্কুলে যায়?
+1|请问，地铁几号线去机场？|Excuse me, which subway line goes to the airport?|আচ্ছা, কোন মেট্রো লাইনে বিমানবন্দরে যাওয়া যায়?
+1|请问，在哪儿换乘？|Excuse me, where do I transfer?|আচ্ছা, কোথায় বদলাতে হয়?
+1|我下一站下车。|I'm getting off at the next stop.|আমি পরের স্টপে নামব।
+2|我想买一张二等座。|I'd like a second-class seat.|আমি একটা সেকেন্ড ক্লাস সিট চাই।
+2|火车几点出发？|What time does the train depart?|ট্রেন কয়টায় ছাড়বে?
+2|几点到上海？|What time does it arrive in Shanghai?|সাংহাই কয়টায় পৌঁছাবে?
+2|我想买一张明天的票。|I'd like a ticket for tomorrow.|আমি কালকের একটা টিকিট চাই।
+2|这趟车是直达的吗？|Is this train direct?|এই ট্রেন কি সরাসরি যায়?
+2|请问，几号站台？|Excuse me, which platform?|আচ্ছা, কত নম্বর প্ল্যাটফর্ম?
+2|检票口在哪儿？|Where is the ticket gate?|টিকিট চেকের গেট কোথায়?
+2|我坐错车了。|I took the wrong train.|আমি ভুল ট্রেনে উঠেছি।
+3|请问，机场大巴在哪儿坐？|Excuse me, where do I catch the airport bus?|আচ্ছা, বিমানবন্দরের বাস কোথায় ওঠে?
+3|我要办理登机手续。|I'd like to check in.|আমি চেক-ইন করতে চাই।
+3|我要托运一个行李。|I'd like to check one bag.|আমি একটা ব্যাগ চেক করাতে চাই।
+3|我的行李超重了吗？|Is my luggage overweight?|আমার ব্যাগ কি বেশি ভারী?
+3|登机口在哪儿？|Where is the boarding gate?|বোর্ডিং গেট কোথায়?
+3|飞机晚点了吗？|Is the flight delayed?|ফ্লাইট কি দেরি করছে?
+3|我的行李没有出来。|My luggage hasn't come out.|আমার ব্যাগ আসেনি।
+3|我想改签。|I'd like to change my ticket.|আমি টিকিট বদলাতে চাই।
+3|我想退票。|I'd like to refund my ticket.|আমি টিকিট ফেরত দিতে চাই।
+3|我的票丢了。|I lost my ticket.|আমার টিকিট হারিয়ে গেছে।
+3|我错过了车，怎么办？|I missed the train, what should I do?|আমার ট্রেন মিস হয়ে গেছে, কী করব?
+3|请问，这个座位有人吗？|Excuse me, is this seat taken?|আচ্ছা, এই সিটে কি কেউ আছে?
+3|这个座位是我的。|This seat is mine.|এই সিটটা আমার।
+3|请问，餐车在哪儿？|Excuse me, where is the dining car?|আচ্ছা, ডাইনিং কার কোথায়?
+3|开车的时候请系好安全带。|Please fasten your seat belt when driving.|গাড়ি চালানোর সময় সিটবেল্ট বাঁধুন।
+3|麻烦您开一下后备箱。|Could you please open the trunk?|দয়া করে ডিকি খুলে দেবেন?
+3|打车去机场要多少钱？|How much is a taxi to the airport?|ট্যাক্সিতে বিমানবন্দর যেতে কত লাগবে?
+3|可以扫码付款吗？|Can I pay by scanning a code?|কিউআর স্ক্যান করে টাকা দেওয়া যাবে?
+3|请开快一点儿，我赶时间。|Please drive a bit faster, I'm in a hurry.|দয়া করে একটু জোরে চালান, আমার তাড়া আছে।
+## 酒店|হোটেল|hotel
+1|我订了一间房。|I booked a room.|আমি একটা রুম বুক করেছি।
+1|我想办理入住。|I'd like to check in.|আমি চেক-ইন করতে চাই।
+1|这是我的护照。|This is my passport.|এটা আমার পাসপোর্ট।
+1|一晚多少钱？|How much is it per night?|এক রাতের ভাড়া কত?
+1|早餐几点开始？|What time does breakfast start?|সকালের নাস্তা কয়টায় শুরু?
+1|无线网密码是多少？|What's the Wi-Fi password?|ওয়াইফাইয়ের পাসওয়ার্ড কত?
+1|我想退房。|I'd like to check out.|আমি চেক-আউট করতে চাই।
+1|有空房吗？|Do you have any vacant rooms?|খালি রুম আছে?
+2|我想订两个晚上。|I'd like to book two nights.|আমি দুই রাতের জন্য বুক করতে চাই।
+2|我想要一间大床房。|I'd like a room with a double bed.|আমি একটা ডাবল বেডের রুম চাই।
+2|我想要一间双人房。|I'd like a twin room.|আমি একটা টুইন রুম চাই।
+2|房间在几楼？|Which floor is the room on?|রুম কত তলায়?
+2|可以给我一把房卡吗？|Could you give me a room key card?|আমাকে একটা রুম কার্ড দেবেন?
+2|房间里没有热水。|There's no hot water in the room.|রুমে গরম পানি নেই।
+2|空调不能用。|The air conditioner doesn't work.|এসি কাজ করছে না।
+2|可以换一个房间吗？|Can I change rooms?|রুম বদলানো যাবে?
+3|房间有点儿吵，能换个安静的吗？|The room is a bit noisy, can I get a quieter one?|রুমটা একটু হইচই, শান্ত একটা পাওয়া যাবে?
+3|请帮我打扫一下房间。|Please clean the room for me.|দয়া করে রুমটা পরিষ্কার করে দিন।
+3|请给我两条毛巾。|Please give me two towels.|দয়া করে আমাকে দুটো তোয়ালে দিন।
+3|请给我换一下床单。|Please change the bed sheets for me.|দয়া করে চাদর বদলে দিন।
+3|能不能多给我一个枕头？|Could I have one more pillow?|আরেকটা বালিশ পাওয়া যাবে?
+3|我的房卡打不开门。|My key card won't open the door.|আমার কার্ড দিয়ে দরজা খুলছে না।
+3|我把房卡锁在房间里了。|I locked my key card in the room.|আমি রুম কার্ড রুমের ভেতরেই রেখে বেরিয়ে এসেছি।
+3|可以寄存行李吗？|Can I store my luggage?|ব্যাগ রেখে যাওয়া যাবে?
+3|退房时间是几点？|What time is check-out?|চেক-আউটের সময় কয়টা?
+3|我可以晚一点儿退房吗？|Can I check out a bit later?|আমি একটু দেরিতে চেক-আউট করতে পারি?
+3|可以帮我叫一辆出租车吗？|Could you call a taxi for me?|আমার জন্য একটা ট্যাক্সি ডেকে দেবেন?
+3|附近有地铁站吗？|Is there a subway station nearby?|কাছাকাছি কি মেট্রো স্টেশন আছে?
+3|可以开发票吗？|Can you issue an invoice?|ইনভয়েস দেওয়া যাবে?
+3|押金什么时候退？|When will the deposit be refunded?|জামানত কবে ফেরত পাব?
+3|房间里有没有吹风机？|Is there a hair dryer in the room?|রুমে কি হেয়ার ড্রায়ার আছে?
+3|我想叫早，请明天早上七点叫我。|I'd like a wake-up call, please call me at seven tomorrow.|আমি ঘুম ভাঙানোর কল চাই, কাল সকাল সাতটায় ডাকবেন।
+3|谢谢，住得很舒服。|Thank you, I had a comfortable stay.|ধন্যবাদ, থাকতে খুব আরাম পেয়েছি।
